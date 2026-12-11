@@ -46,7 +46,7 @@ if hit:
 
 # mm10 calls in the window, placed on BK
 calls = []
-for f in glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt'):
+for f in sorted(glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt')):  # sorted: same order on every filesystem
     for l in list(open(f))[1:]:
         p = l.rstrip('\n').split('\t')
         if p[1] == 'chr17' and 39_800_000 <= int(p[2]) <= 39_900_000:

@@ -64,7 +64,7 @@ print(f'fraction >=10 kb {sum(x>=10000 for x in allL)/len(allL):.4f};  >=45 kb {
 
 print('\n== calls in chr17 window 39.80-39.90 Mb (mm10 rDNA-like fragment region) ==')
 n10 = collections.Counter()
-for f in glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt'):
+for f in sorted(glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt')):  # sorted: same order on every filesystem
     for l in list(open(f))[1:]:
         p = l.split('\t')
         if p[1] == 'chr17' and 39_800_000 <= int(p[2]) <= 39_900_000:

@@ -56,10 +56,10 @@ print('distinct coordinate pairs', len(coord), '; top recurrent', coord.most_com
 # ---- mm10 calls: Gene annotation overlaps with rRNA genes
 rn = re.compile(r'^(Rn45s|Rn18s|Rn28s1|Rn5-8s|Rn4\.5s|Rn4\.5s\S*|Rn18s-rs\d+)$')
 tot10 = collections.Counter(); rd10 = collections.Counter(); rn_names = collections.Counter(); rn_loc = collections.Counter()
-for f in glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt'):
+for f in sorted(glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt')):  # sorted: same order on every filesystem
     s = f.split('\\')[-1].split('/')[-1].split('.')[0]
     tot10[s] = sum(1 for _ in open(f)) - 1
-for f in glob.glob('figshare_eccDNA_calls/Annotation/*.Gene.txt'):
+for f in sorted(glob.glob('figshare_eccDNA_calls/Annotation/*.Gene.txt')):  # sorted: same order on every filesystem
     s = f.split('\\')[-1].split('/')[-1].split('.')[0]
     seen = set()
     for l in list(open(f))[1:]:
@@ -71,7 +71,7 @@ for f in glob.glob('figshare_eccDNA_calls/Annotation/*.Gene.txt'):
 print('\nmm10: rRNA-gene-overlapping circles total', sum(rd10.values()), 'in', sum(1 for v in rd10.values() if v), 'samples')
 print('mm10 rRNA gene loci hit:', rn_loc.most_common())
 chroms10 = collections.Counter()
-for f in glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt'):
+for f in sorted(glob.glob('figshare_eccDNA_calls/Annotation/*.eccDNA.txt')):  # sorted: same order on every filesystem
     for l in list(open(f))[1:]:
         chroms10[l.split('\t')[1]] += 1
 print('mm10 non-canonical contigs present:', [(k, v) for k, v in chroms10.items() if '_' in k or not k.startswith('chr')][:30])

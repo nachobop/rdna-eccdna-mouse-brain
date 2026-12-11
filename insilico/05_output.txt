@@ -7,7 +7,7 @@ mm10 chr17:39.80-39.90Mb: 4028 positions start a unique BK 31-mer
   chr17:39,847,458-39,848,829 (1371 bp) -> BK 5108..6475 strand +
 mm10 window calls: 364; with both ends mapping onto BK000964.3: 331
 BK kb bins of mm10 rDNA-like circles: [(0, 42), (1, 83), (2, 50), (3, 37), (4, 37), (5, 71), (6, 11)]
-by age: {'young': 204, 'aged': 127}
+by age: {'aged': 127, 'young': 204}
 
 mm39 rDNA circles: 311; >=1 endpoint within 30bp of an intra-unit repeated 31-mer: 155; both endpoints: 51
 fraction of BK000964.3 positions covered by intra-unit repeated 31-mers: 0.387
