@@ -1,0 +1,13 @@
+MU069435.1 vs BK000964.3[12252..43380], ungapped: 31129/31129 identical (100.00%)
+
+mm39: 311 rDNA circles in 80/84 samples; length median 398, min 75, max 15784; >10kb: 32
+BK region spanned: [('IGS', 260), ("28S,3'ETS", 24), ('28S', 8), ("3'ETS", 8), ("3'ETS,IGS", 8), ("28S,3'ETS,IGS", 3)]
+start position (kb on BK000964.3) histogram: [(12, 42), (13, 11), (14, 10), (15, 21), (16, 41), (17, 4), (18, 6), (19, 35), (20, 12), (21, 4), (22, 3), (23, 2), (24, 34), (25, 8), (26, 3), (27, 5), (32, 6), (35, 3), (37, 1), (38, 1), (39, 1), (40, 5), (41, 4), (42, 48), (43, 1)]
+distinct coordinate pairs 282 ; top recurrent [((12584, 28043), 22), ((12621, 28043), 8), ((1066, 1201), 2), ((20096, 29817), 1), ((28739, 29817), 1), ((4561, 4712), 1), ((8238, 8398), 1), ((4512, 4687), 1)]
+
+mm10: rRNA-gene-overlapping circles total 0 in 0 samples
+mm10 rRNA gene loci hit: []
+mm10 non-canonical contigs present: []
+mm10 chrM circles: 146
+
+samples in mm39 bed without metadata match: []

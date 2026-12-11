@@ -1,0 +1,1221 @@
+sample	age	kind	canA	canB	d	ins	subtype	mh	rep
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	32178	26059	39186		duplication_or_backsplice	43	1
+CbY1	young	split	16508	15111	43908		duplication_or_backsplice	7	1
+CbY1	young	split	20864	22816	1951		deletion	6	1
+CbY1	young	split	21686	23388	1701		deletion	4	1
+CbY1	young	split	17158	16011	44158		duplication_or_backsplice	3	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3523	932	42714		duplication_or_backsplice	3	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15380	17166	1785		deletion	1	0
+CbY1	young	split	15632	19241	3608		deletion	37	1
+CbY1	young	split	16677	14448	43076		duplication_or_backsplice	12	0
+CbY1	young	split	18264	16031	43072		duplication_or_backsplice	6	0
+CbY1	young	split	18232	15636	42709		duplication_or_backsplice	3	1
+CbY1	young	split	23223	24986	1762		deletion	3	1
+CbY1	young	split	16403	15041	43943		duplication_or_backsplice	3	1
+CbY1	young	split	23136	25930	2793		deletion	36	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15595	19158	3562		deletion	6	0
+CbY1	young	split	16464	15462	44303		duplication_or_backsplice	3	1
+CbY1	young	split	18801	15348	41852		duplication_or_backsplice	20	0
+CbY1	young	split	22497	21143	43951		duplication_or_backsplice	7	1
+CbY1	young	split	23009	19301	41597		duplication_or_backsplice	1	1
+CbY1	young	split	25725	31868	6142		deletion	8	1
+CbY1	young	split	21163	18211	42353		duplication_or_backsplice	4	1
+CbY1	young	split	17086	15520	43739		duplication_or_backsplice	4	1
+CbY1	young	split	15399	17015	1615		deletion	4	0
+CbY1	young	split	15395	16994	1598		deletion	4	0
+CbY1	young	split	16452	15128	43981		duplication_or_backsplice	10	1
+CbY1	young	split	15152	16383	1230		deletion	9	1
+CbY1	young	split	21299	19394	43400		duplication_or_backsplice	8	1
+CbY1	young	split	23634	20639	42310		duplication_or_backsplice	4	1
+CbY1	young	split	21533	22955	1421		deletion	3	1
+CbY1	young	split	15632	19241	3608		deletion	37	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	16839	19680	2840		deletion	28	1
+CbY1	young	split	19003	17140	43442		duplication_or_backsplice	5	1
+CbY1	young	split	16484	15402	44223		duplication_or_backsplice	4	0
+CbY1	young	split	14722	16069	1346		deletion	5	1
+CbY1	young	split	18780	17702	44227		duplication_or_backsplice	2	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26694	25678	44289		duplication_or_backsplice	4	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26641	25129	43793		duplication_or_backsplice	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17171	16007	44141		duplication_or_backsplice	4	1
+CbY1	young	split	18649	17530	44186		duplication_or_backsplice	3	0
+CbY1	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	22228	24927	2698		deletion	2	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbY1	young	split	16210	17381	1170		deletion	6	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	19015	16924	43214		duplication_or_backsplice	26	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	22015	20384	43674		duplication_or_backsplice	4	1
+CbY1	young	split	16311	20249	3937		deletion	12	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	18264	16031	43072		duplication_or_backsplice	6	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17854	19109	1254		deletion	4	1
+CbY1	young	split	26517	23275	42063		duplication_or_backsplice	15	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15593	19156	3562		deletion	6	0
+CbY1	young	split	17287	15532	43550		duplication_or_backsplice	4	1
+CbY1	young	split	21788	23077	1288		deletion	1	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17158	16140	44287		duplication_or_backsplice	4	0
+CbY1	young	split	17034	14990	43261		duplication_or_backsplice	0	0
+CbY1	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	22966	21534	43873		duplication_or_backsplice	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	24547	26140	1592		deletion	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15632	19241	3608		deletion	37	1
+CbY1	young	split	17300	15263	43268		duplication_or_backsplice	2	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26491	25105	43919		duplication_or_backsplice	8	1
+CbY1	young	split	15777	17094	1316		deletion	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23239	25693	2453		deletion	9	1
+CbY1	young	split	17690	16559	44174		duplication_or_backsplice	4	1
+CbY1	young	split	21846	23418	1571		deletion	7	1
+CbY1	young	split	17884	15125	42546		duplication_or_backsplice	1	1
+CbY1	young	split	17175	16011	44141		duplication_or_backsplice	4	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	15786	13747	43266		duplication_or_backsplice	4	1
+CbY1	young	split	23428	21044	42921		duplication_or_backsplice	4	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	25210	23008	43103		duplication_or_backsplice	5	1
+CbY1	young	split	17639	16516	44182		duplication_or_backsplice	6	0
+CbY1	young	split	15132	16769	1636		deletion	5	1
+CbY1	young	split	23079	20507	42733		duplication_or_backsplice	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17226	15579	43658		duplication_or_backsplice	4	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	19364	15745	41686		duplication_or_backsplice	5	0
+CbY1	young	split	23002	19294	41597		duplication_or_backsplice	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	39510	21919	27714		duplication_or_backsplice	8	1
+CbY1	young	split	15249	16350	1100		deletion	4	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	21103	22632	1528		deletion	4	1
+CbY1	young	split	15476	19045	3568		deletion	50	1
+CbY1	young	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbY1	young	split	26112	21674	40867		duplication_or_backsplice	3	1
+CbY1	young	split	16476	18520	2043		deletion	6	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	19577	15947	41675		duplication_or_backsplice	31	1
+CbY1	young	split	19415	17421	43311		duplication_or_backsplice	0	1
+CbY1	young	split	18259	16022	43068		duplication_or_backsplice	4	0
+CbY1	young	split	19157	15596	41744		duplication_or_backsplice	6	0
+CbY1	young	split	17160	14919	43064		duplication_or_backsplice	3	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	22897	20740	43148		duplication_or_backsplice	1	1
+CbY1	young	split	17277	15097	43125		duplication_or_backsplice	0	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	16268	17567	1298		deletion	5	0
+CbY1	young	split	23002	19294	41597		duplication_or_backsplice	5	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15048	16503	1454		deletion	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	22330	21253	44228		duplication_or_backsplice	7	1
+CbY1	young	split	17081	18515	1433		deletion	0	0
+CbY1	young	split	17597	16439	44147		duplication_or_backsplice	5	0
+CbY1	young	split	23083	22049	44271		duplication_or_backsplice	1	1
+CbY1	young	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbY1	young	split	16311	20249	3937		deletion	12	1
+CbY1	young	split	5592	4523	44236		duplication_or_backsplice	2	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	15632	19241	3608		deletion	37	1
+CbY1	young	split	18821	15381	41865		duplication_or_backsplice	30	1
+CbY1	young	split	26013	24376	43668		duplication_or_backsplice	6	1
+CbY1	young	split	17824	14985	42466		duplication_or_backsplice	0	1
+CbY1	young	split	40293	25098	30110		duplication_or_backsplice	0	1
+CbY1	young	split	16425	15116	43996		duplication_or_backsplice	4	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	24340	22638	43603		duplication_or_backsplice	7	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	17154	18227	1072		deletion	7	1
+CbY1	young	split	17075	16048	44278		duplication_or_backsplice	9	0
+CbY1	young	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbY1	young	split	16318	14761	43748		duplication_or_backsplice	3	1
+CbY1	young	split	19422	17428	43311		duplication_or_backsplice	6	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17661	15119	42763		duplication_or_backsplice	7	1
+CbY1	young	split	17161	16152	44296		duplication_or_backsplice	4	0
+CbY1	young	split	17754	15679	43230		duplication_or_backsplice	2	1
+CbY1	young	split	19415	17421	43311		duplication_or_backsplice	0	1
+CbY1	young	split	24578	23025	43752		duplication_or_backsplice	10	1
+CbY1	young	split	26066	16562	35801		duplication_or_backsplice	17	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15887	17148	1260		deletion	4	1
+CbY1	young	split	26108	24898	44095		duplication_or_backsplice	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17160	16023	44168		duplication_or_backsplice	3	0
+CbY1	young	split	17214	18989	1774		deletion	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23002	19294	41597		duplication_or_backsplice	5	1
+CbY1	young	split	19157	15596	41744		duplication_or_backsplice	6	0
+CbY1	young	split	17112	15999	44192		duplication_or_backsplice	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17619	16033	43719		duplication_or_backsplice	0	0
+CbY1	young	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbY1	young	split	17277	15096	43124		duplication_or_backsplice	0	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbY1	young	split	26114	24879	44070		duplication_or_backsplice	3	1
+CbY1	young	split	17186	15759	43878		duplication_or_backsplice	4	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26594	40029	13434		deletion	3	1
+CbY1	young	split	17244	15052	43113		duplication_or_backsplice	9	1
+CbY1	young	split	23136	25930	2793		deletion	36	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	17290	16119	44134		duplication_or_backsplice	9	1
+CbY1	young	split	21610	19222	42917		duplication_or_backsplice	4	1
+CbY1	young	split	17247	18549	1301		deletion	17	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	18784	17287	43808		duplication_or_backsplice	8	1
+CbY1	young	split	16492	15366	44179		duplication_or_backsplice	4	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	19047	15401	41659		duplication_or_backsplice	13	1
+CbY1	young	split	17117	15823	44011		duplication_or_backsplice	0	1
+CbY1	young	split	18818	16738	43225		duplication_or_backsplice	3	1
+CbY1	young	split	24515	22464	43254		duplication_or_backsplice	6	1
+CbY1	young	split	39317	26442	32430		duplication_or_backsplice	10	0
+CbY1	young	split	23214	24976	1761		deletion	4	1
+CbY1	young	split	26615	23379	42069		duplication_or_backsplice	26	1
+CbY1	young	split	17306	16016	44015		duplication_or_backsplice	3	1
+CbY1	young	split	19378	18012	43939		duplication_or_backsplice	1	1
+CbY1	young	split	23209	21935	44031		duplication_or_backsplice	3	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	16782	17833	1050		deletion	0	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23273	21758	43790		duplication_or_backsplice	4	1
+CbY1	young	split	16472	15047	43880		duplication_or_backsplice	0	1
+CbY1	young	split	14709	16150	1440		deletion	0	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17038	14993	43260		duplication_or_backsplice	4	0
+CbY1	young	split	15152	16375	1222		deletion	8	1
+CbY1	young	split	20843	19170	43632		duplication_or_backsplice	3	0
+CbY1	young	split	17147	16010	44168		duplication_or_backsplice	5	0
+CbY1	young	split	17673	16121	43753		duplication_or_backsplice	3	1
+CbY1	young	split	5746	4624	44183		duplication_or_backsplice	3	0
+CbY1	young	split	25004	26251	1246		deletion	7	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23263	22102	44144		duplication_or_backsplice	11	1
+CbY1	young	split	17038	14993	43260		duplication_or_backsplice	4	0
+CbY1	young	split	26653	39983	13329		deletion	8	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	38958	22275	28622		duplication_or_backsplice	13	1
+CbY1	young	split	16473	14341	43173		duplication_or_backsplice	3	0
+CbY1	young	split	17260	18736	1475		deletion	4	1
+CbY1	young	split	19283	17633	43655		duplication_or_backsplice	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17257	16108	44156		duplication_or_backsplice	1	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	18309	17068	44064		duplication_or_backsplice	1	1
+CbY1	young	split	17221	14955	43039		duplication_or_backsplice	5	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23331	21661	43635		duplication_or_backsplice	0	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15468	16564	1095		deletion	4	1
+CbY1	young	split	32178	26059	39186		duplication_or_backsplice	43	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	20963	19423	43765		duplication_or_backsplice	8	1
+CbY1	young	split	15410	16628	1217		deletion	5	0
+CbY1	young	split	23741	21514	43078		duplication_or_backsplice	6	1
+CbY1	young	split	16490	14388	43203		duplication_or_backsplice	6	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	16377	17387	1009		deletion	3	1
+CbY1	young	split	20986	19199	43518		duplication_or_backsplice	5	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26120	23992	43177		duplication_or_backsplice	3	1
+CbY1	young	split	40309	24873	29869		duplication_or_backsplice	6	1
+CbY1	young	split	17116	15213	43402		duplication_or_backsplice	6	0
+CbY1	young	split	16501	15104	43908		duplication_or_backsplice	7	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15595	19158	3562		deletion	6	0
+CbY1	young	split	17239	16234	44300		duplication_or_backsplice	7	0
+CbY1	young	split	19415	17421	43311		duplication_or_backsplice	0	1
+CbY1	young	split	25126	26535	1408		deletion	4	1
+CbY1	young	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbY1	young	split	3536	945	42714		duplication_or_backsplice	0	0
+CbY1	young	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbY1	young	split	24310	22786	43781		duplication_or_backsplice	1	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15476	19045	3568		deletion	50	1
+CbY1	young	split	18693	15230	41842		duplication_or_backsplice	3	1
+CbY1	young	split	16839	19680	2840		deletion	28	1
+CbY1	young	split	23274	41628	18353		deletion	9	1
+CbY1	young	split	15389	14377	44293		duplication_or_backsplice	4	0
+CbY1	young	split	17175	16011	44141		duplication_or_backsplice	4	0
+CbY1	young	split	17280	15525	43550		duplication_or_backsplice	2	1
+CbY1	young	split	19783	21524	1740		deletion	8	1
+CbY1	young	split	32177	41618	9440		deletion	26	1
+CbY1	young	split	15593	17183	1589		deletion	0	0
+CbY1	young	split	18581	17369	44093		duplication_or_backsplice	3	1
+CbY1	young	split	17278	15256	43283		duplication_or_backsplice	4	0
+CbY1	young	split	23199	21213	43319		duplication_or_backsplice	3	1
+CbY1	young	split	32775	25999	38529		duplication_or_backsplice	0	1
+CbY1	young	split	18707	15231	41829		duplication_or_backsplice	7	1
+CbY1	young	split	18827	16738	43216		duplication_or_backsplice	9	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	16478	15397	44224		duplication_or_backsplice	4	0
+CbY1	young	split	15632	19241	3608		deletion	37	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	31848	25681	39138		duplication_or_backsplice	20	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	26622	33389	6766		deletion	50	1
+CbY1	young	split	23421	22377	44261		duplication_or_backsplice	2	1
+CbY1	young	split	25725	31868	6142		deletion	8	1
+CbY1	young	split	17690	16665	44280		duplication_or_backsplice	2	1
+CbY1	young	split	22486	21193	44012		duplication_or_backsplice	4	1
+CbY1	young	split	19823	17125	42607		duplication_or_backsplice	8	1
+CbY1	young	split	15794	19437	3642		deletion	50	1
+CbY1	young	split	25998	16494	35801		duplication_or_backsplice	16	1
+CbY1	young	split	23592	21610	43323		duplication_or_backsplice	4	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	16481	15361	44185		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23772	20957	42490		duplication_or_backsplice	7	0
+CbY1	young	split	23320	21485	43470		duplication_or_backsplice	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	15932	16989	1056		deletion	0	1
+CbY1	young	split	21772	23451	1678		deletion	3	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23807	22636	44134		duplication_or_backsplice	5	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	19415	17421	43311		duplication_or_backsplice	0	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	16490	14366	43181		duplication_or_backsplice	6	0
+CbY1	young	split	14722	16069	1346		deletion	5	1
+CbY1	young	split	17267	15085	43123		duplication_or_backsplice	2	1
+CbY1	young	split	21719	20198	43784		duplication_or_backsplice	12	1
+CbY1	young	split	20820	19072	43557		duplication_or_backsplice	5	1
+CbY1	young	split	17107	15288	43486		duplication_or_backsplice	2	0
+CbY1	young	split	19437	15795	41663		duplication_or_backsplice	4	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY1	young	split	17121	16023	44207		duplication_or_backsplice	2	0
+CbY1	young	split	31848	25681	39138		duplication_or_backsplice	20	1
+CbY1	young	split	24043	16058	37320		duplication_or_backsplice	5	1
+CbY1	young	split	5589	4520	44236		duplication_or_backsplice	0	0
+CbY1	young	split	19154	17369	43520		duplication_or_backsplice	2	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	split	23277	22087	44115		duplication_or_backsplice	2	1
+CbY1	young	split	17287	15725	43743		duplication_or_backsplice	3	1
+CbY1	young	split	17141	15670	43834		duplication_or_backsplice	2	1
+CbY1	young	split	3535	944	42714		duplication_or_backsplice	0	0
+CbY1	young	pair	3402	1135		43040			0
+CbY1	young	pair	16196	14202		43313			1
+CbY1	young	pair	3243	1120		43184			0
+CbY1	young	pair	17090	15519		43736			1
+CbY1	young	pair	3279	1118		43146			0
+CbY1	young	pair	3319	1094		43082			0
+CbY1	young	pair	3349	1151		43109			0
+CbY1	young	pair	3366	1293		43234			0
+CbY1	young	pair	3275	1095		43127			0
+CbY1	young	pair	3374	1082		43015			0
+CbY1	young	pair	16982	15895		44220			0
+CbY1	young	pair	3366	1112		43053			0
+CbY1	young	pair	26501	22276		41082			1
+CbY1	young	pair	3258	1100		43149			0
+CbY1	young	pair	3333	1067		43041			0
+CbY1	young	pair	3345	1104		43066			0
+CbY1	young	pair	16960	15257		43604			0
+CbY1	young	pair	3306	1115		43116			0
+CbY1	young	pair	3405	1167		43069			0
+CbY1	young	pair	26275	22174		41206			1
+CbY1	young	pair	19550	17250		43007			1
+CbY1	young	pair	3411	1106		43002			0
+CbY1	young	pair	3392	1091		43006			0
+CbY1	young	pair	21307	17310		41310			1
+CbY1	young	pair	16506	15461		44262			1
+CbY1	young	pair	18713	17568		44162			1
+CbY1	young	pair	3350	1210		43167			0
+CbY1	young	pair	41948	23462		26821			1
+CbY1	young	pair	24117	26671		2555			1
+CbY1	young	pair	3285	1155		43177			0
+CbY1	young	pair	17791	15989		43505			1
+CbY1	young	pair	21193	19305		43419			1
+CbY1	young	pair	3376	1064		42995			0
+CbY1	young	pair	3415	1166		43058			0
+CbY1	young	pair	17495	14908		42720			0
+CbY1	young	pair	17306	15698		43699			1
+CbY1	young	pair	19719	18471		44059			1
+CbY1	young	pair	3359	1203		43151			0
+CbY1	young	pair	3371	1074		43010			0
+CbY1	young	pair	3334	1135		43108			0
+CbY1	young	pair	3401	1081		42987			0
+CbY1	young	pair	3377	1095		43025			0
+CbY1	young	pair	22852	19471		41926			1
+CbY1	young	pair	22818	19456		41945			1
+CbY1	young	pair	3306	1201		43202			0
+CbY1	young	pair	19237	17588		43658			1
+CbY1	young	pair	3383	1070		42994			0
+CbY1	young	pair	3262	1067		43112			0
+CbY1	young	pair	17055	15685		43937			1
+CbY1	young	pair	20615	23298		2684			1
+CbY1	young	pair	21480	20384		44211			1
+CbY1	young	pair	3409	1248		43146			0
+CbY1	young	pair	3324	1082		43065			0
+CbY1	young	pair	16317	15021		44011			1
+CbY1	young	pair	19222	17734		43819			1
+CbY1	young	pair	24502	23076		43881			1
+CbY1	young	pair	17089	15673		43891			1
+CbY1	young	pair	3356	1124		43075			0
+CbY1	young	pair	19214	17592		43685			1
+CbY1	young	pair	16519	15482		44270			1
+CbY1	young	pair	3360	1105		43052			0
+CbY1	young	pair	25652	23148		42803			1
+CbY1	young	pair	3360	1108		43055			0
+CbY1	young	pair	3197	1078		43188			0
+CbY1	young	pair	17024	15230		43513			0
+CbY1	young	pair	3361	1105		43051			0
+CbY1	young	pair	3421	1084		42970			0
+CbY1	young	pair	16906	14476		42877			1
+CbY1	young	pair	22833	19618		42092			1
+CbY1	young	pair	3312	1121		43116			0
+CbY1	young	pair	3398	1120		43029			0
+CbY1	young	pair	3374	1071		43004			0
+CbY1	young	pair	15047	18642		3596			1
+CbY1	young	pair	3342	1097		43062			0
+CbY1	young	pair	17028	15068		43347			1
+CbY1	young	pair	3404	1102		43005			0
+CbY1	young	pair	17426	15591		43472			0
+CbY1	young	pair	3362	1090		43035			0
+CbY1	young	pair	3344	1207		43170			0
+CbY1	young	pair	3349	1073		43031			0
+CbY1	young	pair	18429	17247		44125			0
+CbY1	young	pair	17034	15807		44080			1
+CbY1	young	pair	3347	1200		43160			0
+CbY1	young	pair	19249	17725		43783			1
+CbY1	young	pair	3417	1111		43001			0
+CbY1	young	pair	3405	1125		43027			0
+CbY1	young	pair	23490	17494		39311			1
+CbY1	young	pair	3342	1084		43049			0
+CbY1	young	pair	22839	19443		41911			1
+CbY1	young	pair	3414	1231		43124			0
+CbY1	young	pair	3404	1174		43077			0
+CbY1	young	pair	16854	15260		43713			1
+CbY1	young	pair	3327	1091		43071			0
+CbY1	young	pair	3395	1140		43052			0
+CbY1	young	pair	3299	1166		43174			0
+CbY1	young	pair	3291	1024		43040			0
+CbY1	young	pair	3391	1136		43052			0
+CbY1	young	pair	17870	16689		44126			0
+CbY1	young	pair	21136	23472		2337			1
+CbY1	young	pair	3260	1061		43108			0
+CbY1	young	pair	3252	1091		43146			0
+CbY1	young	pair	3364	1092		43035			0
+CbY1	young	pair	3358	1172		43121			0
+CbY1	young	pair	23169	21772		43910			1
+CbY1	young	pair	17347	16178		44138			1
+CbY2	young	split	16495	15101	43911		duplication_or_backsplice	5	1
+CbY2	young	split	15990	14764	44079		duplication_or_backsplice	1	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	23478	20968	42795		duplication_or_backsplice	4	1
+CbY2	young	split	18801	15348	41852		duplication_or_backsplice	20	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	21669	23341	1671		deletion	4	1
+CbY2	young	split	18821	15381	41865		duplication_or_backsplice	30	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16311	20249	3937		deletion	12	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	20809	23379	2569		deletion	11	1
+CbY2	young	split	20286	16358	41377		duplication_or_backsplice	8	1
+CbY2	young	split	35922	42255	6332		deletion	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY2	young	split	17916	16021	43410		duplication_or_backsplice	2	0
+CbY2	young	split	24237	22587	43655		duplication_or_backsplice	3	1
+CbY2	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	25725	31868	6142		deletion	8	1
+CbY2	young	split	25122	22120	42303		duplication_or_backsplice	8	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16311	20249	3937		deletion	12	1
+CbY2	young	split	16564	17614	1049		deletion	3	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19353	23159	3805		deletion	6	1
+CbY2	young	split	17247	16234	44292		duplication_or_backsplice	7	0
+CbY2	young	split	42248	16991	20048		deletion	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15982	19614	3631		deletion	4	1
+CbY2	young	split	14956	19683	4726		deletion	30	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	32123	23225	36407		duplication_or_backsplice	5	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17676	15132	42761		duplication_or_backsplice	8	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	22269	21135	44171		duplication_or_backsplice	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15476	19045	3568		deletion	50	1
+CbY2	young	split	17190	19282	2091		deletion	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	26158	22547	41694		duplication_or_backsplice	1	1
+CbY2	young	split	17683	16205	43827		duplication_or_backsplice	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17694	19110	1415		deletion	3	1
+CbY2	young	split	17647	15685	43343		duplication_or_backsplice	6	1
+CbY2	young	split	16502	15468	44271		duplication_or_backsplice	7	1
+CbY2	young	split	15632	19241	3608		deletion	37	1
+CbY2	young	split	17220	16156	44241		duplication_or_backsplice	4	0
+CbY2	young	split	23279	21451	43477		duplication_or_backsplice	5	1
+CbY2	young	split	16671	15382	44016		duplication_or_backsplice	5	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	26110	23102	42297		duplication_or_backsplice	5	1
+CbY2	young	split	22621	21246	43930		duplication_or_backsplice	6	1
+CbY2	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY2	young	split	21230	22365	1134		deletion	1	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19155	15594	41744		duplication_or_backsplice	6	0
+CbY2	young	split	20885	19209	43629		duplication_or_backsplice	3	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	26548	24430	43187		duplication_or_backsplice	7	1
+CbY2	young	split	23539	25724	2184		deletion	9	1
+CbY2	young	split	17597	16439	44147		duplication_or_backsplice	5	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19155	15594	41744		duplication_or_backsplice	6	0
+CbY2	young	split	17897	15084	42492		duplication_or_backsplice	7	1
+CbY2	young	split	15632	19241	3608		deletion	37	1
+CbY2	young	split	26356	39233	12876		deletion	24	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16511	15101	43895		duplication_or_backsplice	3	1
+CbY2	young	split	16349	20287	3937		deletion	25	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	26441	39318	12876		deletion	10	0
+CbY2	young	split	9446	8205	44064		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	20530	22356	1825		deletion	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	18512	15027	41820		duplication_or_backsplice	11	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17110	15194	43389		duplication_or_backsplice	5	0
+CbY2	young	split	25122	22120	42303		duplication_or_backsplice	8	1
+CbY2	young	split	17708	15539	43136		duplication_or_backsplice	22	1
+CbY2	young	split	16620	15235	43920		duplication_or_backsplice	3	0
+CbY2	young	split	16473	14891	43723		duplication_or_backsplice	4	0
+CbY2	young	split	23220	22030	44115		duplication_or_backsplice	4	1
+CbY2	young	split	22539	21479	44245		duplication_or_backsplice	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	18680	45279	26598		duplication_or_backsplice	5	1
+CbY2	young	split	15946	19578	3631		deletion	31	1
+CbY2	young	split	22851	21514	43968		duplication_or_backsplice	5	0
+CbY2	young	split	32178	23266	36393		duplication_or_backsplice	14	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16502	15468	44271		duplication_or_backsplice	7	1
+CbY2	young	split	21030	19279	43554		duplication_or_backsplice	3	1
+CbY2	young	split	23040	24622	1581		deletion	5	1
+CbY2	young	split	23272	22082	44115		duplication_or_backsplice	15	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17683	16205	43827		duplication_or_backsplice	3	1
+CbY2	young	split	23438	22144	44011		duplication_or_backsplice	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19015	16924	43214		duplication_or_backsplice	26	1
+CbY2	young	split	16311	20249	3937		deletion	12	1
+CbY2	young	split	22356	20532	43481		duplication_or_backsplice	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	18828	16738	43215		duplication_or_backsplice	8	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	21757	24446	2688		deletion	7	1
+CbY2	young	split	16509	14937	43733		duplication_or_backsplice	6	0
+CbY2	young	split	15550	16869	1318		deletion	3	1
+CbY2	young	split	32178	39192	7013		deletion	28	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16475	14338	43168		duplication_or_backsplice	3	1
+CbY2	young	split	17075	16048	44278		duplication_or_backsplice	9	0
+CbY2	young	split	1176	49	44178		duplication_or_backsplice	2	0
+CbY2	young	split	19436	15795	41664		duplication_or_backsplice	50	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15026	18513	3486		deletion	11	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	13068	11815	44052		duplication_or_backsplice	4	0
+CbY2	young	split	25574	32176	6601		deletion	50	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	22265	21136	44176		duplication_or_backsplice	5	1
+CbY2	young	split	23472	22063	43896		duplication_or_backsplice	7	1
+CbY2	young	split	17231	18536	1304		deletion	1	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	20822	22841	2018		deletion	3	0
+CbY2	young	split	23444	21919	43780		duplication_or_backsplice	7	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	21601	23088	1486		deletion	3	1
+CbY2	young	split	39762	42109	2346		deletion	0	1
+CbY2	young	split	15476	19045	3568		deletion	50	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15993	17113	1119		deletion	2	1
+CbY2	young	split	23807	22640	44138		duplication_or_backsplice	5	1
+CbY2	young	split	21836	19352	42821		duplication_or_backsplice	4	0
+CbY2	young	split	16566	14983	43722		duplication_or_backsplice	4	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16482	15386	44209		duplication_or_backsplice	4	0
+CbY2	young	split	16349	20287	3937		deletion	25	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	25176	23949	44078		duplication_or_backsplice	0	1
+CbY2	young	split	26338	23878	42845		duplication_or_backsplice	4	1
+CbY2	young	split	18855	17331	43781		duplication_or_backsplice	13	1
+CbY2	young	split	17259	16110	44156		duplication_or_backsplice	9	0
+CbY2	young	split	17871	16145	43579		duplication_or_backsplice	2	0
+CbY2	young	split	15208	16613	1404		deletion	9	0
+CbY2	young	split	22180	20183	43308		duplication_or_backsplice	8	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16841	14956	43420		duplication_or_backsplice	0	1
+CbY2	young	split	17687	16209	43827		duplication_or_backsplice	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	20857	19550	43998		duplication_or_backsplice	0	1
+CbY2	young	split	18690	16619	43234		duplication_or_backsplice	2	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17894	15518	42929		duplication_or_backsplice	2	1
+CbY2	young	split	19577	15947	41675		duplication_or_backsplice	31	1
+CbY2	young	split	17111	15959	44153		duplication_or_backsplice	5	1
+CbY2	young	split	11611	10360	44054		duplication_or_backsplice	1	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	22581	25641	3059		deletion	3	1
+CbY2	young	split	17287	15063	43081		duplication_or_backsplice	2	1
+CbY2	young	split	17131	16022	44196		duplication_or_backsplice	5	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	22181	20970	44094		duplication_or_backsplice	6	0
+CbY2	young	split	1176	49	44178		duplication_or_backsplice	2	0
+CbY2	young	split	42858	39630	42077		duplication_or_backsplice	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15381	16674	1292		deletion	4	0
+CbY2	young	split	1178	51	44178		duplication_or_backsplice	2	0
+CbY2	young	split	26026	39160	13133		deletion	3	1
+CbY2	young	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbY2	young	split	17690	16212	43827		duplication_or_backsplice	3	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	21815	19768	43258		duplication_or_backsplice	7	1
+CbY2	young	split	26537	22175	40943		duplication_or_backsplice	5	1
+CbY2	young	split	15476	19045	3568		deletion	50	1
+CbY2	young	split	41725	32099	35679		duplication_or_backsplice	6	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15632	19241	3608		deletion	37	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	17683	16205	43827		duplication_or_backsplice	3	1
+CbY2	young	split	24340	22638	43603		duplication_or_backsplice	7	1
+CbY2	young	split	16340	15146	44111		duplication_or_backsplice	2	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	42526	39301	42080		duplication_or_backsplice	2	0
+CbY2	young	split	15632	19241	3608		deletion	37	1
+CbY2	young	split	23188	22101	44218		duplication_or_backsplice	4	1
+CbY2	young	split	1176	49	44178		duplication_or_backsplice	2	0
+CbY2	young	split	21499	27762	6262		deletion	5	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	23233	39160	15926		deletion	4	1
+CbY2	young	split	18553	17361	44113		duplication_or_backsplice	3	1
+CbY2	young	split	17640	16502	44167		duplication_or_backsplice	4	0
+CbY2	young	split	21257	23006	1748		deletion	7	1
+CbY2	young	split	16566	14983	43722		duplication_or_backsplice	4	0
+CbY2	young	split	23206	20971	43070		duplication_or_backsplice	6	1
+CbY2	young	split	17894	15518	42929		duplication_or_backsplice	2	1
+CbY2	young	split	22188	20806	43923		duplication_or_backsplice	5	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	24219	22857	43943		duplication_or_backsplice	6	1
+CbY2	young	split	19020	17650	43935		duplication_or_backsplice	7	1
+CbY2	young	split	24236	21864	42933		duplication_or_backsplice	9	1
+CbY2	young	split	16494	22190	5695		deletion	6	0
+CbY2	young	split	21802	23026	1223		deletion	5	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	14722	16074	1351		deletion	5	1
+CbY2	young	split	26372	24838	43771		duplication_or_backsplice	4	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	26644	39968	13323		deletion	4	1
+CbY2	young	split	24522	23477	44260		duplication_or_backsplice	5	1
+CbY2	young	split	15470	16866	1395		deletion	2	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	16566	14983	43722		duplication_or_backsplice	4	0
+CbY2	young	split	21679	23172	1492		deletion	4	1
+CbY2	young	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbY2	young	split	24179	22568	43694		duplication_or_backsplice	4	1
+CbY2	young	split	16674	14950	43581		duplication_or_backsplice	7	0
+CbY2	young	split	18527	16957	43735		duplication_or_backsplice	1	0
+CbY2	young	split	15966	17542	1575		deletion	3	1
+CbY2	young	split	16311	20249	3937		deletion	12	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	15744	19365	3620		deletion	5	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	25691	24377	43991		duplication_or_backsplice	10	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	21429	23034	1604		deletion	3	1
+CbY2	young	split	23231	20407	42481		duplication_or_backsplice	6	1
+CbY2	young	split	20826	19288	43767		duplication_or_backsplice	3	1
+CbY2	young	split	21502	23992	2489		deletion	3	1
+CbY2	young	split	15632	19241	3608		deletion	37	1
+CbY2	young	split	25725	31868	6142		deletion	8	1
+CbY2	young	split	26856	39705	12848		deletion	14	1
+CbY2	young	split	17066	16034	44273		duplication_or_backsplice	9	0
+CbY2	young	split	23375	39485	16109		deletion	29	1
+CbY2	young	split	17683	16205	43827		duplication_or_backsplice	3	1
+CbY2	young	split	25725	31868	6142		deletion	8	1
+CbY2	young	split	15476	19045	3568		deletion	50	1
+CbY2	young	split	17683	16205	43827		duplication_or_backsplice	3	1
+CbY2	young	split	20286	16350	41369		duplication_or_backsplice	25	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19203	20906	1702		deletion	4	0
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	split	19833	16006	41478		duplication_or_backsplice	0	1
+CbY2	young	split	1174	47	44178		duplication_or_backsplice	0	0
+CbY2	young	pair	16352	14486		43441			1
+CbY2	young	pair	17188	15730		43849			0
+CbY2	young	pair	17527	16341		44121			1
+CbY2	young	pair	17426	16227		44108			0
+CbY2	young	pair	26333	25256		44230			1
+CbY2	young	pair	26519	16147		34935			1
+CbY2	young	pair	717	16264		15548			0
+CbY2	young	pair	704	16307		15604			0
+CbY2	young	pair	16242	14550		43615			1
+CbY2	young	pair	15571	14495		44231			1
+CbY2	young	pair	21378	23430		2053			1
+CbY2	young	pair	21366	19082		43023			1
+CbY2	young	pair	19051	17637		43893			1
+CbY2	young	pair	23376	22366		44297			1
+CbY2	young	pair	17946	16471		43832			0
+CbY2	young	pair	17395	15724		43636			0
+CbY2	young	pair	19135	16869		43041			1
+CbY2	young	pair	17725	16337		43919			1
+CbY2	young	pair	16075	24527		8453			1
+CbY2	young	pair	16192	15157		44272			0
+CbY2	young	pair	16350	14440		43397			1
+CbY2	young	pair	21104	18562		42765			1
+CbY2	young	pair	24347	26370		2024			1
+CbY2	young	pair	17854	15735		43188			0
+CbY2	young	pair	23357	16681		38631			1
+CbY2	young	pair	22836	21320		43791			1
+CbY2	young	pair	17651	15704		43360			0
+CbY2	young	pair	16244	14183		43246			1
+CbY2	young	pair	19117	17948		44138			1
+CbY2	young	pair	16415	18808		2394			1
+CbY2	young	pair	17387	16244		44164			0
+CbA1	aged	split	23136	25930	2793		deletion	36	1
+CbA1	aged	split	15476	19045	3568		deletion	50	1
+CbA1	aged	split	23375	39033	15657		deletion	11	1
+CbA1	aged	split	23231	20407	42481		duplication_or_backsplice	6	1
+CbA1	aged	split	15595	19158	3562		deletion	6	0
+CbA1	aged	split	24192	22947	44060		duplication_or_backsplice	1	1
+CbA1	aged	split	18801	15348	41852		duplication_or_backsplice	20	0
+CbA1	aged	split	15595	19158	3562		deletion	6	0
+CbA1	aged	split	25574	32176	6601		deletion	50	1
+CbA1	aged	split	17896	19350	1453		deletion	3	0
+CbA1	aged	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbA1	aged	split	16441	15117	43981		duplication_or_backsplice	0	1
+CbA1	aged	split	17111	15959	44153		duplication_or_backsplice	5	1
+CbA1	aged	split	15026	18513	3486		deletion	11	0
+CbA1	aged	split	21813	18643	42135		duplication_or_backsplice	0	1
+CbA1	aged	split	15595	19158	3562		deletion	6	0
+CbA1	aged	split	14722	16069	1346		deletion	5	1
+CbA1	aged	split	18426	17001	43880		duplication_or_backsplice	4	0
+CbA1	aged	split	19015	16924	43214		duplication_or_backsplice	26	1
+CbA1	aged	split	21816	20492	43981		duplication_or_backsplice	10	1
+CbA1	aged	split	15347	18802	3454		deletion	20	0
+CbA1	aged	split	15488	16966	1477		deletion	4	1
+CbA1	aged	split	21902	23499	1596		deletion	5	1
+CbA1	aged	split	23221	21492	43576		duplication_or_backsplice	6	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	20952	22092	1139		deletion	5	1
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	22916	20762	43151		duplication_or_backsplice	11	1
+CbA1	aged	split	23136	32707	9570		deletion	25	1
+CbA1	aged	split	16311	20249	3937		deletion	12	1
+CbA1	aged	split	16480	15038	43863		duplication_or_backsplice	4	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	16504	15386	44187		duplication_or_backsplice	8	0
+CbA1	aged	split	17682	16014	43637		duplication_or_backsplice	3	1
+CbA1	aged	split	26459	23394	42240		duplication_or_backsplice	14	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	14983	16360	1376		deletion	5	1
+CbA1	aged	split	16454	15431	44282		duplication_or_backsplice	3	0
+CbA1	aged	split	17850	15733	43188		duplication_or_backsplice	3	0
+CbA1	aged	split	22197	23200	1002		deletion	0	1
+CbA1	aged	split	38982	23333	29656		duplication_or_backsplice	23	1
+CbA1	aged	split	16469	14898	43734		duplication_or_backsplice	5	0
+CbA1	aged	split	15424	21858	6433		deletion	0	0
+CbA1	aged	split	19364	15745	41686		duplication_or_backsplice	5	0
+CbA1	aged	split	17147	16010	44168		duplication_or_backsplice	5	0
+CbA1	aged	split	17941	16518	43882		duplication_or_backsplice	9	0
+CbA1	aged	split	17166	18410	1243		deletion	6	0
+CbA1	aged	split	17938	16173	43540		duplication_or_backsplice	4	0
+CbA1	aged	split	18821	15381	41865		duplication_or_backsplice	30	1
+CbA1	aged	split	22285	21195	44215		duplication_or_backsplice	6	1
+CbA1	aged	split	14495	15559	1063		deletion	6	1
+CbA1	aged	split	16686	15605	44224		duplication_or_backsplice	5	1
+CbA1	aged	split	16490	15056	43871		duplication_or_backsplice	4	1
+CbA1	aged	split	39762	42110	2347		deletion	1	1
+CbA1	aged	split	23751	22637	44191		duplication_or_backsplice	7	1
+CbA1	aged	split	24324	23023	44004		duplication_or_backsplice	2	1
+CbA1	aged	split	19157	15596	41744		duplication_or_backsplice	6	0
+CbA1	aged	split	20862	19427	43870		duplication_or_backsplice	1	1
+CbA1	aged	split	22872	21112	43545		duplication_or_backsplice	14	1
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	25168	26297	1128		deletion	4	1
+CbA1	aged	split	23277	22087	44115		duplication_or_backsplice	2	1
+CbA1	aged	split	16010	17125	1114		deletion	4	0
+CbA1	aged	split	16662	15257	43900		duplication_or_backsplice	14	0
+CbA1	aged	split	15632	19241	3608		deletion	37	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	16664	15474	44115		duplication_or_backsplice	7	1
+CbA1	aged	split	21352	23361	2008		deletion	4	1
+CbA1	aged	split	15632	19241	3608		deletion	37	1
+CbA1	aged	split	22278	21188	44215		duplication_or_backsplice	0	1
+CbA1	aged	split	25113	23374	43566		duplication_or_backsplice	4	1
+CbA1	aged	split	17700	15539	43144		duplication_or_backsplice	22	1
+CbA1	aged	split	26065	41411	15345		deletion	25	1
+CbA1	aged	split	20695	23005	2309		deletion	2	1
+CbA1	aged	split	15990	17510	1519		deletion	0	1
+CbA1	aged	split	17700	15539	43144		duplication_or_backsplice	22	1
+CbA1	aged	split	17949	16217	43573		duplication_or_backsplice	5	0
+CbA1	aged	split	25596	21940	41649		duplication_or_backsplice	2	1
+CbA1	aged	split	20835	22230	1394		deletion	3	1
+CbA1	aged	split	16467	15305	44143		duplication_or_backsplice	3	0
+CbA1	aged	split	16469	15425	44261		duplication_or_backsplice	6	0
+CbA1	aged	split	16478	14381	43208		duplication_or_backsplice	5	0
+CbA1	aged	split	23217	20969	43057		duplication_or_backsplice	7	1
+CbA1	aged	split	17315	14957	42947		duplication_or_backsplice	4	1
+CbA1	aged	split	15137	16774	1636		deletion	5	1
+CbA1	aged	split	21224	22517	1292		deletion	4	1
+CbA1	aged	split	25665	22959	42599		duplication_or_backsplice	4	1
+CbA1	aged	split	40420	25177	30062		duplication_or_backsplice	50	1
+CbA1	aged	split	17957	16194	43542		duplication_or_backsplice	0	0
+CbA1	aged	split	22979	21603	43929		duplication_or_backsplice	0	1
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	23559	22098	43844		duplication_or_backsplice	6	1
+CbA1	aged	split	21890	23961	2070		deletion	8	1
+CbA1	aged	split	15476	19045	3568		deletion	50	1
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	24229	23025	44101		duplication_or_backsplice	3	1
+CbA1	aged	split	17572	16462	44195		duplication_or_backsplice	1	0
+CbA1	aged	split	19157	15596	41744		duplication_or_backsplice	6	0
+CbA1	aged	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbA1	aged	split	15476	19045	3568		deletion	50	1
+CbA1	aged	split	17642	15461	43124		duplication_or_backsplice	2	1
+CbA1	aged	split	39005	23992	30292		duplication_or_backsplice	3	1
+CbA1	aged	split	15026	18513	3486		deletion	11	0
+CbA1	aged	split	22610	21190	43885		duplication_or_backsplice	5	1
+CbA1	aged	split	16612	15209	43902		duplication_or_backsplice	9	0
+CbA1	aged	split	16483	14962	43784		duplication_or_backsplice	0	0
+CbA1	aged	split	17319	15401	43387		duplication_or_backsplice	3	1
+CbA1	aged	split	23489	28047	4557		deletion	12	1
+CbA1	aged	split	17168	15580	43717		duplication_or_backsplice	4	0
+CbA1	aged	split	17652	15811	43464		duplication_or_backsplice	4	1
+CbA1	aged	split	18590	21941	3350		deletion	5	1
+CbA1	aged	split	17112	16003	44196		duplication_or_backsplice	3	1
+CbA1	aged	split	26460	24982	43827		duplication_or_backsplice	7	1
+CbA1	aged	split	26356	39233	12876		deletion	24	1
+CbA1	aged	split	40422	25179	30062		duplication_or_backsplice	52	1
+CbA1	aged	split	18283	16070	43092		duplication_or_backsplice	7	0
+CbA1	aged	split	24339	18634	39600		duplication_or_backsplice	4	1
+CbA1	aged	split	19364	15745	41686		duplication_or_backsplice	5	0
+CbA1	aged	split	21245	23282	2036		deletion	6	1
+CbA1	aged	split	24247	21941	42999		duplication_or_backsplice	11	1
+CbA1	aged	split	14993	16555	1561		deletion	7	0
+CbA1	aged	split	22800	42110	19309		deletion	1	1
+CbA1	aged	split	16477	17653	1175		deletion	4	0
+CbA1	aged	split	22872	20672	43105		duplication_or_backsplice	6	1
+CbA1	aged	split	18209	16815	43911		duplication_or_backsplice	6	1
+CbA1	aged	split	15026	18513	3486		deletion	11	0
+CbA1	aged	split	17708	15539	43136		duplication_or_backsplice	22	1
+CbA1	aged	split	17661	15119	42763		duplication_or_backsplice	7	1
+CbA1	aged	split	23278	21197	43224		duplication_or_backsplice	4	1
+CbA1	aged	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbA1	aged	split	33179	40356	7176		deletion	3	1
+CbA1	aged	split	26006	20389	39688		duplication_or_backsplice	7	1
+CbA1	aged	split	18260	16072	43117		duplication_or_backsplice	3	0
+CbA1	aged	split	22872	20672	43105		duplication_or_backsplice	6	1
+CbA1	aged	split	17138	14910	43077		duplication_or_backsplice	4	0
+CbA1	aged	split	26641	23405	42069		duplication_or_backsplice	26	1
+CbA1	aged	split	15998	17176	1177		deletion	5	1
+CbA1	aged	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbA1	aged	split	25725	31868	6142		deletion	8	1
+CbA1	aged	split	17386	16382	44301		duplication_or_backsplice	3	1
+CbA1	aged	split	21855	20466	43916		duplication_or_backsplice	0	1
+CbA1	aged	split	17954	16246	43597		duplication_or_backsplice	1	0
+CbA1	aged	split	19494	20858	1363		deletion	1	1
+CbA1	aged	split	17708	15539	43136		duplication_or_backsplice	22	1
+CbA1	aged	split	16437	15112	43980		duplication_or_backsplice	5	1
+CbA1	aged	split	20636	23207	2570		deletion	4	1
+CbA1	aged	split	15494	17465	1970		deletion	4	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	15476	19045	3568		deletion	50	1
+CbA1	aged	split	16485	14972	43792		duplication_or_backsplice	3	0
+CbA1	aged	split	17181	24241	7059		deletion	3	1
+CbA1	aged	split	15958	17112	1153		deletion	5	1
+CbA1	aged	split	23148	21965	44122		duplication_or_backsplice	6	1
+CbA1	aged	split	22278	21188	44215		duplication_or_backsplice	0	1
+CbA1	aged	split	23300	22062	44067		duplication_or_backsplice	3	1
+CbA1	aged	split	22278	21188	44215		duplication_or_backsplice	0	1
+CbA1	aged	split	17963	16580	43922		duplication_or_backsplice	5	0
+CbA1	aged	split	15410	16554	1143		deletion	4	0
+CbA1	aged	split	17649	15679	43335		duplication_or_backsplice	6	1
+CbA1	aged	split	25978	24915	44242		duplication_or_backsplice	2	1
+CbA1	aged	split	16481	15361	44185		duplication_or_backsplice	0	0
+CbA1	aged	split	18801	15348	41852		duplication_or_backsplice	20	0
+CbA1	aged	split	19015	16924	43214		duplication_or_backsplice	26	1
+CbA1	aged	split	26622	33389	6766		deletion	50	1
+CbA1	aged	split	23274	22084	44115		duplication_or_backsplice	15	1
+CbA1	aged	split	19436	15795	41664		duplication_or_backsplice	50	1
+CbA1	aged	split	23198	22196	44303		duplication_or_backsplice	0	1
+CbA1	aged	split	17706	15561	43160		duplication_or_backsplice	14	1
+CbA1	aged	split	17122	15419	43602		duplication_or_backsplice	1	0
+CbA1	aged	split	17160	16136	44281		duplication_or_backsplice	3	0
+CbA1	aged	split	16537	18603	2065		deletion	16	0
+CbA1	aged	split	17530	16035	43810		duplication_or_backsplice	0	0
+CbA1	aged	split	18512	15027	41820		duplication_or_backsplice	11	1
+CbA1	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA1	aged	split	42361	40791	43735		duplication_or_backsplice	3	1
+CbA1	aged	split	26225	25007	44087		duplication_or_backsplice	5	1
+CbA1	aged	split	17143	15441	43603		duplication_or_backsplice	1	0
+CbA1	aged	split	23283	25706	2422		deletion	3	1
+CbA1	aged	split	17264	18748	1483		deletion	5	1
+CbA1	aged	split	40420	25177	30062		duplication_or_backsplice	50	1
+CbA1	aged	split	20717	19238	43826		duplication_or_backsplice	6	1
+CbA1	aged	split	19687	20871	1183		deletion	3	1
+CbA1	aged	split	17085	14846	43066		duplication_or_backsplice	4	0
+CbA1	aged	split	15476	19045	3568		deletion	50	1
+CbA1	aged	split	25165	21033	41173		duplication_or_backsplice	5	1
+CbA1	aged	split	21172	17479	41612		duplication_or_backsplice	2	0
+CbA1	aged	split	15897	14388	43796		duplication_or_backsplice	5	0
+CbA1	aged	split	17084	16065	44286		duplication_or_backsplice	4	0
+CbA1	aged	split	17131	16022	44196		duplication_or_backsplice	5	0
+CbA1	aged	split	17677	16394	44022		duplication_or_backsplice	4	1
+CbA1	aged	split	17562	16179	43922		duplication_or_backsplice	4	0
+CbA1	aged	split	16128	17147	1018		deletion	3	0
+CbA1	aged	split	18552	17300	44053		duplication_or_backsplice	3	1
+CbA1	aged	split	20854	19558	44009		duplication_or_backsplice	1	1
+CbA1	aged	split	16490	15383	44198		duplication_or_backsplice	5	0
+CbA1	aged	split	14722	16074	1351		deletion	5	1
+CbA1	aged	split	22856	24570	1713		deletion	6	1
+CbA1	aged	split	16482	15047	43870		duplication_or_backsplice	1	1
+CbA1	aged	split	16512	14369	43162		duplication_or_backsplice	8	0
+CbA1	aged	split	18818	16738	43225		duplication_or_backsplice	3	1
+CbA1	aged	split	23854	22173	43624		duplication_or_backsplice	4	1
+CbA1	aged	pair	15259	17981		2723			0
+CbA1	aged	pair	17529	15686		43464			1
+CbA1	aged	pair	17517	15651		43441			1
+CbA1	aged	pair	16681	23460		6780			1
+CbA1	aged	pair	23147	21419		43579			1
+CbA1	aged	pair	17061	15846		44092			1
+CbA1	aged	pair	17037	15880		44150			1
+CbA1	aged	pair	17088	15349		43568			0
+CbA1	aged	pair	17503	16459		44263			0
+CbA1	aged	pair	17030	15268		43545			0
+CbA1	aged	pair	23108	21371		43570			1
+CbA1	aged	pair	17642	15717		43382			0
+CbA1	aged	pair	16983	15509		43833			1
+CbA1	aged	pair	17550	16005		43762			1
+CbA1	aged	pair	17144	15446		43609			0
+CbA1	aged	pair	17813	16406		43900			1
+CbA1	aged	pair	19532	18487		44262			0
+CbA1	aged	pair	17828	16456		43935			0
+CbA1	aged	pair	15565	14540		44282			1
+CbA1	aged	pair	16909	15758		44156			1
+CbA1	aged	pair	16885	15249		43671			1
+CbA1	aged	pair	21095	19300		43512			1
+CbA1	aged	pair	16179	15065		44193			1
+CbA1	aged	pair	17800	16489		43996			1
+CbA1	aged	pair	22740	20838		43405			1
+CbA1	aged	pair	17086	15419		43640			0
+CbA1	aged	pair	17474	15495		43328			1
+CbA1	aged	pair	22713	20861		43455			1
+CbA1	aged	pair	17091	14967		43183			0
+CbA1	aged	pair	16361	15152		44098			1
+CbA1	aged	pair	18529	24317		5789			1
+CbA1	aged	pair	23462	20969		42814			1
+CbA1	aged	pair	17090	15332		43549			0
+CbA1	aged	pair	17477	15685		43515			1
+CbA1	aged	pair	16310	14522		43519			1
+CbA1	aged	pair	17427	16361		44241			1
+CbA1	aged	pair	15694	18033		2340			1
+CbA1	aged	pair	21587	18857		42577			1
+CbA1	aged	pair	21382	23463		2082			1
+CbA5	aged	split	15301	18756	3454		deletion	13	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	22856	24949	2092		deletion	4	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	19437	16474	42342		duplication_or_backsplice	4	1
+CbA5	aged	split	39373	20450	26382		duplication_or_backsplice	3	1
+CbA5	aged	split	15946	19578	3631		deletion	31	1
+CbA5	aged	split	17668	15124	42761		duplication_or_backsplice	8	1
+CbA5	aged	split	9301	8258	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	16648	15243	43900		duplication_or_backsplice	14	0
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	40420	25177	30062		duplication_or_backsplice	50	1
+CbA5	aged	split	22030	20384	43659		duplication_or_backsplice	4	1
+CbA5	aged	split	21751	20509	44063		duplication_or_backsplice	2	1
+CbA5	aged	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbA5	aged	split	40420	25177	30062		duplication_or_backsplice	50	1
+CbA5	aged	split	15410	16628	1217		deletion	5	0
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	16493	15398	44210		duplication_or_backsplice	4	0
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	23207	22021	44119		duplication_or_backsplice	9	1
+CbA5	aged	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbA5	aged	split	16663	15258	43900		duplication_or_backsplice	0	0
+CbA5	aged	split	31848	25681	39138		duplication_or_backsplice	20	1
+CbA5	aged	split	16465	14894	43734		duplication_or_backsplice	2	0
+CbA5	aged	split	22890	21267	43682		duplication_or_backsplice	7	1
+CbA5	aged	split	23277	22087	44115		duplication_or_backsplice	2	1
+CbA5	aged	split	14842	16055	1212		deletion	5	0
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	17066	16064	44303		duplication_or_backsplice	9	0
+CbA5	aged	split	39373	20450	26382		duplication_or_backsplice	3	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	17082	15294	43517		duplication_or_backsplice	4	0
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	17304	16202	44203		duplication_or_backsplice	0	1
+CbA5	aged	split	17048	15039	43296		duplication_or_backsplice	4	1
+CbA5	aged	split	23333	39016	15682		deletion	33	1
+CbA5	aged	split	18821	15381	41865		duplication_or_backsplice	30	1
+CbA5	aged	split	15505	17013	1507		deletion	4	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	22909	21162	43558		duplication_or_backsplice	3	1
+CbA5	aged	split	25725	31868	6142		deletion	8	1
+CbA5	aged	split	24230	23027	44102		duplication_or_backsplice	8	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	15595	19158	3562		deletion	6	0
+CbA5	aged	split	24249	22627	43683		duplication_or_backsplice	3	1
+CbA5	aged	split	14200	22401	8200		deletion	8	1
+CbA5	aged	split	15673	17191	1517		deletion	8	1
+CbA5	aged	split	25725	31868	6142		deletion	8	1
+CbA5	aged	split	22800	42111	19310		deletion	2	1
+CbA5	aged	split	22227	21004	44082		duplication_or_backsplice	5	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	18852	17388	43841		duplication_or_backsplice	2	1
+CbA5	aged	split	21732	23012	1279		deletion	5	1
+CbA5	aged	split	16648	15243	43900		duplication_or_backsplice	14	0
+CbA5	aged	split	15595	19158	3562		deletion	6	0
+CbA5	aged	split	15029	18516	3486		deletion	11	1
+CbA5	aged	split	19194	15577	41688		duplication_or_backsplice	4	0
+CbA5	aged	split	42986	22435	24754		duplication_or_backsplice	3	1
+CbA5	aged	split	14898	16111	1212		deletion	4	0
+CbA5	aged	split	18534	16495	43266		duplication_or_backsplice	2	0
+CbA5	aged	split	40818	32176	36663		duplication_or_backsplice	50	1
+CbA5	aged	split	15026	18513	3486		deletion	11	0
+CbA5	aged	split	19242	15635	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	15912	19555	3642		deletion	14	1
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	18437	16760	43628		duplication_or_backsplice	3	1
+CbA5	aged	split	15794	19437	3642		deletion	50	1
+CbA5	aged	split	17315	16232	44222		duplication_or_backsplice	3	1
+CbA5	aged	split	24249	22627	43683		duplication_or_backsplice	3	1
+CbA5	aged	split	16674	14948	43579		duplication_or_backsplice	7	0
+CbA5	aged	split	17063	16028	44270		duplication_or_backsplice	5	0
+CbA5	aged	split	17967	16626	43964		duplication_or_backsplice	3	0
+CbA5	aged	split	24588	42200	17611		deletion	8	1
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbA5	aged	split	17073	18507	1433		deletion	7	0
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	17676	15132	42761		duplication_or_backsplice	8	1
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	17006	14666	42965		duplication_or_backsplice	6	0
+CbA5	aged	split	25709	24097	43693		duplication_or_backsplice	8	1
+CbA5	aged	split	39484	23376	29197		duplication_or_backsplice	29	1
+CbA5	aged	split	22330	21253	44228		duplication_or_backsplice	7	1
+CbA5	aged	split	19337	15725	41693		duplication_or_backsplice	19	0
+CbA5	aged	split	23274	39201	15926		deletion	23	1
+CbA5	aged	split	26856	23910	42359		duplication_or_backsplice	48	1
+CbA5	aged	split	17034	14991	43262		duplication_or_backsplice	3	0
+CbA5	aged	split	17555	16134	43884		duplication_or_backsplice	4	0
+CbA5	aged	split	22277	21150	44178		duplication_or_backsplice	3	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	19449	16279	42135		duplication_or_backsplice	4	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	16311	20249	3937		deletion	12	1
+CbA5	aged	split	16319	15179	44165		duplication_or_backsplice	1	1
+CbA5	aged	split	16384	14403	43324		duplication_or_backsplice	2	1
+CbA5	aged	split	16618	15215	43902		duplication_or_backsplice	2	0
+CbA5	aged	split	19577	15947	41675		duplication_or_backsplice	31	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	16484	14799	43620		duplication_or_backsplice	3	1
+CbA5	aged	split	23136	25930	2793		deletion	36	1
+CbA5	aged	split	22157	20857	44005		duplication_or_backsplice	6	0
+CbA5	aged	split	18707	15231	41829		duplication_or_backsplice	7	1
+CbA5	aged	split	22824	23995	1170		deletion	10	1
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	18534	16495	43266		duplication_or_backsplice	2	0
+CbA5	aged	split	20985	22566	1580		deletion	8	1
+CbA5	aged	split	39771	23356	28890		duplication_or_backsplice	9	1
+CbA5	aged	split	23435	21246	43116		duplication_or_backsplice	6	1
+CbA5	aged	split	26119	23997	43183		duplication_or_backsplice	3	1
+CbA5	aged	split	40449	39332	44188		duplication_or_backsplice	4	1
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	22265	21136	44176		duplication_or_backsplice	5	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	23393	33285	9891		deletion	12	1
+CbA5	aged	split	18654	39418	20763		deletion	7	0
+CbA5	aged	split	21792	19109	42622		duplication_or_backsplice	7	1
+CbA5	aged	split	23278	22090	44117		duplication_or_backsplice	2	1
+CbA5	aged	split	22283	26328	4044		deletion	13	1
+CbA5	aged	split	23013	21627	43919		duplication_or_backsplice	3	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	24503	26130	1626		deletion	7	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	15048	16964	1915		deletion	5	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	25725	31868	6142		deletion	8	1
+CbA5	aged	split	17078	15033	43260		duplication_or_backsplice	4	1
+CbA5	aged	split	14796	17534	2737		deletion	3	1
+CbA5	aged	split	16473	15378	44210		duplication_or_backsplice	5	0
+CbA5	aged	split	15301	18756	3454		deletion	13	1
+CbA5	aged	split	17540	16226	43991		duplication_or_backsplice	3	0
+CbA5	aged	split	16519	14365	43151		duplication_or_backsplice	9	0
+CbA5	aged	split	26026	39160	13133		deletion	3	1
+CbA5	aged	split	23767	39991	16223		deletion	4	1
+CbA5	aged	split	14949	16554	1604		deletion	1	0
+CbA5	aged	split	23237	19491	41559		duplication_or_backsplice	5	1
+CbA5	aged	split	18828	16738	43215		duplication_or_backsplice	8	1
+CbA5	aged	split	17601	16442	44146		duplication_or_backsplice	4	0
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	14119	15209	1089		deletion	3	0
+CbA5	aged	split	17075	16048	44278		duplication_or_backsplice	9	0
+CbA5	aged	split	23223	21989	44071		duplication_or_backsplice	5	1
+CbA5	aged	split	14786	21162	6375		deletion	0	1
+CbA5	aged	split	18753	17351	43903		duplication_or_backsplice	5	1
+CbA5	aged	split	16507	15111	43909		duplication_or_backsplice	6	1
+CbA5	aged	split	17910	15128	42523		duplication_or_backsplice	5	1
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	21874	23499	1624		deletion	5	1
+CbA5	aged	split	17034	15001	43272		duplication_or_backsplice	4	0
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	20743	19064	43626		duplication_or_backsplice	8	1
+CbA5	aged	split	15632	19241	3608		deletion	37	1
+CbA5	aged	split	17691	16560	44174		duplication_or_backsplice	4	1
+CbA5	aged	split	17155	16145	44295		duplication_or_backsplice	4	0
+CbA5	aged	split	16478	14350	43177		duplication_or_backsplice	4	0
+CbA5	aged	split	16563	15128	43870		duplication_or_backsplice	9	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	15059	16227	1167		deletion	0	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	14130	15541	1410		deletion	3	1
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	32178	22075	35202		duplication_or_backsplice	6	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	16486	15365	44184		duplication_or_backsplice	5	0
+CbA5	aged	split	20502	15209	40012		duplication_or_backsplice	10	1
+CbA5	aged	split	15093	17391	2297		deletion	1	1
+CbA5	aged	split	42756	40051	42600		duplication_or_backsplice	5	1
+CbA5	aged	split	22497	21143	43951		duplication_or_backsplice	7	1
+CbA5	aged	split	16494	14928	43739		duplication_or_backsplice	6	0
+CbA5	aged	split	26856	22742	41191		duplication_or_backsplice	14	1
+CbA5	aged	split	17642	15547	43210		duplication_or_backsplice	3	1
+CbA5	aged	split	26089	24504	43720		duplication_or_backsplice	8	1
+CbA5	aged	split	17043	15439	43701		duplication_or_backsplice	4	0
+CbA5	aged	split	16693	14559	43171		duplication_or_backsplice	3	1
+CbA5	aged	split	666	44657	43990		duplication_or_backsplice	0	1
+CbA5	aged	split	19479	20728	1248		deletion	5	1
+CbA5	aged	split	9300	8257	44262		duplication_or_backsplice	0	0
+CbA5	aged	split	32774	23205	35736		duplication_or_backsplice	27	1
+CbA5	aged	split	19240	15633	41698		duplication_or_backsplice	37	1
+CbA5	aged	split	16959	15843	44189		duplication_or_backsplice	5	1
+CbA5	aged	split	16693	14559	43171		duplication_or_backsplice	3	1
+CbA5	aged	split	16495	14937	43747		duplication_or_backsplice	5	0
+CbA5	aged	split	16313	20251	3937		deletion	12	1
+CbA5	aged	split	17336	15476	43445		duplication_or_backsplice	3	1
+CbA5	aged	split	15110	13574	43769		duplication_or_backsplice	10	1
+CbA5	aged	split	23214	20973	43064		duplication_or_backsplice	10	1
+CbA5	aged	split	16612	15209	43902		duplication_or_backsplice	9	0
+CbA5	aged	split	17006	14962	43261		duplication_or_backsplice	6	0
+CbA5	aged	split	15476	19045	3568		deletion	50	1
+CbA5	aged	pair	16350	15323		44280			1
+CbA5	aged	pair	26324	23235		42218			1
+CbA5	aged	pair	21100	23230		2131			1
+CbA5	aged	pair	16906	15743		44144			1
+CbA5	aged	pair	17066	15197		43438			0
+CbA5	aged	pair	15342	14224		44189			1
+CbA5	aged	pair	17804	16677		44180			1
+CbA5	aged	pair	24237	39596		15360			1
+CbA5	aged	pair	17838	16718		44187			1
+CbA5	aged	pair	16892	15262		43677			1
+CbA5	aged	pair	14950	17581		2632			0
+CbA5	aged	pair	17379	15094		43022			1
+CbA5	aged	pair	22205	18298		41400			1
+CbA5	aged	pair	17783	16407		43931			1
+CbA5	aged	pair	16488	15479		44298			1
+CbA5	aged	pair	17493	15268		43082			0
+CbA5	aged	pair	16281	14497		43523			1
+CbA5	aged	pair	17842	16637		44102			0
+CbA5	aged	pair	17534	15794		43567			1
+CbA5	aged	pair	17347	16216		44176			1
+CbA5	aged	pair	16256	14132		43183			0
+CbA5	aged	pair	17025	15172		43454			0
+CbA5	aged	pair	39131	15196		21372			1
+CbA5	aged	pair	17891	16444		43860			0
+CbA5	aged	pair	17056	15408		43659			0
+CbA5	aged	pair	17080	15306		43533			0
+CbA5	aged	pair	16497	15445		44255			0
+CbA5	aged	pair	17531	15665		43441			1

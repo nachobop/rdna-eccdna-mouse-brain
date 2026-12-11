@@ -1,0 +1,29 @@
+{
+ "sample": "SRR25905167",
+ "variant": "frozen",
+ "r1": "C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p0\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p1\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p2\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p3\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p4\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p5\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p6\\SRR25905167_1.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p7\\SRR25905167_1.fastq",
+ "r2": "C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p0\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p1\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p2\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p3\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p4\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p5\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p6\\SRR25905167_2.fastq,C:\\Users\\nacho\\cs_scratch\\fastq\\SRR25905167\\p7\\SRR25905167_2.fastq",
+ "bowtie2": "C:\\Users\\nacho\\Dropbox\\Aging Biology Fundation Grant\\Epigenetics analysis\\GSE89274\\tools\\bowtie2-2.5.5-mingw-x86_64\\bowtie2-align-s.exe",
+ "pass1_args": [
+  "--local",
+  "--very-sensitive-local",
+  "-X",
+  "1000",
+  "--no-unal",
+  "--reorder",
+  "-p",
+  "10"
+ ],
+ "pass2_args": [
+  "--end-to-end",
+  "--sensitive",
+  "--reorder",
+  "-p",
+  "10"
+ ],
+ "ref": "C:\\Users\\nacho\\Dropbox\\Aging Biology Fundation Grant\\Epigenetics analysis\\Circle-seq atlas\\junction_pilot\\ref_rebuild\\combined_v2_unconverted.fasta",
+ "ref_sha256": "64933548bd2d0e0f8f3291a0fa8c26ff4e131e5600ff638c05712cfeea7dda3f",
+ "pass1_seconds": 1456,
+ "pass2_seconds": 5,
+ "finished": "2026-09-29T15:31:38"
+}

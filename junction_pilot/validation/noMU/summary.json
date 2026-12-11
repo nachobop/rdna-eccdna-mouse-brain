@@ -1,0 +1,33 @@
+{
+ "fragments_raw": 4400,
+ "fragments_dedup": 4002,
+ "mapped_fragments": 2445,
+ "rdna_fragments": 2109,
+ "control_fragments": 353,
+ "counts": {
+  "pair:inter_contig": 17,
+  "pair:inverted": 22,
+  "pair:noncanonical": 41,
+  "split:inter_contig": 65,
+  "split:inverted": 43,
+  "split:lowmapq_clip": 18,
+  "split:noncanonical": 137
+ },
+ "rdna_noncanonical_fragments_T500": 178,
+ "rdna_noncanonical_fragments_T1000": 178,
+ "rdna_noncanonical_fragments_T5000": 128,
+ "rdna_noncanonical_fragments_T1000_norepeat": 128,
+ "rdna_inverted_fragments": 65,
+ "rdna_inverted_foldback_fragments": 0,
+ "rdna_small_indel_fragments": 0,
+ "rdna_canonical_rotation_break_fragments": 0,
+ "inter_contig_fragments": 82,
+ "inter_contig_by_category": {
+  "control-rdna": 82
+ },
+ "inter_contig_fragments_excl_rdna_decoy": 82,
+ "rdna_unplaced_clip_fragments": 0,
+ "noncanonical_split_microhomology": {
+  "1": 137
+ }
+}

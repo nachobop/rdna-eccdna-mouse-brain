@@ -1,0 +1,21 @@
+2026-09-29 14:10:30 SRR25905167 vdb-validate rc 0 OK :: tadata: md5 ok | 2026-09-29T18:09:14 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok | 2026-09-29T18:09:39 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok | 2026-09-29T18:10:27 vdb-validate.3.4.1 info: Column 'READ': md5 ok | 2026-09-29T18:10:27 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok | 2026-09-29T18:10:30 vdb-validate.3.4.1 info: Database 'SRR25905167.sra' is consistent
+2026-09-29 14:33:08 SRR25905167 vdb-validate rc 0 OK :: tadata: md5 ok | 2026-09-29T18:32:34 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok | 2026-09-29T18:32:41 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok | 2026-09-29T18:33:05 vdb-validate.3.4.1 info: Column 'READ': md5 ok | 2026-09-29T18:33:05 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok | 2026-09-29T18:33:08 vdb-validate.3.4.1 info: Database 'SRR25905167.sra' is consistent
+2026-09-29 15:03:15 SRR25905167 fastq-dump x8 30.1 min; spots dumped 59547388 of 59547388
+2026-09-29 15:31:38 SRR25905167 frozen done in 28.4 min
+2026-09-29 16:01:12 SRR25905167 noMU done in 29.6 min
+2026-09-29 16:01:16 SRR25905167 FASTQ and .sra deleted from scratch
+2026-09-29 16:01:39 SRR25905189 vdb-validate rc 0 OK :: tadata: md5 ok | 2026-09-29T20:01:20 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok | 2026-09-29T20:01:23 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok | 2026-09-29T20:01:32 vdb-validate.3.4.1 info: Column 'READ': md5 ok | 2026-09-29T20:01:32 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok | 2026-09-29T20:01:39 vdb-validate.3.4.1 info: Database 'SRR25905189.sra' is consistent
+2026-09-29 16:22:37 SRR25905189 fastq-dump x8 21.0 min; spots dumped 50274705 of 50274705
+2026-09-29 16:43:02 SRR25905189 frozen done in 20.4 min
+2026-09-29 17:04:48 SRR25905189 noMU done in 21.8 min
+2026-09-29 17:04:49 SRR25905189 FASTQ and .sra deleted from scratch
+2026-09-29 17:05:22 SRR25905243 vdb-validate rc 0 OK :: tadata: md5 ok | 2026-09-29T21:04:55 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok | 2026-09-29T21:04:58 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok | 2026-09-29T21:05:11 vdb-validate.3.4.1 info: Column 'READ': md5 ok | 2026-09-29T21:05:11 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok | 2026-09-29T21:05:22 vdb-validate.3.4.1 info: Database 'SRR25905243.sra' is consistent
+2026-09-29 17:40:46 SRR25905243 fastq-dump x8 35.4 min; spots dumped 58201123 of 58201123
+2026-09-29 18:12:16 SRR25905243 frozen done in 31.5 min
+2026-09-29 18:43:16 SRR25905243 noMU done in 31.0 min
+2026-09-29 18:43:16 SRR25905243 FASTQ and .sra deleted from scratch
+2026-09-29 18:43:50 SRR25905209 vdb-validate rc 0 OK :: tadata: md5 ok | 2026-09-29T22:43:28 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok | 2026-09-29T22:43:32 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok | 2026-09-29T22:43:41 vdb-validate.3.4.1 info: Column 'READ': md5 ok | 2026-09-29T22:43:41 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok | 2026-09-29T22:43:50 vdb-validate.3.4.1 info: Database 'SRR25905209.sra' is consistent
+2026-09-29 19:04:48 SRR25905209 fastq-dump x8 21.0 min; spots dumped 54617651 of 54617651
+2026-09-29 19:26:18 SRR25905209 frozen done in 21.5 min
+2026-09-29 19:47:02 SRR25905209 noMU done in 20.7 min
+2026-09-29 19:47:03 SRR25905209 FASTQ and .sra deleted from scratch

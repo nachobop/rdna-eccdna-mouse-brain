@@ -1,0 +1,10 @@
+# downloaded inputs (python fetch_data.py)
+figshare_eccDNA_calls/
+*.part
+
+# run logs and caches
+logs/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

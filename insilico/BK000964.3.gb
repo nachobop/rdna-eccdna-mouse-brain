@@ -1,0 +1,1846 @@
+LOCUS       BK000964               45306 bp    DNA     linear   ROD 12-JUN-2013
+DEFINITION  TPA_exp: Mus musculus ribosomal DNA, complete repeating unit.
+ACCESSION   BK000964
+VERSION     BK000964.3
+KEYWORDS    Third Party Data; TPA; TPA:experimental.
+SOURCE      Mus musculus (house mouse)
+  ORGANISM  Mus musculus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Glires; Rodentia; Myomorpha;
+            Muroidea; Muridae; Murinae; Mus; Mus.
+REFERENCE   1  (bases 1 to 45306)
+  AUTHORS   Grozdanov,P., Georgiev,O. and Karagyozov,L.
+  TITLE     Complete sequence of the 45-kb mouse ribosomal DNA repeat: analysis
+            of the intergenic spacer
+  JOURNAL   Genomics 82 (6), 637-643 (2003)
+   PUBMED   14611805
+REFERENCE   2  (bases 1 to 45306)
+  AUTHORS   Grozdanov,P.N., Georgiev,O.I. and Karagyozov,L.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-DEC-2002) Institute of Molecular Biology, Bulgarian
+            Academy of Sciences, Acad. G. Bonchev Str. Bldg.21, Sofia 1113,
+            Bulgaria
+COMMENT     THIRD PARTY DATABASE: This TPA record uses data from
+            DDBJ/EMBL/GenBank entries AF441733.2, KC202873.1, KC202874.1,
+            KC465188.1 and X82564.1
+            
+            On Jun 12, 2013 this sequence version replaced BK000964.2.
+            Name: MmrDNA.
+FEATURES             Location/Qualifiers
+     source          1..45306
+                     /organism="Mus musculus"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:10090"
+     precursor_RNA   1..13403
+                     /product="45S pre-ribosomal RNA"
+     misc_RNA        1..4007
+                     /product="5' external transcribed spacer"
+                     /note="5' ETS"
+     misc_feature    1
+                     /note="site of initiation of transcription"
+     repeat_region   326..342
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(17)"
+     repeat_region   410..447
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(19)"
+     repeat_region   3922..3945
+                     /note="trinucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ccg(4);cct(4)"
+     rRNA            4008..5877
+                     /product="18S ribosomal RNA"
+     misc_RNA        5878..6877
+                     /product="internal transcribed spacer 1"
+                     /note="ITS1"
+     rRNA            6878..7034
+                     /product="5.8S ribosomal RNA"
+     misc_RNA        7035..8122
+                     /product="internal transcribed spacer 2"
+                     /note="ITS2"
+     repeat_region   7795..7823
+                     /note="CG-rich region"
+     rRNA            8123..12852
+                     /product="28S ribosomal RNA"
+     repeat_region   8711..8814
+                     /note="CG-rich region"
+     repeat_region   9024..9089
+                     /note="CG-rich region"
+     repeat_region   10073..10139
+                     /note="CG-rich region"
+     repeat_region   11083..11104
+                     /note="CG-rich region"
+     repeat_region   11148..11216
+                     /note="CG-rich region"
+     repeat_region   12563..12618
+                     /note="CG-rich region"
+     misc_RNA        12852..13403
+                     /product="3' external transcribed spacer"
+                     /note="3' ETS"
+     repeat_region   13132..13143
+                     /note="variation in X04886; trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cgg(4)"
+     misc_feature    13404..45305
+                     /note="intergenic spacer; IGS"
+     regulatory      13425..13442
+                     /regulatory_class="terminator"
+                     /note="Sal box 1; transcription termination motif"
+     repeat_region   13451..13466
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(12)"
+     regulatory      13480..13497
+                     /regulatory_class="terminator"
+                     /note="Sal box 2; transcription termination motif"
+     repeat_region   13505..13522
+                     /note="mononucleotide (perfect)"
+                     /rpt_unit_seq="c(20)"
+     misc_feature    13530
+                     /note="termination of mammalian rDNA replication"
+     repeat_region   13559..13583
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(26)"
+     regulatory      13601..13618
+                     /regulatory_class="terminator"
+                     /note="Sal box 3; transcription termination motif"
+     regulatory      13637..13654
+                     /regulatory_class="terminator"
+                     /note="Sal box 4; transcription termination motif"
+     regulatory      13687..13704
+                     /regulatory_class="terminator"
+                     /note="Sal box 5; transcription termination motif"
+     repeat_region   13747..13764
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(18)"
+     regulatory      13828..13845
+                     /regulatory_class="terminator"
+                     /note="Sal box 6; transcription termination motif"
+     repeat_region   13854..13872
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(15)"
+     regulatory      13886..13903
+                     /regulatory_class="terminator"
+                     /note="Sal box 7; transcription termination motif"
+     repeat_region   13961..13984
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(24)"
+     regulatory      14002..14019
+                     /regulatory_class="terminator"
+                     /note="Sal box 8; transcription termination motif"
+     regulatory      14079..14089
+                     /regulatory_class="terminator"
+                     /note="Sal box 9; transcription termination motif"
+     repeat_region   14170..14324
+                     /note="pentanucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gtttt(12);gtgtt(6);gggtt(10);gtgtt(3)"
+     repeat_region   14325..14392
+                     /note="TG-rich region"
+     repeat_region   14438..14466
+                     /note="AT-rich region"
+     repeat_region   14524..14574
+                     /note="dinucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(17);cgtg(8)"
+     repeat_region   14597..14619
+                     /note="AT-rich region"
+     repeat_region   14624..14732
+                     /note="PB1D9"
+                     /rpt_family="SINE/Alu"
+     repeat_region   14736..14783
+                     /note="tetranucelotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cata(12)"
+     repeat_region   complement(14957..15004)
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   15047..15102
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gttt(3);gctt(11)"
+     repeat_region   complement(15103..15256)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   15540..15559
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(5)"
+     repeat_region   15715..15742
+                     /note="CT-rich region"
+     repeat_region   15778..15814
+                     /note="TG-rich region"
+     repeat_region   15985..16019
+                     /note="CT-rich region"
+     repeat_region   16342..16389
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cact(12)"
+     repeat_region   16474..16491
+                     /note="hexanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttgg(3)"
+     repeat_region   16492..16520
+                     /note="TG-rich region"
+     repeat_region   complement(16513..16662)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   16692..16735
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tatg(7);catg(4)"
+     repeat_region   complement(16738..16922)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     repeat_region   complement(16923..17066)
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   17113..17200
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rmer17b"
+     repeat_region   17148..17181
+                     /note="CT-rich region"
+     repeat_region   17232..17247
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gttt(4)"
+     repeat_region   17258..17269
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="attt(3)"
+     repeat_region   17316..17387
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="attt(10);actt(8)"
+     repeat_region   17401..17451
+                     /note="truncated; PB1D9"
+                     /rpt_family="SINE/Alu"
+     repeat_region   17455..17494
+                     /note="compound"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaaac(5);aac(5)"
+     repeat_region   17694..17815
+                     /note="tetranucleotide (compound, imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(13);ctt(4)cctt(4);tctt(7);tcc(5);ttct(
+                     5)"
+     repeat_region   17884..17923
+                     /note="CT-rich region"
+     repeat_region   18022..18106
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aag(28)"
+     repeat_region   18106..18309
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     repeat_region   18267..18278
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="taaa(3)"
+     repeat_region   18284..18295
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaat(3)"
+     repeat_region   18308..18367
+                     /note="trinucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aag(7);agg(13)"
+     repeat_region   18446..18475
+                     /note="dinucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ta(5);ata(4);ata(5)"
+     repeat_region   18482..18495
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ta(7)"
+     repeat_region   18533..18552
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gttt(5)"
+     repeat_region   18563..18590
+                     /note="T-rich region"
+     repeat_region   complement(18578..18709)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   18707..18754
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tta(16)"
+     repeat_region   18815..18836
+                     /note="mononucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(3);ct(3);ct(14)"
+     repeat_region   complement(18823..19014)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     repeat_region   19097..19120
+                     /note="T-rich region"
+     repeat_region   19329..19344
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(16)"
+     misc_feature    19616..20449
+                     /note="repeat RI-1; RI-1"
+     repeat_region   complement(19616..19764)
+                     /note="B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   19968..19999
+                     /note="G-rich region"
+     repeat_region   20389..20412
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(24)"
+     repeat_region   complement(20400..20546)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   20600..20776
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   20740..20786
+                     /note="AT-rich region"
+     repeat_region   20806..20835
+                     /note="AT-rich region"
+     repeat_region   20836..20857
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ca(11)"
+     repeat_region   21019..21155
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   21325..21368
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="atac(11)"
+     repeat_region   21742..21769
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctg(7)"
+     repeat_region   21822..21927
+                     /note="CT-rich region"
+     repeat_region   21928..21939
+                     /note="tetranucleotide"
+                     /rpt_unit_seq="tttc(3)"
+     repeat_region   21985..22034
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttta(10)"
+     repeat_region   complement(22035..22179)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   22180..22236
+                     /note="T-rich region"
+     repeat_region   complement(22225..22368)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   22245..22824
+                     /note="repeat RIII-1"
+     repeat_region   complement(22401..22545)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   22553..22565
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(13)"
+     repeat_region   22574..22595
+                     /note="CT-rich region"
+     repeat_region   22596..22611
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttcc(4)"
+     repeat_region   22616..22651
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttcc(5);tttc(4)"
+     repeat_region   complement(22657..22770)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   22850..22907
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   22895..22974
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aata(9);agaa(11)"
+     repeat_region   23082..23095
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gt(7)"
+     repeat_region   23201..23229
+                     /note="T-rich region"
+     repeat_region   complement(23221..23290)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   23301..23354
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(27)"
+     repeat_region   23408..23460
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttct(3);tcttc(10)"
+     repeat_region   23462..23523
+                     /note="CT-rich region"
+     repeat_region   complement(23512..23592)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   23690..23729
+                     /note="AT-rich region"
+     repeat_region   23730..23758
+                     /note="CT-rich region"
+     repeat_region   23759..23774
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(4)"
+     repeat_region   23778..23842
+                     /note="CT-rich region"
+     repeat_region   complement(23832..23910)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   24019..24190
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     repeat_region   24180..24191
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="a(12)"
+     repeat_region   24249..24296
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tctt(12)"
+     repeat_region   24301..24316
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tctt(4)"
+     repeat_region   24318..24377
+                     /note="CT-rich region"
+     repeat_region   complement(24367..24445)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   24587..24649
+                     /note="dinucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tc(3);t(1);ttc(28)"
+     repeat_region   complement(24667..24803)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   24815..24849
+                     /note="CT-rich region"
+     repeat_region   24874..24888
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tgg(5)"
+     misc_feature    24924..25684
+                     /note="repeat RII-1; RII-1"
+     misc_feature    24924..24970
+                     /note="similar to amplification promoting sequence 1;
+                     APS1; similar to GenBank Accession Number X52413"
+     repeat_region   24971..25021
+                     /note="AT-rich region"
+     repeat_region   complement(24994..25176)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     misc_feature    25183..25481
+                     /note="similar to amplification promoting sequence 1;
+                     APS1; similar to GenBank Accession Number X52413"
+     repeat_region   complement(25576..25684)
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rltr11a"
+     repeat_region   25696..25821
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   25812..25863
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaga(13)"
+     repeat_region   25870..25925
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="agaa(11);ggaa(3)"
+     repeat_region   25994..26013
+                     /note="T-rich region"
+     repeat_region   complement(26019..26080)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   26090..26135
+                     /note="dinucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(4);ca;tg(18)"
+     repeat_region   26232..26261
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aataa(6)"
+     repeat_region   complement(26269..26420)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   26422..26479
+                     /note="AT-rich region"
+     repeat_region   complement(26468..26613)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     misc_feature    26623..33389
+                     /note="Block 1"
+     repeat_region   26638..26649
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctt(3)"
+     repeat_region   26667..26727
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttc(15)"
+     repeat_region   26767..26781
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttttg(3)"
+     repeat_region   complement(26777..26860)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   26856..26915
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttct(15)"
+     repeat_region   27067..27106
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ctca(10)"
+     repeat_region   27217..27228
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tcc(4)"
+     repeat_region   complement(27252..27425)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     misc_feature    27277..28114
+                     /note="repeat RI-2; RI-2"
+     repeat_region   27627..27658
+                     /note="G-rich region"
+     repeat_region   28044..28083
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(40)"
+     repeat_region   complement(28071..28143)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   28145..28188
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(22)"
+     repeat_region   28281..28330
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="atttt(10)"
+     repeat_region   complement(28323..28471)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   28472..28510
+                     /note="AT-rich region"
+     repeat_region   28511..28530
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttta(5)"
+     repeat_region   complement(28531..28678)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   28555..29084
+                     /note="repeat RIII-2"
+     repeat_region   28679..28720
+                     /note="AT-rich region"
+     repeat_region   complement(28720..28811)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   complement(28755..28822)
+                     /note="truncated; B4"
+                     /rpt_family="SINE/B4"
+     repeat_region   28819..28839
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(21)"
+     repeat_region   28872..28899
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctt(7)"
+     repeat_region   28900..28929
+                     /note="T-rich region"
+     repeat_region   complement(28916..29029)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   29104..29164
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   29153..29169
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="a(17)"
+     repeat_region   29170..29205
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaag(9)"
+     repeat_region   29316..29363
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(24)"
+     repeat_region   29556..29696
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   29697..29802
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   29803..29831
+                     /note="truncated; B4"
+                     /rpt_family="SINE/B4"
+     repeat_region   30647..30686
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="acag(10)"
+     repeat_region   30784..30815
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gtct(8)"
+     repeat_region   30849..30864
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctg(4)"
+     repeat_region   30919..30960
+                     /note="T-rich region"
+     repeat_region   30961..31001
+                     /note="tetranucleotide (compound, imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctt(5)tcttt(5)"
+     repeat_region   31006..31021
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(4)"
+     repeat_region   complement(31028..31164)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   31176..31210
+                     /note="CT-rich region"
+     repeat_region   31235..31249
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tgg(5)"
+     misc_feature    31285..31848
+                     /note="repeat RII-2; RII-2"
+     misc_feature    31285..31641
+                     /note="similar to amplification promoting sequence 1;
+                     APS1; similar to GenBank Accession Number X52413"
+     repeat_region   31332..31389
+                     /note="AT-rich region"
+     repeat_region   complement(31731..31848)
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rltr11a"
+     repeat_region   31852..31967
+                     /note="truncated; B3"
+                     /rpt_family="SINE/B2"
+     repeat_region   31956..32015
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gaaa(11);ggaa(4)"
+     repeat_region   32114..32129
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(15)"
+     repeat_region   complement(32139..32178)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   complement(32174..32281)
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rltr11a"
+     repeat_region   32298..32427
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   32414..32457
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaga(11)"
+     repeat_region   32458..32484
+                     /note="CT-rich region"
+     repeat_region   32526..32573
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ggca(12)"
+     repeat_region   32554..32681
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     misc_feature    32752..33173
+                     /note="similar to amplification promoting sequence 2;
+                     APS2; similar to GenBank Accession Number X52412"
+     repeat_region   32786..32801
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(8)"
+     repeat_region   32866..32907
+                     /note="AT-rich region"
+     repeat_region   32904..32918
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttag(3)"
+     repeat_region   complement(32934..33073)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     protein_bind    32953..32983
+                     /bound_moiety="p53"
+     repeat_region   33074..33122
+                     /note="AT-rich region"
+     repeat_region   complement(33111..33257)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   33270..33283
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     repeat_region   33286..33321
+                     /note="CT-rich region"
+     repeat_region   33320..33339
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttcc(4)"
+     repeat_region   33372..33385
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     misc_feature    33389..42064
+                     /note="Block 2"
+     repeat_region   33404..33415
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctt(3)"
+     repeat_region   33437..33496
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(15)"
+     repeat_region   33533..33547
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttttg(3)"
+     repeat_region   complement(33543..33626)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   33622..33685
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttct(16)"
+     repeat_region   33837..33876
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ctca(10)"
+     repeat_region   33987..33998
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tcc(4)"
+     repeat_region   complement(34022..34195)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     misc_feature    34047..34881
+                     /note="repeat RI-3; RI-3"
+     repeat_region   34811..34850
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(40)"
+     repeat_region   complement(34838..34910)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   34912..34955
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(22)"
+     repeat_region   35048..35097
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="atttt(10)"
+     repeat_region   complement(35090..35238)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   35239..35277
+                     /note="AT-rich region"
+     repeat_region   35278..35297
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttta(5)"
+     repeat_region   complement(35298..35445)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   35322..35848
+                     /note="repeat RIII-3"
+     repeat_region   35447..35487
+                     /note="AT-rich region"
+     repeat_region   complement(35487..35578)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   35586..35606
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(21)"
+     repeat_region   35637..35664
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ttcc(7)"
+     repeat_region   35667..35696
+                     /note="T-rich region"
+     repeat_region   complement(35683..35796)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   35871..35931
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   35920..35936
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="a(17)"
+     repeat_region   35937..35972
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaag(9)"
+     repeat_region   36083..36130
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gt(24)"
+     repeat_region   36323..36463
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   36464..36569
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   36570..36598
+                     /note="truncated; B4"
+                     /rpt_family="SINE/B4"
+     repeat_region   37414..37453
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="acag(10)"
+     repeat_region   37551..37582
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gtct(8)"
+     repeat_region   37614..37633
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tgcc(5)"
+     repeat_region   37680..37724
+                     /note="T-rich region"
+     repeat_region   37726..37770
+                     /note="tetranucleotide (compound)"
+                     /rpt_unit_seq="ttcc(5);tttc(6)"
+     repeat_region   37773..37788
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cttt(4)"
+     repeat_region   complement(37795..37931)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   37937..37977
+                     /note="CT-rich region"
+     repeat_region   38002..38016
+                     /note="trinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tgg(5)"
+     misc_feature    38052..38615
+                     /note="repeat RII-3; RII-3"
+     misc_feature    38052..38408
+                     /note="similar to amplification promoting sequence 1;
+                     APS1; similar to GenBank Accession Number X52413"
+     repeat_region   38099..38156
+                     /note="AT-rich region"
+     repeat_region   complement(38498..38615)
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rltr11a"
+     repeat_region   38619..38734
+                     /note="truncated; B3"
+                     /rpt_family="SINE/B2"
+     repeat_region   38721..38784
+                     /note="tetranucleotide (compound)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aaga(12);aagg(4)"
+     repeat_region   38871..38920
+                     /note="GT-rich region"
+     repeat_region   complement(38910..38976)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     misc_feature    38949..40821
+                     /note="Block 2 insertion/deletion"
+     repeat_region   38983..39014
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(16)"
+     repeat_region   39105..39159
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttta(11)"
+     repeat_region   complement(39151..39294)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   39171..39788
+                     /note="repeat RIII-4"
+     repeat_region   39298..39352
+                     /note="AT-rich region"
+     repeat_region   complement(39341..39485)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   39516..39591
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttc(19)"
+     repeat_region   complement(39621..39705)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   39763..39774
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(6)"
+     repeat_region   39841..39878
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tc(19)"
+     repeat_region   complement(39892..40028)
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   complement(40063..40254)
+                     /note="B2_Mm1"
+                     /rpt_family="SINE/B2"
+     repeat_region   40293..40325
+                     /note="trinucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tgg(7);tgt(3);tgg(3)"
+     misc_feature    40361..40924
+                     /note="repeat RII-4; RII-4"
+     misc_feature    40361..40727
+                     /note="similar to amplification promoting sequence 1;
+                     APS1; similar to GenBank Accession Number X52413"
+     repeat_region   complement(40820..40924)
+                     /note="truncated"
+                     /rpt_family="LTR/ERVK"
+                     /rpt_unit_seq="rltr11a"
+     repeat_region   40941..41070
+                     /note="truncated; B2_Mm2"
+                     /rpt_family="SINE/B2"
+     repeat_region   41059..41106
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="gaaa(12)"
+     repeat_region   41108..41134
+                     /note="CT-rich region"
+     repeat_region   41176..41223
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="aggc(12)"
+     repeat_region   41205..41332
+                     /note="truncated; B1"
+                     /rpt_family="SINE/Alu"
+     misc_feature    41403..41823
+                     /note="similar to amplification promoting sequence 2;
+                     APS2; similar to GenBank Accession Number X52412"
+     repeat_region   41437..41452
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tg(8)"
+     repeat_region   41517..41554
+                     /note="AT-rich region"
+     repeat_region   41555..41569
+                     /note="pentanucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="tttag(3)"
+     repeat_region   complement(41585..41724)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     protein_bind    41604..41634
+                     /bound_moiety="p53"
+     repeat_region   41725..41747
+                     /note="AT-rich region"
+     repeat_region   complement(41762..41908)
+                     /note="B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   41921..41934
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     repeat_region   41945..41972
+                     /note="CT-rich region"
+     repeat_region   41973..41992
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cctt(5)"
+     repeat_region   42023..42036
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     rep_origin      42097..45097
+                     /note="origin of bidirectional replication; OBR"
+     repeat_region   42203..42254
+                     /note="truncated; similar to GenBank Accession Number
+                     X06910; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   42252..42343
+                     /note="truncated; similar to GenBank Accession Number
+                     X06910; B1"
+                     /rpt_family="SINE/Alu"
+     repeat_region   42351..42404
+                     /note="dinucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="ca(27)"
+     repeat_region   42610..42625
+                     /note="tetranucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="cggg(4)"
+     regulatory      43280..43310
+                     /regulatory_class="promoter"
+                     /note="spacer promoter; similar to GenBank Accession
+                     Number X06186"
+     regulatory      43375..45144
+                     /regulatory_class="enhancer"
+                     /note="enhancer of gene transcription; similar to GenBank
+                     Accession Number V00847; variable enhancer"
+     repeat_region   43411..43424
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     repeat_region   43425..43540
+                     /note="enhancer repeat"
+     repeat_region   43541..43565
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(25)"
+     repeat_region   43566..43681
+                     /note="enhancer repeat"
+     repeat_region   43682..43708
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(27)"
+     repeat_region   43709..43819
+                     /note="enhancer repeat"
+     repeat_region   43820..43830
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(11)"
+     repeat_region   43831..43946
+                     /note="enhancer repeat"
+     repeat_region   43947..43961
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(15)"
+     repeat_region   43962..44075
+                     /note="enhancer repeat"
+     repeat_region   44076..44087
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(12)"
+     repeat_region   44088..44204
+                     /note="enhancer repeat"
+     repeat_region   44333..44347
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(15)"
+     repeat_region   44348..44462
+                     /note="enhancer repeat"
+     repeat_region   44463..44483
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(21)"
+     repeat_region   44484..44599
+                     /note="enhancer repeat"
+     repeat_region   44600..44615
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(16)"
+     repeat_region   44616..44731
+                     /note="enhancer repeat"
+     repeat_region   44732..44745
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(14)"
+     repeat_region   44746..44859
+                     /note="enhancer repeat"
+     repeat_region   44860..44880
+                     /note="mononucleotide (imperfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(2)at(10)a(2)t(6)"
+     repeat_region   44881..44994
+                     /note="enhancer repeat"
+     repeat_region   44995..45017
+                     /note="mononucleotide (perfect)"
+                     /rpt_type=direct
+                     /rpt_unit_seq="t(16)ct(6)"
+     repeat_region   45018..45073
+                     /note="truncated enhancer repeat"
+     regulatory      45137..45154
+                     /regulatory_class="terminator"
+                     /note="Sal box 0; proximal terminator"
+     regulatory      45165..45305
+                     /regulatory_class="promoter"
+                     /note="promoter of gene transcription; similar to GenBank
+                     Accession Numbers M18062-M18066; M20154; V00849; K01448;
+                     V00850"
+     regulatory      45165..45194
+                     /regulatory_class="promoter"
+                     /note="upstream promoter element; UPE"
+     regulatory      45285..45300
+                     /regulatory_class="promoter"
+                     /note="core element of rRNA gene promoter"
+ORIGIN      
+        1 actgacacgc tgtcctttcc ctattaacac taaaggacac tataaagaga ccctttcgat
+       61 ttaaggctgt tttgcttgtc cagcctattc tttttactgg cttgggtctg tcgcggtgcc
+      121 tgaagctgtc cccgagccac gcttcctgct ttcccgggct tgctgcttgc gtgtgcttgc
+      181 tgtgggcagc ttgtgacaac tgggcgctgt gactttgctg cgtgtcagac gtttttcccg
+      241 atttccccga ggtgtcgttg tcacacctgt cccggttgga atggtggagc cagctgtggt
+      301 tgagggccac cttatttcgg ctcacttttt tttttttttt ttctcttgga gtcccgaacc
+      361 tccgctcttt tctcttcccg gtctttcttc cacatgcctc ccgagtgcat ttctttttgt
+      421 tttttttctt tttttttttt tttttttggg gaggtggaga gtcccgagta cttcactcct
+      481 gtctgtggtg tccaagtgtt catgccacgt gcctcccgag tgcacttttt tttgtggcag
+      541 tcgctcgttg tgttctcttg ttctgtgtct gcccgtatca gtaactgtct tgccccgcgt
+      601 gtaagacatt cctatctcgc ttgtttctcc cgattgcgcg tcgttgctca ctcttagatc
+      661 gatgtggtgc tccggagttc tcttcgggcc agggccaagc cgcgccaggc gagggacgga
+      721 cattcatggc gaatggcggc cgctcttctc gttctgccag cgggccctcg tctctccacc
+      781 ccatccgtct gccggtggtg tgtggaaggc aggggtgcgg ctctccggcc cgacgctgcc
+      841 ccgcgcgcac ttttctcagt ggttcgcgtg gtccttgtgg atgtgtgagg cgcccggttg
+      901 tgccctcacg tgtttcactt tggtcgtgtc tcgcttgacc atgttcccag agtcggtgga
+      961 tgtggccggt ggcgttgcat acccttcccg tctggtgtgt gcacgcgctg tttcttgtaa
+     1021 gcgtcgaggt gctcctggag cgttccaggt ttgtctccta ggtgcctgct tctgagctgg
+     1081 tggtggcgct ccccattccc tggtgtgcct ccggtgctcc gtctggctgt gtgccttccc
+     1141 gtttgtgtct gagaagcccg tgagaggggg gtcgaggaga gaaggagggg caagaccccc
+     1201 cttcttcgtc gggtgaggcg cccaccccgc gactagtacg cctgtgcgta gggctggtgc
+     1261 tgagcggtcg cggctggggt tggaaagttt ctcgagagac tcattgcttt cccgtgggga
+     1321 gctttgagag gcctggcttt cgggggggac cggttgcagg gtctcccctg tccgcggatg
+     1381 ctcagaatgc ccttggaaga gaaccttcct gttgccgcag acccccccgc gcggtcgccc
+     1441 gcgtgttggt cttctggttt ccctgtgtgc tcgtcgcatg catcctctct cggtggccgg
+     1501 ggctcgtcgg ggttttgggt ccgtcccgcc ctcagtgaga aagtttcctt ctctagctat
+     1561 cttccggaaa gggtgcgggc ttcttacggt ctcgaggggt ctctcccgaa tggtcccctg
+     1621 gagggctcgc cccctgaccg cctcccgcgc gcgcagcgtt tgctctctcg tctaccgcgg
+     1681 cccgcggcct ccccgctccg agttcgggga gggatcacgc ggggcagagc ctgtctgtcg
+     1741 tcctgccgtt gctgcggagc atgtggctcg gcttgtgtgg ttggtggctg gggagagggc
+     1801 tccgtgcaca cccccgcgtg cgcgtacttt cctcccctcc tgagggccgc cgtgcggacg
+     1861 gggtgtgggt aggcgacggt gggctcccgg gtccccaccc gtcttcccgt gcctcacccg
+     1921 tgccttccgt cgcgtgcgtc cctctcgctc gcgtccacga ctttggccgc tcccgcgacg
+     1981 gcggcctgcg ccgcgcgtgg tgcgtgctgt gtgcttctcg ggctgtgtgg ttgtgtcgcc
+     2041 tcgccccccc cttcccgcgg cagcgttccc acggctggcg aaatcgcggg agtcctcctt
+     2101 cccctcctcg gggtcgagag ggtccgtgtc tggcgttgat tgatctcgct ctcggggacg
+     2161 ggaccgttct gtgggagaac ggctgttggc cgcgtccggc gcgacgtcgg acgtggggac
+     2221 ccactgccgc tcgggggtct tcgtcggtag gcatcggtgt gtcggcatcg gtctctctct
+     2281 cgtgtcggtg tcgcctcctc gggctcccgg ggggccgtcg tgtttcgggt cggctcggcg
+     2341 ctgcaggtgt ggtgggactg ctcaggggag tggtgcagtg tgattcccgc cggttttgcc
+     2401 tcgcgtgccc tgaccggtcc gacgcccgag cggtctctcg gtcccttgtg aggaccccct
+     2461 tccgggaggg gcccgtttcg gccgcccttg ccgtcgtcgc cggccctcgt tctgctgtgt
+     2521 cgttcccccc tccccgctcg ccgcagccgg tcttttttcc tctctccccc cctctcctct
+     2581 gactgacccg tggccgtgct gtcggacccc ccgcatgggg gcggccgggc acgtacgcgt
+     2641 ccgggcggtc accggggtct tggggggggg ccgaggggta agaaagtcgg ctcggcgggc
+     2701 gggaggagct gtggtttgga gggcgtcccg gccccgcggc cgtggcggtg tcttgcgcgg
+     2761 tcttggagag ggctgcgtgc gaggggaaaa ggttgccccg cgagggcaaa gggaaagagg
+     2821 ctagcagtgg tcattgtccc gacggtgtgg tggtctgttg gccgaggtgc gtctgggggg
+     2881 ctcgtccggc cctgtcgtcc gtcgggaagg cgcgtgttgg ggcctgccgg agtgccgagg
+     2941 tgggtaccct ggcggtggga ttaaccccgc gcgcgtgtcc cggtgtggcg gtgggggctc
+     3001 cggtcgatgt ctacctccct ctccccgagg tctcaggcct tctccgcgcg ggctctcggc
+     3061 cctcccctcg ttcctccctc tcgcggggtt caagtcgctc gtcgacctcc cctcctccgt
+     3121 ccttccatct ctcgcgcaat ggcgccgccc gagttcacgg tgggttcgtc ctccgcctcc
+     3181 gcttctcgcc gggggctggc cgctgtccgg tctctcctgc ccgacccccg ttggcgtggt
+     3241 cttctctcgc cggcttcgcg gactcctggc ttcgcccgga gggtcagggg gcttcccggt
+     3301 tccccgacgt tgcgcctcgc tgctgtgtgc ttgggggggg cccgctgcgg cctccgcccg
+     3361 cccgtgagcc cctgccgcac ccgccggtgt gcggtttcgc gccgcggtca gttgggccct
+     3421 ggcgttgtgt cgcgtcggga gcgtgtccgc ctcgcggcgg ctagacgcgg gtgtcgccgg
+     3481 gctccgacgg gtggcctatc cagggctcgc ccccgccgac ccccgcctgc ccgtcccggt
+     3541 ggtggtcgtt ggtgtgggga gtgaatggtg ctaccggtca ttccctcccg cgtggtttga
+     3601 ctgtctcgcc ggtgtcgcgc ttctctttcc gccaaccccc acgccaaccc accaccctgc
+     3661 tctcccggcc cggtgcggtc gacgttccgg ctctcccgat gccgaggggt tcgggatttg
+     3721 tgccggggac ggaggggaga gcgggtaaga gaggtgtcgg agagctgtcc cggggcgacg
+     3781 ctcgggttgg ctttgccgcg tgcgtgtgct cgcggacggg ttttgtcgga ccccgacggg
+     3841 gtcggtccgg ccgcatgcac tctcccgttc cgcgcgagcg cccgcccggc tcacccccgg
+     3901 tttgtcctcc cgcgaggctc tccgccgccg ccgcctcctc ctcctctctc gcgctctctg
+     3961 tcccgcctgg tcctgtccca cccccgacgc tccgctcgcg cttccttacc tggttgatcc
+     4021 tgccaggtag catatgcttg tctcaaagat taagccatgc atgtctaagt acgcacggcc
+     4081 ggtacagtga aactgcgaat ggctcattaa atcagttatg gttcctttgg tcgctcgctc
+     4141 ctctcctact tggataactg tggtaattct agagctaata catgccgacg ggcgctgacc
+     4201 ccccttcccg gggggggatg cgtgcattta tcagatcaaa accaacccgg tgagctccct
+     4261 cccggctccg gccgggggtc gggcgccggc ggcttggtga ctctagataa cctcgggccg
+     4321 atcgcacgcc ccccgtggcg gcgacgaccc attcgaacgt ctgccctatc aactttcgat
+     4381 ggtagtcgcc gtgcctacca tggtgaccac gggtgacggg gaatcagggt tcgattccgg
+     4441 agagggagcc tgagaaacgg ctaccacatc caaggaaggc agcaggcgcg caaattaccc
+     4501 actcccgacc cggggaggta gtgacgaaaa ataacaatac aggactcttt cgaggccctg
+     4561 taattggaat gagtccactt taaatccttt aacgaggatc cattggaggg caagtctggt
+     4621 gccagcagcc gcggtaattc cagctccaat agcgtatatt aaagttgctg cagttaaaaa
+     4681 gctcgtagtt ggatcttggg agcgggcggg cggtccgccg cgaggcgagt caccgcccgt
+     4741 ccccgcccct tgcctctcgg cgccccctcg atgctcttag ctgagtgtcc cgcggggccc
+     4801 gaagcgttta ctttgaaaaa attagagtgt tcaaagcagg cccgagccgc ctggataccg
+     4861 cagctaggaa taatggaata ggaccgcggt tctattttgt tggttttcgg aactgaggcc
+     4921 atgattaaga gggacggccg ggggcattcg tattgcgccg ctagaggtga aattcttgga
+     4981 ccggcgcaag acggaccaga gcgaaagcat ttgccaagaa tgttttcatt aatcaagaac
+     5041 gaaagtcgga ggttcgaaga cgatcagata ccgtcgtagt tccgaccata aacgatgccg
+     5101 actggcgatg cggcggcgtt attcccatga cccgccgggc agcttccggg aaaccaaagt
+     5161 ctttgggttc cggggggagt atggttgcaa agctgaaact taaaggaatt gacggaaggg
+     5221 caccaccagg agtgggcctg cggcttaatt tgactcaaca cgggaaacct cacccggccc
+     5281 ggacacggac aggattgaca gattgatagc tctttctcga ttccgtgggt ggtggtgcat
+     5341 ggccgttctt agttggtgga gcgatttgtc tggttaattc cgataacgaa cgagactctg
+     5401 gcatgctaac tagttacgcg acccccgagc ggtcggcgtc ccccaacttc ttagagggac
+     5461 aagtggcgtt cagccacccg agattgagca ataacaggtc tgtgatgccc ttagatgtcc
+     5521 ggggctgcac gcgcgctaca ctgactggct cagcgtgtgc ctaccctgcg ccggcaggcg
+     5581 cgggtaaccc gttgaacccc attcgtgatg gggatcgggg attgcaatta ttccccatga
+     5641 acgaggaatt cccagtaagt gcgggtcata agcttgcgtt gattaagtcc ctgccctttg
+     5701 tacacaccgc ccgtcgctac taccgattgg atggtttagt gaggccctcg gatcggcccc
+     5761 gccggggtcg gcccacggcc ctggcggagc gctgagaaga cggtcgaact tgactatcta
+     5821 gaggaagtaa aagtcgtaac aaggtttccg taggtgaacc tgcggaagga tcattaaacg
+     5881 ggagactgtg gaggagcggc ggcgtggccc gctctccccg tcttgtgtgt gtcctcgccg
+     5941 ggaggcgcgt gcgtcccggg tcccgtcgcc cgcgtgtgga gcgaggtgtc tggagtgagg
+     6001 tgagagaagg ggtgggtggg gtcggtctgg gtccgtctgg gaccgcctcc gatttcccct
+     6061 ccccctcccc tctccctcgt ccggctctga cctcgccacc ctaccgcggc ggcggctgct
+     6121 cgcgggcgtc ttgcctcttt cccgtccggc tcttccgtgt ctacgagggg cggtacgtcg
+     6181 ttacgggttt ttgacccgtc ccgggggcgt tcggtcgtcg gggcgcgcgc tttgctctcc
+     6241 cggcacccat ccccgccgcg gctctggctt ttctacgttg gctggggcgg ttgtcgcgtg
+     6301 tggggggatg tgagtgtcgc gtgtgggctc gcccgtcccg atgccacgct tttctggcct
+     6361 cgcgtgtcct ccccgctcct gtcccgggta cctagctgtc gcgttccggc gcggaggttt
+     6421 aaggaccccg ggggggtcgc cctgccgccc ccagggtcgg ggggcggtgg ggcccgtagg
+     6481 gaagtcggtc gttcgggcgg ctctccctca gactccatga ccctcctccc cccgctgccg
+     6541 ccgttcccga ggcggcggtc gtgtgggggg gtggatgtct ggagccccct cgggcgccgt
+     6601 gggggcccga cccgcgccgc cggcttgccc gatttccgcg ggtcggtcct gtcggtgccg
+     6661 gtcgtgggtt cccgtgtcgt tcccgtgttt ttccgctccc gacccttttt ttttcctccc
+     6721 ccccacacgt gtctcgtttc gttcctgctg gccggcctga ggctacccct cggtccatct
+     6781 gttctcctct ctctccgggg agaggagggc ggtggtcgtt gggggactgt gccgtcgtca
+     6841 gcacccgtga gttcgctcac acccgaaata ccgatacgac tcttagcggt ggatcactcg
+     6901 gctcgtgcgt cgatgaagaa cgcagctagc tgcgagaatt aatgtgaatt gcaggacaca
+     6961 ttgatcatcg acacttcgaa cgcacttgcg gccccgggtt cctcccgggg ctacgcctgt
+     7021 ctgagcgtcg gttgacgatc aatcgcgtca cccgctgcgg tgggtgctgc gcggctggga
+     7081 gtttgctcgc agggccaacc ccccaacccg ggtcgggccc tccgtctccc gaagttcaga
+     7141 cgtgtgggcg gttgtcggtg tggcgcgcgc gcccgcgtcg cggagcctgg tctcccccgc
+     7201 gcatccgcgc tcgcggcttc ttcccgctcc gccgttcccg ccctcgcccg tgcaccccgg
+     7261 tcctggcctc gcgtcggcgc ctcccggacc gctgcctcac cagtctttct cggtcccgtg
+     7321 ccccgtggga acccaccgcg cccccgtggc gcccgggggt gggcgcgtcc gcatctgctc
+     7381 tggtcgaggt tggcggttga gggtgtgcgt gcgccgaggt ggtggtcggt cccctgcggc
+     7441 cgcggggttg tcggggtggc ggtcgacgag ggccggtcgg tcgcctgcgg tggttgtctg
+     7501 tgtgtgtttg ggtcttgcgc tgggggaggc ggggtcgacc gctcgcgggg ttggcgcggt
+     7561 cgcccggcgc cgcgcaccct ccggcttgtg tggagggaga gcgagggcga gaacggagag
+     7621 aggtggtatc cccggtggcg ttgcgaggga gggtttggcg tcccgcgtcc gtccgtccct
+     7681 ccctccctcg gtgggcgcct tcgcgccgca cgcggccgct aggggcggtc ggggcccgtg
+     7741 gcccccgtgg ctcttcttcg tctccgcttc tccttcaccc gggcggtacc cgctccggcg
+     7801 ccggcccgcg ggacgccgcg gcgtccgtgc gccgatgcga gtcacccccg ggtgttgcga
+     7861 gttcggggag ggagagggcc tcgctgaccc gttgcgtccc ggcttccctg ggggggaccc
+     7921 ggcgtctgtg ggctgtgcgt cccgggggtt gcgtgtgagt aagatcctcc acccccgccg
+     7981 ccctcccctc ccgccggcct ctcggggacc ccctgagacg gttcgccggc tcgtcctccc
+     8041 gtgccgccgg gtgccgtctc tttcccgccc gcctcctcgc tctcttcttc ccgcggctgg
+     8101 gcgcgtgtcc cccctttctg accgcgacct cagatcagac gtggcgaccc gctgaattta
+     8161 agcatattag tcagcggagg aaaagaaact aaccaggatt ccctcagtaa cggcgagtga
+     8221 acagggaaga gcccagcgcc gaatccccgc cgcgcgtcgc ggcgtgggaa atgtggcgta
+     8281 cggaagaccc actccccggc gccgctcgtg gggggcccaa gtccttctga tcgaggccca
+     8341 gcccgtggac ggtgtgaggc cggtagcggc cccggcgcgc cgggctcggg tcttcccgga
+     8401 gtcgggttgc ttgggaatgc agcccaaagc gggtggtaaa ctccatctaa ggctaaatac
+     8461 cggcacgaga ccgatagtca acaagtaccg taagggaaag ttgaaaagaa ctttgaagag
+     8521 agagttcaag agggcgtgaa accgttaaga ggtaaacggg tggggtccgc gcagtccgcc
+     8581 cggaggattc aacccggcgg cgcgcgtccg gccgtgcccg gtggtcccgg cggatctttc
+     8641 ccgctccccg ttcctcccga cccctccacc cgcgcgtcgt tcccctcttc ctccccgcgt
+     8701 ccggcgcctc cggcggcggg cgcggggggt ggtgtggtgg tggcgcgcgg gcggggccgg
+     8761 gggtggggtc ggcgggggac cgcccccggc cggcgaccgg ccgccgccgg gcgcacttcc
+     8821 accgtggcgg tgcgccgcga ccggctccgg gacggccggg aaggcccggt ggggaaggtg
+     8881 gctcgggggg ggcggcgcgt ctcagggcgc gccgaaccac ctcaccccga gtgttacagc
+     8941 cctccggccg cgctttcgcc gaatcccggg gccgaggaag ccagataccc gtcgccgcgc
+     9001 tctccctctc cccccgtccg cctcccgggc gggcgtgggg gtgggggccg ggccgcccct
+     9061 cccacggcgc gaccgctctc ccacccccct ccgtcgcctc tctcggggcc cggtgggggg
+     9121 cggggcggac tgtccccagt gcgccccggg cgtcgtcgcg ccgtcgggtc ccggggggac
+     9181 cgtcggtcac gcgtctcccg acgaagccga gcgcacgggg tcggcggcga tgtcggctac
+     9241 ccacccgacc cgtcttgaaa cacggaccaa ggagtctaac gcgtgcgcga gtcaggggct
+     9301 cgtccgaaag ccgccgtggc gcaatgaagg tgaagggccc cgcccggggg cccgaggtgg
+     9361 gatcccgagg cctctccagt ccgccgaggg cgcaccaccg gcccgtctcg cccgccgcgc
+     9421 cggggaggtg gagcacgagc gtacgcgtta ggacccgaaa gatggtgaac tatgcttggg
+     9481 cagggcgaag ccagaggaaa ctctggtgga ggtccgtagc ggtcctgacg tgcaaatcgg
+     9541 tcgtccgacc tgggtatagg ggcgaaagac taatcgaacc atctagtagc tggttccctc
+     9601 cgaagtttcc ctcaggatag ctggcgctct cgctcccgac gtacgcagtt ttatccggta
+     9661 aagcgaatga ttagaggtct tggggccgaa acgatctcaa cctattctca aactttaaat
+     9721 gggtaagaag cccggctcgc tggcgtggag ccgggcgtgg aatgcgagtg cctagtgggc
+     9781 cacttttggt aagcagaact ggcgctgcgg gatgaaccga acgccgggtt aaggcgcccg
+     9841 atgccgacgc tcatcagacc ccagaaaagg tgttggttga tatagacagc aggacggtgg
+     9901 ccatggaagt cggaatccgc taaggagtgt gtaacaactc acctgccgaa tcaactagcc
+     9961 ctgaaaatgg atggcgctgg agcgtcgggc ccatacccgg ccgtcgccgc agtcggaacg
+    10021 gaacgggacg ggagcggccg cgggtgcgcg tctctcgggg tcgggggtgc gtggcggggg
+    10081 cccgtccccc gcctcccctc cgcgcgccgg gttcgccccc gcggcgtcgg gccccgcgga
+    10141 gcctacgccg cgacgagtag gagggccgct gcggtgagcc ttgaagccta gggcgcgggc
+    10201 ccgggtggag ccgccgcagg tgcagatctt ggtggtagta gcaaatattc aaacgagaac
+    10261 tttgaaggcc gaagtggaga agggttccat gtgaacagca gttgaacatg ggtcagtcgg
+    10321 tcctgagaga tgggcgagtg ccgttccgaa gggacgggcg atggcctccg ttgccctcgg
+    10381 ccgatcgaaa gggagtcggg ttcagatccc cgaatccgga gtggcggaga tgggcgccgc
+    10441 gaggccagtg cggtaacgcg accgatcccg gagaagccgg cgggaggcct cggggagagt
+    10501 tctcttttct ttgtgaaggg cagggcgccc tggaatgggt tcgccccgag agaggggccc
+    10561 gtgccttgga aagcgtcgcg gttccggcgg cgtccggtga gctctcgctg gcccttgaaa
+    10621 atccggggga gagggtgtaa atctcgcgcc gggccgtacc catatccgca gcaggtctcc
+    10681 aaggtgaaca gcctctggca tgttggaaca atgtaggtaa gggaagtcgg caagccggat
+    10741 ccgtaacttc gggataagga ttggctctaa gggctgggtc ggtcgggctg gggcgcgaag
+    10801 cggggctggg cgcgcgccgc ggctggacga ggcgccgccg ccctctccca cgtccgggga
+    10861 gaccccccgt cctttccgcc cgggcccgcc ctcccctctt ccccgcgggg ccccgtcgtc
+    10921 ccccgcgtcg tcgccacctc tcttcccccc tccttcttcc cgtcgggggg cgggtcgggg
+    10981 gtcggcgcgc ggcgcgggct ccggggcggc gggtccaacc ccgcgggggt tccggagcgg
+    11041 gaggaaccag cggtccccgg tggggcgggg ggcccggaca ctcggggggc cggcggcggc
+    11101 ggcgactctg gacgcgagcc gggcccttcc cgtggatcgc ctcagctgcg gcgggcgtcg
+    11161 cggccgctcc cggggagccc ggcgggtgcc ggcgcgggtc ccctccccgc ggggcctcgc
+    11221 tccacccccc catcgcctct cccgaggtgc gtggcggggg cgggcgggcg tgtcccgcgc
+    11281 gtgtgggggg aacctccgcg tcggtgttcc cccgccgggt ccgccccccg ggccgcggtt
+    11341 ttccgcgcgg cgcccccgcc tcggccggcg cctagcagcc gacttagaac tggtgcggac
+    11401 caggggaatc cgactgttta attaaaacaa agcatcgcga aggcccgcgg cgggtgttga
+    11461 cgcgatgtga tttctgccca gtgctctgaa tgtcaaagtg aagaaattca atgaagcgcg
+    11521 ggtaaacggc gggagtaact atgactctct taaggtagcc aaatgcctcg tcatctaatt
+    11581 agtgacgcgc atgaatggat gaacgagatt cccactgtcc ctacctacta tccagcgaaa
+    11641 ccacagccaa gggaacgggc ttggcggaat cagcggggaa agaagaccct gttgagcttg
+    11701 actctagtct ggcacggtga agagacatga gaggtgtaga ataagtggga ggcccccggc
+    11761 gcccggcccc gtcctcgcgt cggggtcggg gcacgccggc ctcgcgggcc gccggtgaaa
+    11821 taccactact ctcatcgttt tttcactgac ccggtgaggc gggggggcga gccccgaggg
+    11881 gctctcgctt ctggcgccaa gcgtccgtcc cgcgcgtgcg ggcgggcgcg acccgctccg
+    11941 gggacagtgc caggtgggga gtttgactgg ggcggtacac ctgtcaaacg gtaacgcagg
+    12001 tgtcctaagg cgagctcagg gaggacagaa acctcccgtg gagcagaagg gcaaaagctc
+    12061 gcttgatctt gattttcagt acgaatacag accgtgaaag cggggcctca cgatccttct
+    12121 gaccttttgg gttttaagca ggaggtgtca gaaaagttac cacagggata actggcttgt
+    12181 ggcggccaag cgttcatagc gacgtcgctt tttgatcctt cgatgtcggc tcttcctatc
+    12241 attgtgaagc agaattcacc aagcgttgga ttgttcaccc actaataggg aacgtgagct
+    12301 gggtttagac cgtcgtgaga caggttagtt ttaccctact gatgatgtgt tgttgccatg
+    12361 gtaatcctgc tcagtacgag aggaaccgca ggttcagaca tttggtgtat gtgcttggct
+    12421 gaggagccaa tggggcgaag ctaccatctg tgggattatg actgaacgcc tctaagtcag
+    12481 aatcccgccc aggcggaacg atacggcagc gccgaaggag cctcggttgg ccccggatag
+    12541 ccgggtcccc gtccgtcccc gctcggcggg gtccccgcgt cgtccccgcg gcggcgcggg
+    12601 gtctcccccc gccgggcgtc gggaccgggg tccggtgcgg agagccgttc gtcttgggaa
+    12661 acggggtgcg gccggaaagg gggccgccct ctcgcccgtc acgttgaacg cacgttcgtg
+    12721 tggaacctgg cgctaaacca ttcgtagacg acctgcttct gggtcggggt ttcgtacgta
+    12781 gcagagcagc tccctcgctg cgatctattg aaagtcagcc ctcgacacaa gggtttgtct
+    12841 ctgcgggctt tcccgtggca cgcccgctcg ctcgcacgcg accgtgtcgt cgcccgggcg
+    12901 tcacgggggc ggtcgcctcg gcccccgcgc ggtcgcccga acgaccgtgt ggtggttggg
+    12961 gggggatcgt cttctcctcc gtctcccgag gacggttcgt ttctctttcc ccttccgtcg
+    13021 ctctccttgg gtgtgggagc ctcgtgccgt cgcgaccgcg gcctgccgtc gcctgccgcc
+    13081 gcagcccctt gccctccggc cttggcaagc cggagggcgg aggaggggga tcggcggcgg
+    13141 cggcggcgac ccgggccggt gaccgacggt gggatcccca tcctcggcgc gtccgtcggg
+    13201 gacggccggt tggaggggcg ggaggggttt ttcccgtgaa cgccgcgttc ggcgccaggc
+    13261 ctctggcggc cgggggggcg ctctctccgc ccgagcatcc ccactcccgc ccctcctctt
+    13321 cgcgcgccgc ggcggcgacg tgcgtacgag gggaggatgt cgcggtgtgg aggcggagag
+    13381 ggtccggcgc ggcgcctctt ccattttttc ccccccaact tcggaggtcg accagtactc
+    13441 cgggcgacac tttgtttttt ttttttcccc cgatgctgga ggtcgaccag atgtccgaaa
+    13501 gtgtcccccc cccccccccc ccccccccgg cgcggagcgg cggggccacc ccggacccct
+    13561 tttttttttt tttttttttt tttaaattcc tggaaccttt aggtcgacca gttgtccgtc
+    13621 ttttactcct tcatataggt cgaccagtac tccgggtggt actttgtctt tttctgaaaa
+    13681 tcccagaggt cgaccagata tccgaaagtc ctctctttcc ctttactctt ccccacagcg
+    13741 attctctttt tttttttttt ttttggtgtg cctctttttg acttatatac atgtaaatag
+    13801 tgtgtacgtt tatatactta taggaggagg tcgaccagta ctccgggcga cactttgttt
+    13861 tttttttttt ttccaccgat gatggaggtc gaccagatgt ccgaaagtgt cccgtccccc
+    13921 ccctcccccc cccgcgacgc ggcgggctca ctctggactc tttttttttt tttttttttt
+    13981 ttttaaattt ctggaacctt aaggtcgacc agttgtccgt ctttcactca ttcatatagg
+    14041 tcgaccggtg gtactttgtc tttttctcaa aatcgcagag gtcgaccaga tgtcagaaag
+    14101 tctggtggtc gataaattat ctgatctaga tttgtttttc tgtttttcag ttttgtgttg
+    14161 ttttgtgttg ttttgttttg ttttgttttg ttttgttttg ttttgttttg ttttgttttg
+    14221 ttttgttttg tgttgtgttg tgttgtgttg tgttgtgttg ggttgggttg ggttgggttg
+    14281 ggttgggttg ggttgggttg ggttgggttg tgttgtgttg tgttgtttgg ttttgtgttg
+    14341 tttggtgttg tttggttttg ttttgtttgc tgttgttttg tgttttgcgg gtcgaacagt
+    14401 tgtccctaac cgagtttttt tgtacacaaa catgcacttt ttttaaaata aatttttaaa
+    14461 ataaatgcga aaatcgacca attatccctt ttcttctctc tcttttttta aaaatttttc
+    14521 tttgtgtgtg tgtgtgtgtg tgtgtgtgtg tgtgtgcgtg tgtgtgtgtg tgtgcgtgca
+    14581 cgcgtgcgcg cgctcgtttt ataaatactt ataataatag gtcgccgggt ggtggtagct
+    14641 gtaattccag cactccagag gcagaggcag gcagacttct gagttcgagg ccagcctggt
+    14701 ctacagagga accctgtctc gaaaaatgaa aataaataca tacatacata catacataca
+    14761 tacatacata catacataca tacatatgag gttgaccagt tgtcaatcct ttagaatttt
+    14821 gtttttaatt aatgtgatag agagatagat aatagataga tggatagagt gatacaaata
+    14881 taggtttttt ttttcagtaa atatgaggtt gattaaccac ttttcccttt tttaggtttt
+    14941 tttttttttc ccctgtccat gtggttgctg ggatttgaac tcaggaccct ggcaggtcaa
+    15001 ctggcaaaac gtgttttcta tatatataaa tagtggtctg tctgctgttt gtttgtttgc
+    15061 ttgcttgctt gcttgcttgc ttgcttgctt gcttgcttgc tttttttttt cttctgagac
+    15121 agtatttctc tgtgtaacct ggctgccctg aaactcactc tgtagaccag cctggcctca
+    15181 atcgaactca gaaatcctcc tgcctctgtc tacctcccaa ttttgggagt aaaggtgtgc
+    15241 tacaccactg cctggcatta ttatcattat cattattaat tttattatta gacagaacga
+    15301 aatcaactag ttggtcctgt ttcgttaatt catttgaaat tagttggacc aattagttgg
+    15361 ctggtttggg aggtttcttt tgtttccgat ttgggtgttt gtggggctgg ggatcaggta
+    15421 tctcaacgga atgcatgaag gttaaggtga gatggctcga tttttgtaaa gattactttt
+    15481 cttagtctga ggaaaaaata aaatattggg ctacgtttca ttgcttcatt tctatttctc
+    15541 tttctttctt tctttctttc agataaggag gtcggccagt tcctcctgcc ttctggaaga
+    15601 tgtaggcatt gcattgggaa gcattgtttg agagatgtgc tagtgaacca gagagtttgg
+    15661 atgtcaagct gtataatgtt tcttccaaaa aagttctaac aaagggatct ttaacttttt
+    15721 ttttctcctt ctacttttcc ttgtaggcta tcagcctttg tataatgaaa tgtgagcttt
+    15781 gctttgtttt gttgtttttc ttttggtttt gcttgacatg gtttcccttt ctatccgtgc
+    15841 agggttccca gactgccctt tgagaataaa atgggaggcc acaaccaaag tcttttggat
+    15901 aaagcaccac aatggacaat gtaaggaagg cagccaaacg cttacgcttc ccaaggcaca
+    15961 gatctttccc agcatgggaa agatcctccc tccccctccc tacctgcctc cctccttcca
+    16021 ccatacactc aataaaataa aataaaataa gataagataa gataaaataa aataaaataa
+    16081 atgaatgaac gaatgaatga cgtttccagt tatttattgg tctaaactac ctaaattccc
+    16141 cttttacacc tccccctact gcccccatgc cgccatctcc ttgtgggggt agggccaggc
+    16201 acatctgtgt cttactctct gaactatttg ttttctggtc cacatcgctc cagtgcaatg
+    16261 tagccctttg gaaatggtaa tgctaacaca ccccaccaga aatggtaatg ctaacacacc
+    16321 ctaccagaaa gaggaaggct ccactcactc actcactcac tcactcactc actcactcac
+    16381 tcactcactc ttaaccagcc ctgccctgct atttcaagga tttctaagga cagaatattc
+    16441 tggacagtat ttacatggct tgatatctct aaattttggt tttggttttg gtggtttttt
+    16501 gtttttttgt ttttgttttt ccttccagac agggtttctc tgtgtagccc tggctgtcct
+    16561 gtactctgtg tagaccaggc tgtcctcaaa ctcagaaatc catctgcctc tgcctcccaa
+    16621 gtgctggaat taaaagtgtg tgtccaccca ccactgcctg gctctacttt ttttaaacat
+    16681 tatgtatgta ttatgtatgt atgtatgtat gtatgtatgc atgcatgcat gcatgcattt
+    16741 tttttttaag atttatttat ttattatatg taagtacact gtagctgtct tcagacactc
+    16801 cagaagaggg aatcagatct tgttacacat ggttgtgagc caccatgtgg ttgctgggat
+    16861 ttgaacttca gacttcggag agcagtcagg tgctcttacc cactgagcca tctcaccagc
+    16921 ccgtatgcat gcattattat gcatgaaact acactgcagc tgtcttcaga cacacaccag
+    16981 aagaatacat gggatcccac ggcagatggt tgttggaaat tgaactcagg acctctggaa
+    17041 gagaggtcag tgctgagcca tctctcaaaa taaaacttgt ggagaaattg agcatcttaa
+    17101 aaccctaggc atccttcctc cctctctcca cgtggccatg atgaccaccc tctttctacc
+    17161 ttctctcttt ccctctgcct taaagctgta aaaccacaaa acaacagcaa caacaacccc
+    17221 tagccatctg tgtttgtttg tttgtttatg tgtctatatt tatttattta cttacttaca
+    17281 tttatttatt tatttatttt tatttattca tctgtattta tttatttatt tatttattta
+    17341 tttatttatt tatttactta cttacttact tacttactta cttacttgtt ctaacaccac
+    17401 ccaggtgtgg tggtgcatgc ctttgctccc aacacttggg aggcagaggc aaaaaaaaca
+    17461 aaacaaaaca aaacaaaaca acaacaacaa caacatcaaa caaagtttgg gtcttaatga
+    17521 agtaagcaag gcacaggact tgatgaattt gtacgaatta ccccttcaga gtttaccgga
+    17581 gcttaaagga ctgagtgtct gggactgcca tacatataca tgtatatgta tatatatttt
+    17641 ttttcttttt ttctttctga gctgagccat ttctctcacc aacctgggtc cctctttctt
+    17701 tctttctttc tttctttctt tctttctttc tttctttctt tctttcttcc ttccttcctt
+    17761 cctttctttc tttctttctt tctttctttc tttccttctt tctttctttc tttctctctt
+    17821 ccttcaccct ggggtcaatc caaaacacag actgttttga ggtaaactta ataaacctct
+    17881 agcttctctc tggctctctt gcttctttct ctcttgccct cttgggtgct tctctttccc
+    17941 atttccttcc tctgctctcc aggagctcct gtccagcctc tatttatcta cttctctact
+    18001 ctctctgcct ctactaaaag tgaagaagaa gaagaagaag aagaagaaga agaagaagaa
+    18061 gaagaagaag aagaagaaga agaagaagaa gaagaagaag aagaagggct ggtgagatgg
+    18121 ctcagtgggt tagagcaccc gactgctctt ccgaaggtgc agagttcagg tcccagcaac
+    18181 cacatggtgg ctcacaacca tccgtaacaa gatctgaccc cctcttctgg agtgtctgag
+    18241 gacagctgca gtgtacttac atataataaa taaataaaca aacaaataaa taaataaaaa
+    18301 aaaaaaaaag aagaagaaga agaagaagag gaggaggagg aggaggagga ggaggaggag
+    18361 gaggaggggg aggaggagga agaggaggtt gatgatctga cttttctctt aactggcagg
+    18421 tcaactggca aaatgggttt tcttttatat atataatata tataatatat atataattaa
+    18481 atatatatat atatatttta aagagtaact tgtaaatagt ggtttgtctg ctgtttgttt
+    18541 gtttgtttgt ttgcttgctt gatttcttgc ttgctttttt tcttttttct gagacagtgt
+    18601 ttctctgtgt agccttggct gccctggaac tcactctgta gacaagcctg gcctcaatcg
+    18661 aattcagaaa tcctcctgcc tctgtctgcc tcctaattgc tgggagttat tattattatt
+    18721 attattatta ttattattat tattattatt attatatcaa ctagttggcc ctgtttcatt
+    18781 tattcatttg aaattagttg gctggtttgg gaggtttctt tctttttttt ttttttaaag
+    18841 acttatttat ttattatatg taagtacact gtagctgtct tcagacactc cagaagaggg
+    18901 agtcagatct tgttacggat ggttgtgagc caccatgtgg ttgctgggat ttgaactctg
+    18961 gaccatcgga agagcagtcg ggtgctctaa cccactgagc catctcacca gcccgggagg
+    19021 tttcttttgt tttagatttg ggtgttttct tagtctgagg aaaaaataaa atattgggct
+    19081 acgtttcatt gcttcatttc tatttctctt ttttttcttt cagatcagga ggtcccgcta
+    19141 gttcctcctg tcttctgttt ttcataaccc acgcacacaa gcatgctcca tccacagtgg
+    19201 ggaaaaatca tgggggaaga cggtagacat tgcattggga agatgtgcta gtgaaccaga
+    19261 gagtttggat gtcaagccgt ataatgttta ttacaatata gaaaagttct aacaaagtga
+    19321 tctttaactt tttttttttt ttttctcctt ctacttctac ttgttctcac tctgccacca
+    19381 acgtggcagg ctttgtacaa agaatgtgag ctttgttttg cttaacagac atatattttt
+    19441 tcttttggtt ttgcttgaca tggtttccct ttctatccgt gcagggttcc cagactgcct
+    19501 tttgagaata aaatgggagg ccagaaccaa agtcttttga ataaagcacc acaactctaa
+    19561 cctgtttggc tgttttcctt cccaaggcac agatctttcc cagcatggaa aagcatgtag
+    19621 cagttgtagg acacactaga cgagagcacc agatctcatt gtgggtggtt gtgaaccacc
+    19681 caccatgtgg ttgctgggat ttgaactcag gatcttcaga agagcagtca gggctctaaa
+    19741 ccgatgagcc atctctccag cctcctacat tccttcttaa ggcatgaatg atcccagcat
+    19801 gggaagacag tctgccctcc ctcctttttg agccattttc cctctttcac catatactca
+    19861 ataaaataag taaatgaatg aagtctccag ctatttattt cttcgagcta tctaaattct
+    19921 ctcacagcac ctccccctcc cccacactgc cttttctccc tatgtttggg tggggctggg
+    19981 ggaggggtgg ggtggggggc agggatctgc atgtcttcct tgcaggtctg tgaactattt
+    20041 gcgatggcct ggttctctga actgttgagc cttgtctatc cagaggctga ctggctagtt
+    20101 ttctacctga agtccctgag tgatgatttc cctgtgaatt ctctgaactc actgtccttt
+    20161 caggtccaca tttgctctgg ctctggcaac tgactgaacc aaacaattag gctcatacct
+    20221 agaactttgg aaatggtaat ggagttgata acacacccta acagaaagag gaaggctcca
+    20281 ctcactagta cactttcact agaagcctcg ccctgtcagc agtttaggaa tttgtaaagc
+    20341 caatctggac aatatttaaa tggtttggaa tttctacttc atgtttaatt tttttttttt
+    20401 tttttttttt ttgagacagg gtttctctgt atagccctgg ctgtcctgga actcactttg
+    20461 tagaccaggc tggcctcgaa ctcagaaata cgcctgcctc tgcctcccga gtgctgtgat
+    20521 taaaggcgtg caccaccacg ccaggcccca tgtttaatgt ttagtaaaca tttaataaac
+    20581 atttaataaa cattgtgaag gtctgaagag atggatcagc agttaagagc attgactttt
+    20641 cttgcagagg tcctgagttc aattcccagg aatcacatgg tgcctttgga atccgatgca
+    20701 cacttttggt gtgtgttgga agacagctgc agtgtactca tataaataaa aaataaataa
+    20761 aacattcaaa aataaagtaa aacaaagatt gtgatgaaat tgagcatttt aattttattt
+    20821 tattgtattg tatttcacac acacacacac acacacagac atatatctac tggcacagaa
+    20881 attcacatta cctagtaagc tgggagtggt tggattgaat atgcaaagaa ggaacatttg
+    20941 cagtcagtca gtaaagtttt gctgttgctc ttttttcttt ttttttgggg ggggggggtg
+    21001 tttaaatagt acagcagagc agtacatgcc attaatccca gcacttcgga ggcagaggca
+    21061 ggcagatttc tgaattggag gccagcctgg tctacagagt gagttccagg acagcccagg
+    21121 ctacacagag aaaccctgtc tggaaaaaca aacaaacaga caaacaaacc aagcaaaatc
+    21181 caatccaaac ttcacaaagg acactataac aaattacagt tgcttgcgtc taatagaaaa
+    21241 cattgccttc cccccaagta accctggttc aagtaaatac aaaactaagt aatcacacat
+    21301 gtacaaacat acaaacatac caaaatacat acatacatac atacatacat acatacatac
+    21361 atacatacat aaaacaaata atgataacta agtggcatgg agctgctcac acagtttgga
+    21421 ttccacctac ccactccacc tccatcacat gcctgcagaa cttacttgag cagccggcct
+    21481 gatctgtctt gtttgttttt gtcttgtact ttgtctctca caaatgaatg aatagagaga
+    21541 tagatattca ttcatctata catgcatgtg tgatggctca gagggcatag ctgctggctg
+    21601 ttaaggtata ggtaaaatat taaggactga ggaaactaac ctcttctctg gttaacctgc
+    21661 tatcttgtgc tgttaactac tattataagg acactttatc atagcttgtt tctgtcatta
+    21721 ccaaacaatt atggctggct gcctgcctgc ctgcctgcct gcctgcctgc ctacacagag
+    21781 aaatgatttc tccaatcaac taaaactacc tcctaagcct gcctcttttt ctcttccttt
+    21841 ttctttttct ttcattttct ttctctttct ttttctcttt ctttctcttt ctctttcttt
+    21901 ttcattttct ctctctctct tccttttttt ctttctttct tacatttatt cttttcatac
+    21961 atattttatt tcatttcatt tgacttttat tttattttat tttattttat tttattttat
+    22021 tttattttat tttattttgg tttttcgaga cagggtttct ctgtataccc ctggctgtcc
+    22081 tggaactcag tttgcagacc aggctgtcct ggaactctga aatcctccca tctctgcctc
+    22141 cctagtgttg ggattaaaga catgggccac cactctggct actttttaat tttttaattt
+    22201 ttattttttt tgtttttgtt tttgtttttg ttttttcgag acagggtttc tctgtataac
+    22261 tctggctgtc ctggaactca cttcatagac caggctggcc ttgaactcag aaatacgcct
+    22321 gcctctgcct cccaagtgct gggattaaag gtgtgcttta cgcccggctt ttatttttaa
+    22381 attttattta tttaatttat ttttgtttat ttcaagatgt ggtttctctg tgtaaccttg
+    22441 gctgtcctgg aactcactgt gtagaccagg ctggccttga acactttaat ctgtctgcct
+    22501 ctgcttccca aatgctggga ttaaaagcat ctgccaccac tgccctgact aatttttttt
+    22561 tttttggaaa atacctttct tcctaccttc ctttcttcct tccttccttc cttcattcct
+    22621 tccttccttc cttcctttct ttctttcttt cattattttt tctttttttt gagatatggt
+    22681 ttctctgtgt agccctagct gccttgtaat ccaaggtgac cttgaatgca gaaatctgcc
+    22741 tgaggttaaa ggtgtgttcc acaattgccc cagctctact ctaattctct taaaaaaaaa
+    22801 tatgtgtgta catatgtatg tataattaga agttatatta atccattaag atctctaaag
+    22861 tgagttccag gagtattcag agaaaccctg tcacaataaa taaataaata aataaataaa
+    22921 taaataaata agaaagaaag aaagaaagaa agaaagaaag aaagaaagaa agaaagaaag
+    22981 gaggaatcct aaccatcacc cccaataaaa aggctgtgga aactatttca tgtccctctc
+    23041 ccccataggt gaggatgtag ctgcttgtaa atgaatacgc cgtgtgtgtg tgtgtatgtg
+    23101 tttccatggc cagctagtac caaccccaga tttgtgtttc agacatatga ttcttctagt
+    23161 actattgact attgaatttt gatcatgaag gcacattgga tttttatttt ttggttttct
+    23221 ttttgttatg gttttttcag acagggtttc cctgtatagc cctggctgtc ctggcacatt
+    23281 ggattttata acagagttta tgtgtgtgtg tgtgtgtgtg tgtgtgtgtg tgtgtgtgtg
+    23341 tgtgtgtgtg tgtgtaatac ttctgctgtg attgcgacta attttatttg tttgaaaata
+    23401 cctttaattc tttctttctt cttccttcct tccttccttc cttccttcct tccttccttc
+    23461 ctttctttct ctttctttct ctctttctat tttttttttt tgttttttgt tttttgtttt
+    23521 tttgaagata tggtttctct agccctagct gacttgtaaa ccagggtgac cttgaaagca
+    23581 gaaatctgcc tgaggttaaa ggtggtttcc acaattgccc cagctctact ctaattctct
+    23641 tttaaaaaaa tgtgtgtgtg tatgtttcta tgtatatatg tatatataga agtaatatta
+    23701 atccattaat atctcttttt cctaaaattc atgtctttct ctctctcttt cttctttcct
+    23761 ttctttcttt ctttttgctt tctctttctt ttttctctct ttctcctttt ctctctttct
+    23821 attagttttt attgtttttt ctgagatatg gtttctctag ccctagctga cttgtaagcc
+    23881 agggtgacct tgaaagcaga aatctgcctg aggttgaagg tggtttccac aattgaccca
+    23941 gctctactct aattctcttt taaaaaaatg tgtgtgtgta tgtttgtatg tatatatgta
+    24001 tatatagaag taatattagg ggctggtgag atggctcagt gggtaagagc acccgactgc
+    24061 tcttccgaag gtctggagtt caaatcccag caaccacatg gtggctcaca accacctgta
+    24121 atgagatctg actctctctt ctggagtgtc ggaagacagc tacagtgtac ttacatatta
+    24181 aaaaaaaaaa agaagtaata ttaatccatt aatatctctt tttcctaaaa ttcatgtctt
+    24241 tctttctctc tttctttctt tctttctttc tttctttctt tctttctttc tttctttctc
+    24301 tctttctttc tttcttttta ctttctcttt cttttttctc tctttctctc tttctattag
+    24361 tttttattgt tttttctgag atatggtttc tctagtccta gctgacttgt aagccagggt
+    24421 gaccttgaaa gcagaaatct gcctgaggtt gaaggtgtgt tccacaattg ccccagctct
+    24481 actctaattc tcttttaaaa aaatgtgtgt gtgtatgttt ctatgtatat atgtatatat
+    24541 agaagtaata ttaatccatt aatatctctt tttccgaaat ttcatgtctc tcttctctct
+    24601 ctctctctct ctctctctct ctctctctct ctctctctct ctctctctct ttctttcttt
+    24661 cttacattta ttcttttcat acatagtttc ttagtgtaag cagccctggc tgtcttgaag
+    24721 atactttgta ggcctcaatc ctgtaagagc cttcctctgc ttttcaaatg ctggcatgaa
+    24781 tgttgtacct cactatgacc agctaagatt ctcacctttt cttttctttt tttccccccc
+    24841 tttcttttta tgattctagc tatggccagt cagtggtggt ggtggtggca gagggaggtg
+    24901 gatcactgta actttgcagc tagcttagtc ttcagtctga gttactggaa aggagttcca
+    24961 agaagactgg ttatattttt catttattat gcattttttt aagatttatt tattattata
+    25021 tgtaagtaca ctgtagctgt cttcagacac accagaagag ggagtcagat cttgttatgg
+    25081 atggttgtga gccaccatgt ggttgctggg atttgaactc tggacctttg gaagagcagt
+    25141 cgggtgctct tacccactga gccatctcac cagcccttat tatgcatttt aattaagatt
+    25201 taattacacc aaaagaattt agactgacca attcagagtc tgccgtttaa aagcataagg
+    25261 aaaaagtagg agaaaaacgt gaggctgtct gtggatggtc gaggctgctt tagggagcct
+    25321 cctcaccatt ctgcacttgc aaaccgggcc actaaaaccc ggtgaaggga gaaaccaaag
+    25381 cgacctgaaa caataggtca catgaaggcc agccacctcc atcttgttgt gcgggagttc
+    25441 agttagcaga caagatggct gccatgcaca tgttgtcttt cagcttggtg aggtcaaagt
+    25501 gcaaccgagt gacagaacaa ggaagtagac atgcagacaa cagacatgca ggcgaaccat
+    25561 ctgccttctg tgtttggata aaagacacac aacaattttc attacttaca ctaagcctta
+    25621 aaaagcactc tgacagcctt gcatatatct acattctatg tgattagaat ttcctttttt
+    25681 gttgtttttt catttattct caggagctgc atggtggttt ctcctaggtt ctgttgccct
+    25741 ctcctggcat gcaggtatat acgcagcaga taaagcacaa acacacactt acattgaaaa
+    25801 ctatttgtaa taagaaagaa agaaagaaag aaagaaagaa agaaagaaag aaagaaagaa
+    25861 agaaagggag aaagaaagaa agaaagaaag aaagaaagaa agaaagaaag aaaggaagga
+    25921 aggaaggatt ttcagacata tgattcttct agtactattg actatcgaat tttgatcatg
+    25981 aaggcacatt ggatttttgt tttttgtttt tttgcttgtt ttggtttttc gagacagggt
+    26041 ttctctgtat agccctggct gtcctggcac attggatttt atgacagagt gtgtgtgcat
+    26101 gtgtgtgtgt gtgtgtgtgt gtgtgtgtgt gtgtgtttga tacttctgct gtgattgggg
+    26161 taacctgcaa tctagtgggc ttatgtttta tttctgtaat cttttttcta attctttttc
+    26221 atttctattt cttattttat tttattttat tttattttat ttattttgtt tttttttttt
+    26281 ccagacaggg tttctcccta tagccctggc tgttctggaa ctcactttgc cgaccatggc
+    26341 catggtggcc ttgaattcag aaatcctccc atccctgcct ccctaggact gggaataaag
+    26401 gcttgagcca ccactcccgg gtatatttaa tttttttaat ttttaaattt tatttgtttt
+    26461 atttattttt cttttttttc aagatgtggt ttctctgtgt aaccctggct gtcctggaac
+    26521 tcactctgta gaccaggctg gccttgaacc attaatctga acgtttttgc ttcccaaatg
+    26581 ctgggattag aggcatgtga caccactgcc cggattaatt ttatttgttt gaaaatacct
+    26641 tccttccttc ctccttcctt cctccctttt ctttctttct ttctttcttt ctttctttct
+    26701 ttctttcttt ctttctttct ttctttcttt tttctctctc tctttctctc tttctattag
+    26761 tttttttttt gttttgtttt gtttttttgg agatatggtt tctctagtcc tagctgactt
+    26821 gtaagccagg gtgaccttga aagcagaaat ctgccttctt tctttctttc tttctttctt
+    26881 tctttctttc tttctttctt tctttctttc tttcttccaa aaatgctcag ggacatcact
+    26941 ctccctccag ccagagaaga gtctcaggaa atgtatgtga gcttgctttg ctttgttttg
+    27001 tggggccaaa tgtgacagac atttcttttg gctttgtgtg ttttgccagc cagctctctt
+    27061 gctctgctca ctcactcact cactcactca ctcactcact cactcattca ctcattagct
+    27121 tgcttactgt ggttttcact tctatctatc tctgcagggt tccaagactg ccctttggga
+    27181 ttcaaacggg agccgctttg gactgactgg ctgccttcct cctcctcccc ctcctccccc
+    27241 ttctgcttca gatttattta ttatatgtaa gtacactgta gcagttgtag gacacactag
+    27301 acgagggcac cagatctcat tgtgggtggt tgtgaaccac ccaccatgtg gttgctggga
+    27361 tttgaactca ggatcttcag aagagcagtc agggctctaa accgctgagc catctctcca
+    27421 gcctcctgca ttccttctta aggcatgaat gatcccagca taggaagaca gtctgccctc
+    27481 cctccttttc gagccatttt ccctttcacc atatactcaa taaaatcagt aaatgaatga
+    27541 agtctccagc tatttatttc ttcgagctat ctaaattctc tcacagcacc tccccctccc
+    27601 ccacactgcc ttttctccct atgtttgggt ggggctgggg gaggggtggg gtggggggca
+    27661 gggatctgca tgtcttcctt gcaggtctgt gaactatttg cgatggcctg gttctctgaa
+    27721 ctgttgagcc ttgtctatcc agaggctgac tggctagttt tctgcctgaa gtccctgagt
+    27781 gatgatttcc ctgtgaattc tctgaactca ctgtcctttc aggtccacat ttgctctggc
+    27841 tctggcaact gactgaacca aacaattagg ctcataccta gaactttgga aatggtaatg
+    27901 gagttgataa cacaccctaa cagaaagagg aatgctccac taactagtac actttcacta
+    27961 gaagcctcac cctgtcagca gtttaggaat ttgtaaagcc aatctggaca atatttaaat
+    28021 ggtttggaat ttctaccttc atgttttttt tttttttttt tttttttttt tttttttttt
+    28081 tttgagacag ggtttctctg tatagccctg gctgtcctgg cacattggat tttataacag
+    28141 actttgtgtg tgtgtgtgtg tgtgtgtgtg tgtgtgtgtg tgtgtgtgta atacttctcc
+    28201 tgtgattgcc gtaacttgca atctagtggg cttatgtttg attcctgtaa tctttttttc
+    28261 taattctttt tcctttttat attttatttt attttatttt attttatttt attttatttt
+    28321 attttatttt ggtttttgag acagggtttc tctgtatagc cctggctgtc ctggaactca
+    28381 gtttgcagac caggctggcc tagaactcag aaatcctccc atctctgcct cccgagtgct
+    28441 gagattaaag gcgtgcacca ccacacccgg ctatttttaa atttttttat ttttaaattt
+    28501 tatttttatt tttatttatt tatttattta tttttgtttt ttctagacac ggttggtttc
+    28561 tctgtataac tctggctgtc ctggaactca cttcatagac caggctggcc ttgatctcag
+    28621 aaatccgcct gcctctgcct cccaagtgct gggattaaag gtgtgcttta cgcccggctt
+    28681 ttatttttaa attttattta tttaatttat ttttgtttat cactgtgtag accaggctgg
+    28741 ccttgaacac tttaatctgt ctgcctctgc ttcccaaatg ctgggattaa aagcatctgc
+    28801 caccactgcc ctgactaatt tttttttttt ttttttttta gaaaatacct ttcttcctac
+    28861 cttcctttct tccttccttc cttccttcct tccttccttt ctttctttca ttattttttt
+    28921 cttttttttg agatatggtt tctctgtgta gccctagctg ccttgtaatc caaggtgacc
+    28981 ttgaacgcag aaatctgcct gaggttaaag gtgtgttcca caattgcccc agctctactc
+    29041 taattctctt tttaaaaata tgtgtctttg tatgtatgta tatatcgaag tattcatgtc
+    29101 tttcctggtc cacaaagtga gttccaggag tacccagaga aaccctgtct ccaaaaaaaa
+    29161 aaaaaaaaaa aagaaagaaa gaaagaaaga aagaaagaaa gaaagaagga atcctaacca
+    29221 tcactaccat caccaccaat aaaaaggctg tggaaactat ttcaggtccc tctcccccac
+    29281 aggtgaggat gtagctgctt gtaaatgaat acgccgtgtg tgtgtgtgtg tgtgtgtgtg
+    29341 tgtgtgtgtg tgtgtgtgtg tgtatgtgtt tccatggcca gctagtacca accccagatt
+    29401 tgtgtttcag aggtctttac ttatttattt ctcatgcctg agcttgtgta ggtggtaggc
+    29461 caccacacct ccagaaaaac aacataaaat caactaacaa accaacccga aaatgtacaa
+    29521 gaatggattc atctggcatt gaaaagtaat agactgccgg gcagtggtgt aacatgcctt
+    29581 tagtcctacc tactactttg taggcagagg cagacaaatt tctgcgttcc aagccagcct
+    29641 ggtctacaga gtaagttcca ggacagcgag ggcaacacag aaaaacactg tcttgatctc
+    29701 agcactggga agaggcagag gcagaactta cttgagaggc cggcctggtc tgtcttgtat
+    29761 gtttttgcac catgtacaga gactttgtct ctcataaata aatgaataca gagaaagata
+    29821 ttcattgatc tgaacatgca tgtgcgatgg ctcagagggc aaaactgctg gctgttaagg
+    29881 tataggtaaa atattaaggc ctagatggaa tgtgaaggcc tacttcagat tagataaggc
+    29941 ctaggtaacc tcttacctgg ctagcctgcc attttgtgct gttaactact attataagga
+    30001 cactttctca tagcttgttt ctgccattat tgccagaatt gactacatat tcttgttgga
+    30061 tgtgtcctcg gaaaccaatc agaatagaag cttcctttgt tctatagtta tctgcaatag
+    30121 gcttggaccc aaactgacca cccagcagca tttcctgcac aaacccatgt atacactttt
+    30181 ctggcatttg ctcttagaag ctgccctggg gacggacccc cgcaccccaa caaaagagag
+    30241 acacccgcac caccgattca gtgcagagac tacttcgaac cagacttcta ttttgagtag
+    30301 ggtgtgagtg agtaaagtat aagttcttga ggcctccctg ggaactgaca tcttacttgg
+    30361 aagaaagaga cttgtacatg cacaactgac tttctggttt tcaagttaag acatggcaag
+    30421 tacccttgcc acagtagagt accccaatta atgggagcag gataagtata caacaaggac
+    30481 atgttcctaa ggaattcccc tatccctaat ccagattggt ggaataactt ggtatagatg
+    30541 tttgtgcatt aaaaaccctg taggatcttc actctaggtc actgttcagc actggaacct
+    30601 gaattgtggc cctgagtgat aggtcctggg acatatgcag ttctgcacag acagacagac
+    30661 agacagacag acagacagac agacagacgt acaaacaaac acgtgagcgt gtgcaacaca
+    30721 cacacaaaca ccactcctgg ccataattat tgaggacgtg attttattat tctgtgtttg
+    30781 tgagtctgtc tgtctgtctg tctgtctgtc tgtctatcaa accaaaagaa accaaacaat
+    30841 tatggctgcc tgcctgcctg cctgcctaca cagagaaatg atttcttcaa tcaactaaaa
+    30901 cgacctccta agtttgcctt ttttctcttt ctttatcttt ttcttttttc ttttcttctt
+    30961 ccttccttcc ttccttcctt tctttctttc tttctttctt tcttactttc tttctttctt
+    31021 tcttacattt attcttttca tacatagttt cttagtgtaa gcatccctga ctgtcttgaa
+    31081 gacactttgt aggcctcaat cctgtaagag ccttcctctg cttttcaaat gctggcatga
+    31141 atgttgtacc tcactatgac cagctaagat tctcaccttt tcttttcttt ttttcccccc
+    31201 ctttcttttt atgattctag ctatggccag tcagtggtgg tggtggtggc agagggaggt
+    31261 ggatcactgt aactttgcag ctagcttagt cttcagtctg agttactgga aaggagttcc
+    31321 aagaagactg gttatatttt tcatttatta tgcattttaa ttaaaattta atttcaccaa
+    31381 aagaatttag actgaccaat tcagagtctg ccgtttaaaa gcataaggaa aaagtaggag
+    31441 aaaaacgtga ggctgtctgt ggatggtcga ggctgcttta gggagcctcg tcaccattct
+    31501 gcacttgcaa accgggccac tagaacccgg tgaagggaga aaccaaagcg acctgaaaca
+    31561 ataggtcaca tgaaggccag ccacctccat cttgttgtgc aggagttcag ttagcagaca
+    31621 agatggctgc catccacatg tcacctttca tcttggtgag gtcaatgagc agccgagtca
+    31681 caggacaagg aagtagacat gcagacaaca gacatgcagg cgaaccacct cccttctgtg
+    31741 tttggataaa agacacacaa caatttttat tatttacagt aagccttaaa aagcactctg
+    31801 acagccactc agatatctac cttctatatg attagaattt ccttttttct ctttttaaat
+    31861 taattcgagg ttctggtgcc ctcttctggc atgcaggcat ataggcagca gataaagccc
+    31921 aaacacacac ttagattgaa aactaatttt aataagaaag aaagaaagaa agaaagaaag
+    31981 aaagaaagaa agaaagaaag gaaggaagga aggaagaaag aaaggaacga aagattttca
+    32041 gatatatgat tcttctagtt ctattgactg ttgaattttg atcatgaagg cacattggat
+    32101 ttttgtttct tggttttttt tttttttttg ttcgtttgtt ttggtttttc gagacagggt
+    32161 ttctctgtat agccctggat aaaagacaca caacaatttt cattacttac actaagcctt
+    32221 aaaaagcact ctgacagcct cgcatatatc tacattctat gtgattagaa tttccttttt
+    32281 ttgttgtttt ttcacttatt ctcaggagct gcatggtggt ttctcctagg ttctgttgcc
+    32341 ctctcctggc aagcaggcct ataggcagca gatagagcac aaacacacac ttacattgaa
+    32401 aactaattgt aataagaaag aaagaaagaa agaaagaaag aaagaaagaa agaaagaaga
+    32461 gagaaagaga gaaagaaata aagatcctag gttcgactcg gttgtgtggg tggcagaaga
+    32521 agtgaggcag gcaggcaggc aggcaggcag gcaggcaggc aggcaggcag gcagagagga
+    32581 cctctctgag tttgaggcta ccaaagccta caaagcaagt tccaggcagg gatgccaggg
+    32641 atacactgag agaaacccta tcttggggca aaagaaaaca aaagcagaaa aggttctggc
+    32701 ttttattttc agacatatga ttcttctagt attactgact atcgaaattt gatcatgaag
+    32761 gcacattgga ttttatgaca gagtctgtgt gtgtgtgtgt gtataatatt tctgctatga
+    32821 ttgcagttac ttgccatctc gtgggcttat gtttgatttc tgtagttttt taaaattctt
+    32881 taaaattttt attttatata ttttttagtt tagtttagtt taatttagtt tagtttttca
+    32941 agacagggtt tctctgtata gccctgactg tcctggaact cactttgcag accaggctgg
+    33001 cctcaaactc agaaatccta ccatctctgc ctgaagagag ctgggattaa agacatgcgc
+    33061 catcactccc ggctattttt aaatttttaa attatattta tttaatttat ttttgttttt
+    33121 ttcaagatgt ggtttctctg tgtaactctg gctgacctgg aactcactgt gtagaccagg
+    33181 ctggccttga acacattaat ctgtctgcct ctgcttccct aatgctgcga ttaaaggcat
+    33241 gtgccaccac tgcccggact gatttcttct tttttttttt tttggaaaat acctttcttt
+    33301 ctttttctct ctctctttct tccttccttc cttccttcct ttctttctat tctttttttc
+    33361 tttctttttt cttttttttt tttttaaaat ttgtttgaaa ataccttcct tccttcctcc
+    33421 ttccttcctc ccttttcttt ctttctttct ttctttcttt ctttctttct ttctttcttt
+    33481 ctttctttct ttcttttttc tctctctctt tctctctttc tattagtttt ttttttgttt
+    33541 tgttttgttt ttttggagat atggtttctc tagtcctagc tgacttgtaa gccagggtga
+    33601 ccttgaaagc agaaatctgc cttctttctt tctttctttc tttctttctt tctttctttc
+    33661 tttctttctt tctttctttc tttcttccaa aaatgctcag ggacatcact ctccctccag
+    33721 ccagagaaga gtctcaggaa atgtatgtga gcttgctttg ctttgttttg tggggccaaa
+    33781 tgtgacagac atttcttttg gctttgtgtg ttttgccagc cagctctctt gctctgctca
+    33841 ctcactcact cactcactca ctcactcact cactcattca ctcattagct tgcttactgt
+    33901 ggttttcact tctatctatc tctgcagggt tccaagactg ccctttggga ttcaaacggg
+    33961 agccgctttg gactgactgg ctgccttcct cctcctcccc ctcctccccc ttctgcttca
+    34021 gatttattta ttatatgtaa gtacactgta gcagttgtag gacacactag acgagggcac
+    34081 cagatctcat tgtgggtggt tgtgaaccac ccaccatgtg gttgctggga tttgaactca
+    34141 ggatcttcag aagagcagtc agggctctaa accgctgagc catctctcca gcctcctgca
+    34201 ttccttctta aggcatgaat gatcccagca taggaagaca gtctgccctc cctccttttc
+    34261 gagccatttt ccctttcacc atatactcaa taaaatcagt aaatgaatga agtctccagc
+    34321 tatttatttc ttcgagctat ctaaattctc tcacagcacc tccccctccc ccacactgcc
+    34381 ttttctccct atgtttgggt ggggctgggg gaggggtggg gtggggggca gggatctgca
+    34441 tgtcttcctt gcaggtctgt gaactatttg cgatggcctg gttctctgaa ctgttgagcc
+    34501 ttgtctatcc agaggctgac tggctagttt tctgcctgaa gtccctgagt gatgatttcc
+    34561 ctgtgaattc tctgaactca ctgtctttca ggtcacattt gctctggctc tggcaactga
+    34621 ctgaccaaac aattaggctc atacctagga ctttggaaat ggtaatggag ttgataacac
+    34681 accctaacag aaagaggaat gctccactaa ctagtacact ttcactagaa gcctcaccct
+    34741 gtcagcagtt taggaatttg taaagccaat ctggacaata tttaaatggt ttggaatttc
+    34801 taccttcatg tttttttttt tttttttttt tttttttttt tttttttttt gagacagggt
+    34861 ttctctgtat agccctggct gtcctggcac attggatttt ataacagact ttgtgtgtgt
+    34921 gtgtgtgtgt gtgtgtgtgt gtgtgtgtgt gtgtgtaata cttctcctgt gattgccgta
+    34981 acttgcaatc tagtgggctt atgtttgatt cctgtaatct ttttttctaa ttctttttcc
+    35041 tttttatatt ttattttatt ttattttatt ttattttatt ttattttatt ttattttggt
+    35101 ttttgagaca gggtttctct gtatagccct ggctgtcctg gaactcagtt tgcagaccag
+    35161 gctggcctag aactcagaaa tcctcccatc tctgcctccc gagtgctgag attaaaggcg
+    35221 tgcaccacca cacccggcta tttttaaatt tttttatttt taaattttat ttttattttt
+    35281 atttatttat ttatttattt ttgttttttc tagacacggt tggtttctct gtataactct
+    35341 ggctgtcctg gaactcactt catagaccag gctggccttg atctcagaaa tccgcctgcc
+    35401 tctgcctccc aagtgctggg attaaaggtg tgctttacgc ccggctttta tttttaaatt
+    35461 ttatttattt aatttatttt tgtttatcac tgtgtagacc aggctggcct tgaacacttt
+    35521 aatctgtctg cctctgcttc ccaaatgctg ggattaaaag catctgccac cactgccctg
+    35581 actaattttt tttttttttt ttttttagaa aatacctttc ttcctacctt cctttcttcc
+    35641 ttccttcctt ccttccttcc ttcctttctt tctttcatta tttttttctt ttttttgaga
+    35701 tatggtttct ctgtgtagcc ctagctgcct tgtaatccaa ggtgaccttg aacgcagaaa
+    35761 tctgcctgag gttaaaggtg tgttccacaa ttgccccagc tctactctaa ttctcttttt
+    35821 aaaaatatgt gtctttgtat gtatgtatat atcgaagtat tcatgtcatt cctggtccac
+    35881 aaagtgagtt ccaggagtac ccagagaaac cctgtctcca aaaaaaaaaa aaaaaaaaag
+    35941 aaagaaagaa agaaagaaag aaagaaagaa agaaggaatc ctaaccatca ctaccatcac
+    36001 caccaataaa aaggctgtgg aaactatttc aggtccctct cccccacagg tgaggatgta
+    36061 gctgcttgta aatgaatacg ccgtgtgtgt gtgtgtgtgt gtgtgtgtgt gtgtgtgtgt
+    36121 gtgtgtgtgt atgtgtttcc atggccagct agtaccaacc ccagatttgt gtttcagagg
+    36181 tctttactta tttatttctc atgcctgagc ttgtgtaggt ggtaggccac cacacctcca
+    36241 gaaaaacaac ataaaatcaa ctaacaaacc aacccgaaaa tgtacaagaa tggattcatc
+    36301 tggcattgaa aagtaataga ctgccgggca gtggtgtaac atgcctttag tcctacctac
+    36361 tactttgtag gcagaggcag acaaatttct gcgttccaag ccagcctggt ctacagagta
+    36421 agttccagga cagcgagggc aacacagaaa aacactgtct tgatctcagc actgggaaga
+    36481 ggcagaggca gaacttactt gagaggccgg cctggtctgt cttgtatgtt tttgcaccat
+    36541 gtacagagac tttgtctctc ataaataaat gaatacagag aaagatattc attgatctga
+    36601 acatgcatgt gcgatggctc agagggcaaa actgctggct gttaaggtat aggtaaaata
+    36661 ttaaggccta gatggaatgt gaaggcctac ttcagattag ataaggccta ggtaacctct
+    36721 tacctggcta gcctgccatt ttgtgctgtt aactactatt ataaggacac tttctcatag
+    36781 cttgtttctg ccattattgc cagaattgac tacatattct tgttggatgt gtcctcggaa
+    36841 accaatcaga atagaagctt cctttgttct atagttatct gcaataggct tggacccaaa
+    36901 ctgaccaccc agcagcattt cctgcacaaa cccatgtata cacttttctg gcatttgctc
+    36961 ttagaagctg ccctggggac ggacccccgc accccaacaa aagagagaca cccgcaccac
+    37021 cgattcagtg cagagactac ttcgaaccag acttctattt tgagtagggt gtgagtgagt
+    37081 aaagtataag ttcttgaggc ctccctggga actgacatct tacttggaag aaagagactt
+    37141 gtacatgcac aactgacttt ctggttttca agttaagaca tggcaagtac ccttgccaca
+    37201 gtagagtacc ccaattaatg ggagcaggat aagtatacaa caaggacatg ttcctaagga
+    37261 attcccctat ccctaatcca gattggtgga ataacttggt atagatgttt gtgcattaaa
+    37321 aaccctgtag gatcttcact ctaggtcact gttcagcact ggaacctgaa ttgtggccct
+    37381 gagtgatagg tcctgggaca tatgcagttc tgcacagaca gacagacaga cagacagaca
+    37441 gacagacaga cagacgtaca aacaaacacg tgagcgtgtg caacacacac acaaacacca
+    37501 ctcctggcca taattattga ggacgtgatt ttattattct gtgtttgtga gtctgtctgt
+    37561 ctgtctgtct gtctgtctgt ctatcaaacc aaaagaaacc aaacaattat ggctgcctgc
+    37621 ctgcctgcct gcctacacag agaaatgatt tcttcaatca actaaaacga cctcctaagt
+    37681 ttgccttttt tctctttctt tatctttttc ttttttcttt tcttcttcct tccttccttc
+    37741 cttcctttct ttctttcttt ctttctttct tactttcttt ctttctttct tacatttatt
+    37801 cttttcatac atagtttctt agtgtaagca tccctgactg tcttgaagac actttgtagg
+    37861 cctcaatcct gtaagagcct tcctctgctt ttcaaatgct ggcatgaatg ttgtacctca
+    37921 ctatgaccag ctaagattct caccttttct tttctttttt tccccccctt tctttttatg
+    37981 attctagcta tggccagtca gtggtggtgg tggtggcaga gggaggtgga tcactgtaac
+    38041 tttgcagcta gcttagtctt cagtctgagt tactggaaag gagttccaag aagactggtt
+    38101 atatttttca tttattatgc attttaatta aaatttaatt tcaccaaaag aatttagact
+    38161 gaccaattca gagtctgccg tttaaaagca taaggaaaaa gtaggagaaa aacgtgaggc
+    38221 tgtctgtgga tggtcgaggc tgctttaggg agcctcgtca ccattctgca cttgcaaacc
+    38281 gggccactag aacccggtga agggagaaac caaagcgacc tgaaacaata ggtcacatga
+    38341 aggccagcca cctccatctt gttgtgcagg agttcagtta gcagacaaga tggctgccat
+    38401 ccacatgtca cctttcatct tggtgaggtc aatgtgcagc cgagtgacag gacaaggaag
+    38461 tagacatgca gacaacagac atgcaggcga accacctccc ttctgtgttt ggataaaaga
+    38521 cacacaacaa tttttattat ttacagtaag ccttaaaaag cactctgaca gccactcaga
+    38581 tatctacctt ctatatgatt agaatttcct tttttctctt tttaaattaa ttcgaggttc
+    38641 tggtgccctc ttctggcatg caggcatata ggcagcagat aaagcccaaa cacacactta
+    38701 gattgaaaac taattttaat aagaaagaaa gaaagaaaga aagaaagaaa gaaagaaaga
+    38761 aagaaagaaa ggaaggaagg aaggaagaaa gaaaggaacg aaagattttc agatatatga
+    38821 ttcttctagt tctattgact gttgaatttt gatcatgaag gcacattgga tttttgtttc
+    38881 ttggtttttt tttttttttt gttcgtttgt tttggttttt cgagacaggg tttctctgta
+    38941 tagccctggc tgtcctggca cattggattt tataaaagag tttgtgtgtg tgtgtgtgtg
+    39001 tgtgtgtgtg tgtgtaatac ttctgtgatt gcggtaactt gcaatctagt gggcttatgt
+    39061 ttgatttctg taatattttt ttccaatttt ttttcctttt tatattttat tttattttat
+    39121 tttattttat tttattttat tttattttat tttattttat tttgagacag ggtttctctg
+    39181 tatagccctg gctgtcctgg aactcacttt gcagaccagg ctggccacaa actcagaaat
+    39241 cctcccatcc ctgccttcct agggctggga ttaaaggctt gagccaccac tccccggtat
+    39301 tttttaattt tttaattgta tttattaaat tcatttttgt ttgttttttt ttcatgatgc
+    39361 agtttctctg tgtaacactg gctgtcctgg aactcactct gtaggccagg ctggccttga
+    39421 accctaatct gtctgtttct gcttcccaag tgctgggatt aaatgcatgt gccaccactg
+    39481 cccggactaa ttttatttgt ttgaaaatac cttcctttct ttctttcttt ctttctttct
+    39541 ttctttcttt ctttctttct ttctttcttt ctttctttct ttctttcttt ctctttctat
+    39601 ctttctgttt ttctattttt ttttttcgtt ttttcctgag atatggtttc tctagcccta
+    39661 gctgacttgt aaaccagggt gaccttgaac gcagaaatct gcctgaggtt aaaggtgtgt
+    39721 tccacaattg ccccagctct actctaattc tctttaaaaa aatgtgtgtg tgtgtatgta
+    39781 tgtatatacg tatatatagt agtaatatta atccattaat atctcttttt ccaaaaatca
+    39841 tctctctctc tctctctctc tctctctctc tctctctctt tctttcttac atttattctt
+    39901 ttcatacata gtttcttagt gtaagcagcc ctggctgtct tgaagatact ttgtaggcct
+    39961 caatcctgta agagccttcc tctgcttttc aaatgctggc ataaatgttg tacctcacta
+    40021 tgaccggctg agattctcac cttttctttt ctcccctccc cctttatttt ttttttaaag
+    40081 atttatttat ttattatatg taagtacact gtagctgtct tcagacacac cagaagagga
+    40141 catcagatct cattacgggt ggttgtgagc caccgtgtgg ttgctgggat ttgaacttcg
+    40201 gaccttcgga agagcagtcg ggtgctctta cccactgagc catctcacca gccctccccc
+    40261 ttctttttat gattttagct ttggccaggc agtggtggtg gtggtggtgg tggtgttggt
+    40321 ggtggcagag ggaggtggat cactgtaact ttgcagctag cttagtcttc agtctgagtt
+    40381 actcgaaagg agttccagga agactggtta tatttttcat ttattatgca ttttaattaa
+    40441 gatttaatta caccaaaaga atttagactg accaattcag agtctgccgt ttaaaagcat
+    40501 aaggaaaaag taggagaaaa acgtgaggct gtctgtggat ggtcgaggct gctttaggga
+    40561 gcctcgtcac cattctgcac ttgcaaaccg ggccactaga acccggtgaa gggagaaacc
+    40621 aaagcgacct gaaacaatag gtcacatgaa ggccagccac ctccatcttg ttgtgcggga
+    40681 gttcagttag cagacaagat ggctgccatg cacatgttgt ctttcagctt ggtgaggtca
+    40741 aagtacaacc gagtgacaga acaaggaagt agacatgcag acaacagaca tgcaggcgag
+    40801 ccacctctct tctgtgtttg gataaaagac acacaacaat tttcattact tacactaagc
+    40861 cttaaaaagc actctgacag cctcgcatat atctacattc tatgtgatta gaatttcctt
+    40921 tttttgttgt tttttcactt attctcagga gctgcatggt ggtttctcct aggttctgtt
+    40981 gccctctcct ggcaagcagg cctataggca gcagatagag cacaaacaca cacttacatt
+    41041 gaaaactaat tgtaataaga aagaaagaaa gaaagaaaga aagaaagaaa gaaagaaaga
+    41101 aagaaagaag agagaaagag agaaagaaat aaagatccta ggttcgactc ggttgtgtgg
+    41161 gtggcagaag aagtgaggca ggcaggcagg caggcaggca ggcaggcagg caggcaggca
+    41221 ggcagagagg acctctctga gtttgaggct accaaagcct acaaagcaag ttccaggcag
+    41281 ggatgccagg gatacactga gagaaaccct atcttggggc aaaagaaaac aaaagcagaa
+    41341 aaggttctgg cttttatttt cagacatatg attcttctag tattactgac tatcgaaatt
+    41401 tgatcatgaa ggcacattgg attttatgac agagtctgtg tgtgtgtgtg tgtataatat
+    41461 ttctgctatg attgcagtta cttgccatct cgtgggctta tgtttgattt ctgtagtttt
+    41521 ttaaaattct ttaaaatttt tattttatat attttttagt ttagtttagt ttaatttagt
+    41581 ttagtttttc aagacagggt ttctctgtat agccctgact gtcctggaac tcactttgca
+    41641 gaccaggctg gcctcaaact cagaaatcct cccatctctg cctgaagaga gctgggatta
+    41701 aagacatgcg ccatcactcc cggctatttt taaattttta aattatattt atttaattta
+    41761 tttttgtttt tttcaagatg tggtttctct gtgtaactct ggctgacctg gaactcactg
+    41821 tgtctaccag gctggccttg aacacattaa tctgtctgcc tctgcttccc taatgctgcg
+    41881 attaaaggca tgtgccacca ctgcccggac tgatttcttc tttttttttt ttttggaaaa
+    41941 tacctttctt tctttttctc tctctctttc ttccttcctt ccttccttcc tttctttcta
+    42001 ttcttttttt ctttcttttt tctttttttt ttttttaaaa tttgcctaag gttaaaggtg
+    42061 tgctccacaa ttgcctcagc tctgctctaa ttctctttaa aaaaaaacaa acaaaaaaaa
+    42121 aaccaaaaca gtatgtatgt atgtatattt agaagaaata ctaatccatt aataactctt
+    42181 ttttcctaaa attcatgtca ttcttgttcc acaaagtgag ttccaggact taccagagaa
+    42241 accctgtgtt caaatttctg tgttcaaggt caccctggct tacaaagtga gttccaagtc
+    42301 cgatagggct acacagaaaa accatatctc agaaaaaaaa aaagttccaa acacacacac
+    42361 acacacacac acacacacac acacacacac acacacacac acacaggcgc gcgcgcggcg
+    42421 atgaggggaa gtcgtgccta aaataaatat ttttctggcc aaagtgaaag caaatcacta
+    42481 tgaagaggta ctcctagaaa aaataaatac aaacgggctt tttaatcatt ccagcactgt
+    42541 tttaatttaa ctctgaattt agtcttggaa aagggggcgg gtgtgggtga gtgagggcga
+    42601 gcgagcagac gggcgggcgg gcgggtgagt ggccggcggg cggtggcagc gagcaccaga
+    42661 aaacaacaaa ccccaagcgg tagagtgttt taaaaatgag acctaaatgt ggtggaacgg
+    42721 aggtcgccgc caccctcctc ttccactgct tagatgctcc cttcccctta ctgtgctccc
+    42781 ttcccctaac tgtgcctaac tgtgcctgtt ccctcacccc gctgattcgc cagcgacgta
+    42841 ctttgacttc aagaacgatt ttgcctgttt tcaccgctcc ctgtcatact ttcgtttttg
+    42901 ggtgcccgag tctagcccgc gttcgctatg ttcgggcggg acgatgggga ccgtttgtgc
+    42961 cactcgggag aagtggtggg tgggtacgct gctccgtcgt gcgtgcgtga gtgccggaac
+    43021 ctgagctcgg gagaccctcc ggagagacag aatgagtgag tgaatgtggc ggcgcgtgag
+    43081 cgatctgtat tggtttgtat ggttgatcga gaccattgtc gggcgacacc tagtggtgac
+    43141 aagtttcggg aacgctccag gcctctcagg ttggtgacac aggagaggga agtgcctgtg
+    43201 gtgaggcgac cagggtgaca ggaggccggg caagcaggcg ggagcgtctc ggagatggtg
+    43261 tcgtgtttaa ggacggtctc taacaaggag gtcgtacagg gagatggcca aagcagaccg
+    43321 agttgctgta cgcccttttg ggaaaaatgc tagggttggt ggcaacgtta ctaggtcgac
+    43381 cagaaggctt aagtcctacc cccccccccc tttttttttt ttttcctcca gaagccctct
+    43441 cttgtccccg tcaccggggg caccgtacat ctgaggccga gaggacgcga tgggcccggc
+    43501 ttccaagccg gtgtggctcg gccagctggc gcttcgggtc tttttttttt tttttttttt
+    43561 tttttcctcc agaagccttg tctgtcgctg tcaccggggg cgctgtactt ctgaggccga
+    43621 gaggacgcga tgggccccgg cttccaagcc ggtgtggctc ggccagctgg agcttcgggt
+    43681 cttttttttt tttttttttt ttttttttct ccagaagcct tgtctgtcgc tgtcaccggg
+    43741 ggcgctgtac ttctgaggcc gagaggacgc gatgggtcgg cttccaagcc gatgtggcgg
+    43801 ggccagctgg agcttcgggt tttttttttt cctccagaag ccctctcttg tccccgtcac
+    43861 cgggggcgct gtacttctga ggccgagagg acgtgatggg cccgggttcc aggcggatgt
+    43921 cgcccggtca gctggagctt tggatctttt tttttttttt tcctccagaa gccctctctt
+    43981 gtccccgtca ccgggggcac cttacatctg agggcgagag gacgtgatgg gtccggcttc
+    44041 caagccgatg tggcggggcc agctggagct tcgggttttt tttttttcct ccagaagccc
+    44101 tctcttgtcc ccgtcaccgg gggcgctgta cttctgaggc cgagaggacg tgatgggccc
+    44161 gggttccagg cggatgtcgc ccggtcagct ggagctttgg atcatttttt tttttccctc
+    44221 cagaagccct ctcttgtccc cgtcaccggg ggcaccgtac atctgaggcc gagaggacac
+    44281 gatgggcctg tcttccaagc cgatgtggcc cggccagctg gagcttcggg tctttttttt
+    44341 tttttttcct ccagaagcct tgtctgtcgc tgtcacccgg ggcgctgtac ttctgaggcc
+    44401 gagaggacgc gatgggcccg gcttccaagc cggtgtggct cggccagctg gagcttcggg
+    44461 tctttttttt tttttttttt tttcctccag aaaccttgtc tgtcgctgtc acccggggcg
+    44521 cttgtacttc tgatgccgag aggacgcgat gggcccgtct tccaggccga tgtggcccgg
+    44581 tcagctggag ctttggatct tttttttttt tttttcctcc agaagccctc tcttgtcccc
+    44641 gtcaccgggg gcaccttaca tctgaggcct agaggacacg atgggcccgg gttccaggcc
+    44701 gatgtggccc ggtcagctgg agctttggat cttttttttt tttttcttcc agaagccctc
+    44761 ttgtccccgt caccggtggc actgtacatc tgaggcggag aggacattat gggcccggct
+    44821 tccaatccga tgtggcccgg tcagctggag ctttggatct tatttttttt ttaatttttt
+    44881 cttccagaag ccctcttgtc cctgtcaccg gtggcacggt acatctgagg ccgagaggac
+    44941 attatgggcc cggcttccag gccgatgtgg cccggtcagc tggagctttg gatctttttt
+    45001 tttttttttt cttttttcct ccagaagccc tctctgtccc tgtcaccggg ggccctgtac
+    45061 gtctgaggcc gagggaaagc tatgggcgcg gttttctttc attgacctgt cggtcttatc
+    45121 agttctccgg gttgtcaggt cgaccagttg ttcctttgag gtccggttct tttcgttatg
+    45181 gggtcatttt tgggccacct ccccaggtat gacttccagg tattctctgt ggcctgtcac
+    45241 tttcctccct gtctctttta tgcttgtgat cttttctatc tgttcctatt ggacctggag
+    45301 ataggt
+//
+

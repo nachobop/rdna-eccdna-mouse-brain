@@ -1,0 +1,11 @@
+control loci parsed: 75  total bp 75000
+
+all 84 samples: circles overlapping any control locus 101 ; with a junction endpoint inside a control locus 97 ; rDNA-scaffold circles 311
+
+pilot sample   age    total_ecc  rDNA_scaffold_circles  control_overlap  control_junction_inside
+CbY1          young      14533                      3                1                        1
+CbY2          young      13929                      2                0                        0
+CbA1          aged        8831                      2                0                        0
+CbA5          aged        9842                      2                0                        0
+
+[I] upper bound if read pairs were uniform over a 2.7 Gb genome (i.e. no exonuclease depletion): ~1472 pairs per sample across all 75 controls

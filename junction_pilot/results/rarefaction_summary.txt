@@ -1,0 +1,48 @@
+POST-HOC rarefaction check of the POST-HOC distinct-event rate (noMU reference). Run from junction_pilot/.
+
+Event definitions are copied from aggregate.py:
+  rDNA event   = split read, rdna->rdna, nc1000 == 1, key (round(canA/10), round(canB/10))
+  inter event  = split read, cls inter_contig, {catA, catB} != {rdna, decoy},
+                 key (contigA, round(rotA/10), contigB, round(rotB/10))
+  singleton    = event supported by exactly one split-read row
+Sampling unit = deduplicated fragment (qname). Population sizes come from per_sample_noMU.tsv:
+  rDNA events: N = rdna_fragments    inter events: N = mapped_fragments (MAPQ>=20)
+junctions.tsv.gz lists only junction-bearing fragments; every other fragment in N is event-free. So a
+subsample of n from N without replacement is drawn exactly as m ~ Hypergeometric(K, N-K, n) event-bearing
+fragments, then m chosen uniformly from the K. Nothing is realigned.
+Outputs: results/rarefaction_{depth_matched.tsv,curves.tsv,summary.txt,curves.png}
+
+POST-HOC analysis of a POST-HOC metric. Batch (library prep / sequencing run) is confounded with age in this dataset;
+depth matching removes a sampling artefact only. It cannot separate age from batch whatever the outcome. n = 2 per group, descriptive only.
+
+=== rDNA distinct events per 1e4 rDNA fragments, subsampled without replacement (100 seeds; mean [min-max]) ===
+  CbY1 young full (55588): 37.8 | CbA1 depth (31923): 40.4 [35.7-44.8] | CbA5 depth (25690): 40.6 [33.9-47.1]
+  CbY2 young full (48122): 32.4 | CbA1 depth (31923): 33.9 [29.4-37.9] | CbA5 depth (25690): 34.8 [28.0-40.5]
+  CbA1 aged  full (31923): 54.2 | CbA1 depth (31923): 54.2 [54.2-54.2] | CbA5 depth (25690): 55.7 [50.6-60.3]
+  CbA5 aged  full (25690): 57.6 | CbA5 depth (25690): 57.6 [57.6-57.6]
+
+=== inter-contig chimeras per 1e4 mapped fragments, all samples subsampled to the smallest mapped depth (424048) ===
+  CbY1 young full (468198): distinct 45.7, singleton 33.4 | at 424048: distinct 46.9 [46.1-47.6], singleton 34.5 [33.7-35.3]
+  CbY2 young full (426534): distinct 38.2, singleton 28.7 | at 424048: distinct 38.2 [38.1-38.3], singleton 28.7 [28.6-28.9]
+  CbA1 aged  full (621697): distinct 45.8, singleton 34.5 | at 424048: distinct 49.7 [48.6-50.9], singleton 38.2 [36.6-39.7]
+  CbA5 aged  full (424048): distinct 40.0, singleton 30.4 | at 424048: distinct 40.0 [40.0-40.0], singleton 30.4 [30.4-30.4]
+
+=== curves read at common depths (mean distinct events; rate per 1e4) ===
+  rdna_nc      n=   5000: CbY1 23.5 (47.0) | CbY2 19.8 (39.6) | CbA1 31.3 (62.5) | CbA5 33.3 (66.6)
+  rdna_nc      n=  10000: CbY1 44.5 (44.5) | CbY2 37.9 (37.9) | CbA1 59.4 (59.4) | CbA5 63.4 (63.4)
+  rdna_nc      n=  25690: CbY1 106.1 (41.3) | CbY2 89.1 (34.7) | CbA1 142.3 (55.4) | CbA5 148.0 (57.6)
+  inter_contig n= 100000: CbY1 647.0 (64.7) | CbY2 521.7 (52.2) | CbA1 649.2 (64.9) | CbA5 541.6 (54.2)
+  inter_contig n= 200000: CbY1 1119.4 (56.0) | CbY2 904.9 (45.2) | CbA1 1152.7 (57.6) | CbA5 944.8 (47.2)
+  inter_contig n= 424048: CbY1 1989.4 (46.9) | CbY2 1620.9 (38.2) | CbA1 2111.2 (49.8) | CbA5 1698.0 (40.0)
+
+=== curvature: events at full depth / events at half depth (1.00 = no saturation, i.e. rate independent of depth) ===
+  CbY1 young rdna_nc 1.86 | inter_contig 1.69
+  CbY2 young rdna_nc 1.85 | inter_contig 1.71
+  CbA1 aged  rdna_nc 1.89 | inter_contig 1.73
+  CbA5 aged  rdna_nc 1.87 | inter_contig 1.72
+
+=== composition check: IGS-only events per 1e4 IGS fragments, depth-matched within the IGS stratum ===
+  CbY1 young IGS share of rDNA frags 0.69 | events by region {'mixed': 14, 'IGS': 194, '45S': 2} | IGS rate full (38125) 50.9; at 23454: 53.4 [47.8-59.7]
+  CbY2 young IGS share of rDNA frags 0.66 | events by region {'IGS': 139, 'mixed': 14, '45S': 2, 'other': 1} | IGS rate full (31591) 44.0; at 23454: 45.1 [39.7-49.5]
+  CbA1 aged  IGS share of rDNA frags 0.90 | events by region {'IGS': 166, 'mixed': 7} | IGS rate full (28726) 57.8; at 23454: 58.8 [54.6-64.8]
+  CbA5 aged  IGS share of rDNA frags 0.91 | events by region {'IGS': 138, 'mixed': 8, '45S': 2} | IGS rate full (23454) 58.8; at 23454: 58.8 [58.8-58.8]

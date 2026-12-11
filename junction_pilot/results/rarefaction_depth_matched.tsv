@@ -1,0 +1,16 @@
+event	sample	age	pop	n	depth_label	events_mean	events_min	events_max	rate_per1e4_mean	rate_min	rate_max	singletons_mean
+rdna_nc	CbY1	young	55588	31923	CbA1 depth	128.88	114	143	40.37	35.71	44.8	111.76
+rdna_nc	CbY1	young	55588	25690	CbA5 depth	104.35	87	121	40.62	33.87	47.1	91.28
+rdna_nc	CbY2	young	48122	31923	CbA1 depth	108.14	94	121	33.88	29.45	37.9	91.81
+rdna_nc	CbY2	young	48122	25690	CbA5 depth	89.47	72	104	34.83	28.03	40.48	75.9
+rdna_nc	CbA1	aged	31923	31923	CbA1 depth	173.0	173	173	54.19	54.19	54.19	145.0
+rdna_nc	CbA1	aged	31923	25690	CbA5 depth	143.07	130	155	55.69	50.6	60.33	120.39
+rdna_nc	CbA5	aged	25690	25690	CbA5 depth	148.0	148	148	57.61	57.61	57.61	125.0
+inter_contig	CbY1	young	468198	424048	min mapped depth	1988.32	1954	2017	46.89	46.08	47.57	1462.94
+inter_contig	CbY2	young	426534	424048	min mapped depth	1620.56	1615	1625	38.22	38.09	38.32	1218.42
+inter_contig	CbA1	aged	621697	424048	min mapped depth	2108.98	2061	2157	49.73	48.6	50.87	1621.66
+inter_contig	CbA5	aged	424048	424048	min mapped depth	1698.0	1698	1698	40.04	40.04	40.04	1290.0
+rdna_nc_IGS_only	CbY1	young	38125	23454	min IGS depth	125.17	112	140	53.37	47.75	59.69	
+rdna_nc_IGS_only	CbY2	young	31591	23454	min IGS depth	105.84	93	116	45.13	39.65	49.46	
+rdna_nc_IGS_only	CbA1	aged	28726	23454	min IGS depth	137.98	128	152	58.83	54.57	64.81	
+rdna_nc_IGS_only	CbA5	aged	23454	23454	min IGS depth	138.0	138	138	58.84	58.84	58.84	

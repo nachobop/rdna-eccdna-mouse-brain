@@ -1,0 +1,45 @@
+== per sample, all structures pooled (NB: 6 structures per mouse -> not independent) ==
+ALL      rDNA_ecc_mm39      aged median   3.000 (n=42)  young median   5.000 (n=42)  MWU p=3.12e-05
+ALL      rDNA_per_1000_ecc  aged median   0.129 (n=42)  young median   0.182 (n=42)  MWU p=0.00887
+ALL      rDNA_per_10M_pairs aged median   0.498 (n=42)  young median   0.831 (n=42)  MWU p=6.12e-05
+
+== per structure (n=7 v 7) ==
+Cb       rDNA_per_1000_ecc  aged median   0.155 (n=7)  young median   0.234 (n=7)  MWU p=0.0542
+Cpu      rDNA_per_1000_ecc  aged median   0.118 (n=7)  young median   0.191 (n=7)  MWU p=0.00214
+Hip      rDNA_per_1000_ecc  aged median   0.080 (n=7)  young median   0.046 (n=7)  MWU p=0.096
+NAc      rDNA_per_1000_ecc  aged median   0.152 (n=7)  young median   0.214 (n=7)  MWU p=0.318
+OB       rDNA_per_1000_ecc  aged median   0.146 (n=7)  young median   0.125 (n=7)  MWU p=0.406
+PFC      rDNA_per_1000_ecc  aged median   0.120 (n=7)  young median   0.268 (n=7)  MWU p=0.128
+
+== per mouse (sum over 6 structures; ASSUMES trailing digit = same animal across structures) ==
+MOUSE    rdna               aged median  14.000 (n=7)  young median  27.000 (n=7)  MWU p=0.00212
+MOUSE    per1000            aged median   0.123 (n=7)  young median   0.175 (n=7)  MWU p=0.0175
+MOUSE    per10M             aged median   0.444 (n=7)  young median   0.862 (n=7)  MWU p=0.00408
+   aged_1 [16, 86779, 300627972]
+   aged_2 [14, 108694, 315207653]
+   aged_3 [13, 131483, 339365501]
+   aged_4 [9, 118977, 299460442]
+   aged_5 [18, 123292, 341560039]
+   aged_6 [21, 197330, 281109132]
+   aged_7 [14, 114266, 323632317]
+   young_1 [22, 125206, 321731459]
+   young_2 [25, 161599, 338635037]
+   young_3 [25, 171349, 352310722]
+   young_4 [42, 220736, 306635821]
+   young_5 [27, 158395, 313268067]
+   young_6 [36, 159225, 322295621]
+   young_7 [29, 165493, 329219095]
+
+== excluding recurrent MU:*-28043 calls ==
+ALL      rdna_noRec_per1000 aged median   0.114 (n=42)  young median   0.144 (n=42)  MWU p=0.0207
+
+== size classes of rDNA circles by age ==
+aged: n=105, median 413, <1kb 83, 1-10kb 10, >=10kb 12
+young: n=206, median 378.0, <1kb 171, 1-10kb 15, >=10kb 20
+
+== genome-wide length distribution of ALL mm39 calls (context for size selection) ==
+n=2042824  min 11  p10 221  median 416  p90 1060  p99 2438  max 24009
+fraction >=10 kb 0.0001;  >=45 kb 0.00000 (n=0)
+
+== calls in chr17 window 39.80-39.90 Mb (mm10 rDNA-like fragment region) ==
+mm10 chr17:39.80-39.90Mb calls: 364 in 81 samples

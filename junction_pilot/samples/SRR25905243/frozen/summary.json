@@ -1,0 +1,38 @@
+{
+ "fragments_raw": 7389518,
+ "fragments_dedup": 1073694,
+ "mapped_fragments": 593693,
+ "decoy_fragments": 589782,
+ "rdna_fragments": 3197,
+ "control_fragments": 1094,
+ "counts": {
+  "pair:inter_contig": 95834,
+  "pair:inverted_close": 7,
+  "pair:small_indel": 6,
+  "split:adjacent_trivial": 1,
+  "split:inter_contig": 6329,
+  "split:intra_contig_adjacent": 134,
+  "split:intra_contig_rearranged": 1574,
+  "split:inverted": 13,
+  "split:lowmapq_clip": 9866,
+  "split:small_indel": 15,
+  "split:unplaced_clip": 431627
+ },
+ "rdna_noncanonical_fragments_T500": 0,
+ "rdna_noncanonical_fragments_T1000": 0,
+ "rdna_noncanonical_fragments_T5000": 0,
+ "rdna_noncanonical_fragments_T1000_norepeat": 0,
+ "rdna_inverted_fragments": 12,
+ "rdna_inverted_foldback_fragments": 7,
+ "rdna_small_indel_fragments": 21,
+ "rdna_canonical_rotation_break_fragments": 0,
+ "inter_contig_fragments": 101497,
+ "inter_contig_by_category": {
+  "control-decoy": 346,
+  "decoy-decoy": 101773,
+  "decoy-rdna": 44
+ },
+ "inter_contig_fragments_excl_rdna_decoy": 101456,
+ "rdna_unplaced_clip_fragments": 643,
+ "noncanonical_split_microhomology": {}
+}

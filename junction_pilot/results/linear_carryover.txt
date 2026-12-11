@@ -1,0 +1,37 @@
+Post-hoc: is rDNA signal enriched above linear carryover?
+
+Uses only existing tables (results/per_sample_*.tsv, validation/mappability_*.tsv, the rebuilt
+reference). Per sample:
+  rDNA density    = rDNA fragments / effective observable rDNA length (kb)
+  control density = control fragments / 75 kb
+  E = rDNA density / control density  -> compare with rDNA copy number per haploid genome (100-300 [U])
+If E <= CN, the rDNA reads are explainable by linear array DNA surviving digestion at the same rate
+as single-copy linear DNA. Linear share of rDNA signal ~= min(1, CN / E).
+
+Effective rDNA length: primary = sum over 100-bp bins of the fraction of tiled 150-bp reads that reach
+MAPQ>=20 on BK000964.3 (read-level mappability). Bounds: the 'observable' bins only (lower length ->
+higher E) and the full 45,306-bp unit (upper length -> lower E).
+Control catchment: primary 75 kb; bound 75 x 1.22 kb (a fragment is counted if either mate
+overlaps a 1-kb window by ~30 bp, insert ~280 bp), which lowers control density -> raises E.
+
+=== frozen: effective rDNA length 12.47 kb (mappability-weighted), 12.5 kb (observable bins), 45.3 kb (full unit)
+CbY1  young  rDNA  17463 ( 1400.9/kb)  ctrl   792 (10.56/kb)  E =  132.7 [Poisson 123.7-142.2; length/catchment bounds 36.5-161.3]  linear share @CN100/200/300 = 0.75/1.0/1.0  ctrl vs undigested genome = 0.48
+CbY2  young  rDNA  16531 ( 1326.1/kb)  ctrl   570 ( 7.60/kb)  E =  174.5 [Poisson 160.7-189.4; length/catchment bounds 48.0-212.2]  linear share @CN100/200/300 = 0.57/1.0/1.0  ctrl vs undigested genome = 0.41
+CbA1  aged   rDNA   3197 (  256.5/kb)  ctrl  1094 (14.59/kb)  E =   17.6 [Poisson 16.6-18.7; length/catchment bounds 4.8-21.4]  linear share @CN100/200/300 = 1.0/1.0/1.0  ctrl vs undigested genome = 0.68
+CbA5  aged   rDNA   2236 (  179.4/kb)  ctrl   789 (10.52/kb)  E =   17.1 [Poisson 15.9-18.3; length/catchment bounds 4.7-20.7]  linear share @CN100/200/300 = 1.0/1.0/1.0  ctrl vs undigested genome = 0.53
+  young  pooled E = 150.2; per-sample 132.7, 174.5
+  aged   pooled E = 17.4; per-sample 17.6, 17.1
+
+=== noMU: effective rDNA length 28.93 kb (mappability-weighted), 29.4 kb (observable bins), 45.3 kb (full unit)
+CbY1  young  rDNA  55588 ( 1921.7/kb)  ctrl   802 (10.69/kb)  E =  179.7 [Poisson 167.7-192.6; length/catchment bounds 114.7-215.7]  linear share @CN100/200/300 = 0.56/1.0/1.0  ctrl vs undigested genome = 0.49
+CbY2  young  rDNA  48122 ( 1663.6/kb)  ctrl   579 ( 7.72/kb)  E =  215.5 [Poisson 198.6-233.8; length/catchment bounds 137.6-258.6]  linear share @CN100/200/300 = 0.46/0.93/1.0  ctrl vs undigested genome = 0.42
+CbA1  aged   rDNA  31923 ( 1103.6/kb)  ctrl  1099 (14.65/kb)  E =   75.3 [Poisson 71.0-79.9; length/catchment bounds 48.1-90.4]  linear share @CN100/200/300 = 1.0/1.0/1.0  ctrl vs undigested genome = 0.69
+CbA5  aged   rDNA  25690 (  888.1/kb)  ctrl   788 (10.51/kb)  E =   84.5 [Poisson 78.8-90.6; length/catchment bounds 54.0-101.4]  linear share @CN100/200/300 = 1.0/1.0/1.0  ctrl vs undigested genome = 0.52
+  young  pooled E = 194.7; per-sample 179.7, 215.5
+  aged   pooled E = 79.2; per-sample 75.3, 84.5
+
+=== region split (45S = frozen-observable 12.47 kb; IGS-added = 16.46 kb), controls from noMU run
+CbY1  young  E_45S =  131.0   E_IGS =  216.6   45S/IGS = 0.60
+CbY2  young  E_45S =  171.8   E_IGS =  248.6   45S/IGS = 0.69
+CbA1  aged   E_45S =   17.5   E_IGS =  119.1   45S/IGS = 0.15
+CbA5  aged   E_45S =   17.1   E_IGS =  135.6   45S/IGS = 0.13

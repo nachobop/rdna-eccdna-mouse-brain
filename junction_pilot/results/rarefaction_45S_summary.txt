@@ -1,0 +1,60 @@
+POST-HOC: 45S counterpart of the §8.6 IGS stratum analysis, plus a within/cross-region event census (noMU).
+Run from junction_pilot/. Same event definition and subsampling as rarefaction.py.
+
+Two region schemes, kept separate on purpose:
+  STRATUM (has a fragment denominator; used for rates):
+    F = frozen-observable bins (5'ETS-28S at 1-11,500 plus 43,301-45,400 spacer promoter/gene promoter)
+        denominator = frozen rdna_fragments
+    I = bins observable only under noMU (IGS 12,801-43,300 pieces, incl. 12,801-13,400 of the 3'ETS)
+        denominator = noMU minus frozen rdna_fragments
+  BIOLOGICAL (no fragment denominator; used for the structural census):
+    T = transcribed 45S, canonical 1-13,403 (GenBank TSS to 3'ETS end)
+    N = non-transcribed IGS, 13,404-45,306 (incl. Sal-box/RFB, spacer promoter, UCE/core promoter)
+Event ends use exact canA/canB of the supporting split reads (event key = 10-bp rounding, as aggregate.py).
+Outputs: results/rarefaction_45S_{summary.txt,events.tsv}
+
+POST-HOC analysis of a POST-HOC metric; batch is confounded with age; n = 2 per group, descriptive only.
+
+=== F stratum (45S+promoter) events per 1e4 F fragments; depth-matched to 2236 ===
+  sample age   | events (num) | fragments (den) | rate full | subsampled events mean [min-max] | rate at matched depth
+  CbY1 young |    2 |  17463 |   1.15 |   1.09 [1-2] |   4.87
+  CbY2 young |    2 |  16531 |   1.21 |   1.49 [1-2] |   6.66
+  CbA1 aged  |    0 |   3197 |   0.00 |   0.00 [0-0] |   0.00
+  CbA5 aged  |    2 |   2236 |   8.94 |   2.00 [2-2] |   8.94
+
+=== I stratum (IGS) events per 1e4 I fragments; depth-matched to 23454 ===
+  sample age   | events (num) | fragments (den) | rate full | subsampled events mean [min-max] | rate at matched depth
+  CbY1 young |  194 |  38125 |  50.89 | 125.00 [114-139] |  53.30
+  CbY2 young |  139 |  31591 |  44.00 | 105.37 [91-115] |  44.93
+  CbA1 aged  |  166 |  28726 |  57.79 | 138.56 [129-147] |  59.08
+  CbA5 aged  |  138 |  23454 |  58.84 | 138.00 [138-138] |  58.84
+
+=== event census by region pair ===
+-- stratum scheme --
+  CbY1 young total 210: both F 2, both I 194, F-I cross 0, F-unobs 2, I-unobs 12, both unobs 0
+  CbY2 young total 156: both F 2, both I 139, F-I cross 2, F-unobs 2, I-unobs 10, both unobs 1
+  CbA1 aged  total 173: both F 0, both I 166, F-I cross 0, F-unobs 0, I-unobs 7, both unobs 0
+  CbA5 aged  total 148: both F 2, both I 138, F-I cross 0, F-unobs 0, I-unobs 8, both unobs 0
+  young pooled total 366: both F 4, both I 333, F-I cross 2, F-unobs 4, I-unobs 22, both unobs 1
+  aged  pooled total 321: both F 2, both I 304, F-I cross 0, I-unobs 15
+-- biological scheme --
+  CbY1 young total 210: both transcribed 4, both IGS 206, transcribed-IGS cross 0
+  CbY2 young total 156: both transcribed 5, both IGS 151, transcribed-IGS cross 0
+  CbA1 aged  total 173: both transcribed 0, both IGS 173, transcribed-IGS cross 0
+  CbA5 aged  total 148: both transcribed 1, both IGS 146, transcribed-IGS cross 1
+  young pooled total 366: both transcribed 9, both IGS 357, transcribed-IGS cross 0
+  aged  pooled total 321: both transcribed 1, both IGS 319, transcribed-IGS cross 1
+
+=== every event touching transcribed sequence (bio TT or NT), all samples ===
+  sample age | canA -> canB | d_c | subtype | split support | microhomology | repeat flag | stratum pair
+  CbY1 young |  3535 ->   944 |  2592 | duplication_or_backsplice |  84 | 0.0 | 0 | FF
+  CbY1 young |  5589 ->  4520 |  1070 | duplication_or_backsplice |  21 | 0 | 0 | FU
+  CbY1 young |  3523 ->   932 |  2592 | duplication_or_backsplice |   1 | 3 | 0 | FF
+  CbY1 young |  5746 ->  4624 |  1123 | duplication_or_backsplice |   1 | 3 | 0 | FU
+  CbY2 young |  1174 ->    47 |  1128 | duplication_or_backsplice |  91 | 0 | 0 | FF
+  CbY2 young |  1176 ->    49 |  1128 | duplication_or_backsplice |   4 | 2.0 | 0 | FF
+  CbY2 young |  9446 ->  8205 |  1242 | duplication_or_backsplice |   1 | 0 | 0 | FU
+  CbY2 young | 13068 -> 11815 |  1254 | duplication_or_backsplice |   1 | 4 | 0 | FI
+  CbY2 young | 11611 -> 10360 |  1252 | duplication_or_backsplice |   1 | 1 | 0 | FU
+  CbA5 aged  |   666 -> 44657 |  1316 | duplication_or_backsplice |  18 | 0.0 | 1 | FF
+  CbA5 aged  |  9300 ->  8257 |  1044 | duplication_or_backsplice |   7 | 0 | 0 | FF

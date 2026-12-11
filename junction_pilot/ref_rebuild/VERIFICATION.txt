@@ -1,0 +1,4 @@
+combined_v2 rebuilt 422 contigs: control=75, decoy=346, rdna=1
+C->T of rebuild (upper, width 80, newline '\r\n', C>T) sha256 == frozen combined_CT 601dc233112591b9b956126421f89752d553227c25f1429d00008555cc9904ed: True
+G->A of rebuild sha256 == frozen combined_GA 3e11027508ee745451ae0c88fcd04daa58f67afd50d08b10a91b7d02141f8d95: True
+unconverted aligner reference sha256 64933548bd2d0e0f8f3291a0fa8c26ff4e131e5600ff638c05712cfeea7dda3f (uppercased; sequence content unmodified)

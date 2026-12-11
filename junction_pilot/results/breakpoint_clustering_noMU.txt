@@ -1,0 +1,11 @@
+variant noMU: 1220 non-canonical (T1000) fragments; 2034 split-read breakpoint ends; observable positions 29406 bp
+  RFB: 3'ETS Sal-box cluster T1-T9 (13,400-14,100): observable 701 bp; breakpoint ends 2 (expected 48.49 if uniform over observable); one-sided binomial P(X>=2) = 1
+  T0 + promoter/UCE + TSS (45,100-45,306 & 1-200): observable 407 bp; breakpoint ends 95 (expected 28.15 if uniform over observable); one-sided binomial P(X>=95) = 1.34e-23
+  spacer-promoter Sal box (43,250-43,500): observable 251 bp; breakpoint ends 0 (expected 17.36 if uniform over observable); one-sided binomial P(X>=0) = 1
+  breakpoint ends per kb (canonical): 1kb:197, 2kb:94, 4kb:85, 5kb:22, 6kb:22, 9kb:8, 10kb:8, 11kb:1, 12kb:2, 14kb:3, 15kb:68, 16kb:254, 17kb:222, 18kb:197, 19kb:68, 20kb:141, 21kb:65, 22kb:85, 23kb:101, 24kb:129, 25kb:41, 26kb:53, 27kb:47, 28kb:1, 29kb:1, 32kb:17, 33kb:19, 34kb:4, 36kb:1, 39kb:2, 40kb:28, 41kb:13, 42kb:4, 43kb:12, 45kb:18, 46kb:1
+  microhomology (bp) at split non-canonical junctions: 0:265, 1:30, 2:45, 3:108, 4:114, 5:88, 6:67, 7:42, 8:43, 9:22, 10:10, 11:13, 12:13, 13:6, 14:10, 15:9, 16:2, 17:2, 19:1, 20:8, 22:5, 23:2, 24:2, 25:5, 26:7, 27:6, 28:3, 29:2, 30:5, 31:5, 33:1, 36:4, 37:43, 43:2, 48:1, 50:25, 52:1
+  EVENT LEVEL (post-hoc): 590 distinct non-canonical split junctions across samples; shared by >=2 samples: 67; by all present samples: 8
+  [events] RFB: 3'ETS Sal-box cluster T1-T9 (13,400-14,100): distinct ends 2 of 1180 (expected 28.13); P(X>=2) = 1
+  [events] T0 + promoter/UCE + TSS (45,100-45,306 & 1-200): distinct ends 3 of 1180 (expected 16.33); P(X>=3) = 1
+  [events] spacer-promoter Sal box (43,250-43,500): distinct ends 0 of 1180 (expected 10.07); P(X>=0) = 1
+  [events] distinct ends per kb: 1kb:5, 2kb:2, 4kb:2, 5kb:2, 6kb:2, 9kb:2, 10kb:2, 11kb:1, 12kb:2, 14kb:3, 15kb:53, 16kb:154, 17kb:171, 18kb:158, 19kb:53, 20kb:64, 21kb:53, 22kb:79, 23kb:82, 24kb:104, 25kb:40, 26kb:29, 27kb:44, 28kb:1, 29kb:1, 32kb:2, 33kb:12, 34kb:3, 36kb:1, 39kb:3, 40kb:24, 41kb:10, 42kb:4, 43kb:10, 45kb:1, 46kb:1
